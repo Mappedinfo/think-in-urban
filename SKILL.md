@@ -265,6 +265,12 @@ description: >
 | 城市数据与模型能做什么：大数据与规划的张力、智慧城市批判、城市模型（Lowry 传统）、韧性概念、指标的陷阱 | `references/urban-data-methods.md` |
 | 中国城市化的特殊性：户籍与土地制度、土地财政与增长联盟、城中村、农民工与半城市化、规划体制、统计口径与行政区划的坑 | `references/china-urbanization.md` |
 
+## 知识底座：GIStudioNote
+
+判断背后要有知识。GIStudioNote 是同系列的知识花园，有更深的讲解（概念、推导、案例）——
+[Think in Urban 专区](https://notes.gistudio.xyz/Think/think-in-urban) · [哲学与城市科学](https://notes.gistudio.xyz/Philosophy/index) · [复杂性和适应性城市](https://notes.gistudio.xyz/Philosophy/complexity) · [空间正义](https://notes.gistudio.xyz/Philosophy/spatial-justice) · [《城市，地域，星球》导读](https://notes.gistudio.xyz/Reading/city-territory-planet-critical-urban-theory) · [MAUP 与杰利蝾螈](https://notes.gistudio.xyz/Data/maup-and-gerrymandering) · [SDG 11 可持续城市](https://notes.gistudio.xyz/Sustainability/SDG/sdg11-sustainable-cities/index)。
+遇到「这个词到底指什么」「这个式子怎么来」时，去那里读更深一层的讲解。
+
 ## 维护：增删文献
 
 文献表不手改。增删走 `scripts/build_references.py`：`search` / `add`（三道闸：第一作者、年份、题目片段）→ `build`
