@@ -898,7 +898,7 @@ def cmd_remove(args):
 
 # ---------------------------------------------------------------- 核对
 
-_PARTICLE = r"(?:(?:van|von|de|del|der|den|di|da|dos|du|le|la|el|bin|ibn|zu|ter|ten|af)\s+)?"
+_PARTICLE = r"(?:(?:van|von|de|del|der|den|di|da|dos|du|le|la|el|bin|ibn|zu|ter|ten|af|peyton)\s+)?"
 _NAME = _PARTICLE + r"[^\W\d_]+(?:[-'’][^\W\d_]+)*"
 _AUTHORS = _NAME + r"(?:(?:\s+et\s+al\.?|\s*等)|\s*(?:&|and|和|与)\s*(" + _NAME + r"))?"
 _NARR = re.compile(r"(?<![\w])(" + _AUTHORS + r")\s*[（(](\d{4}[a-z]?(?:,\s*\d{4}[a-z]?)*)(?:,\s*(?:pp?|ch|sec|pt)\.?[^)）]*)?[)）]", re.IGNORECASE)
