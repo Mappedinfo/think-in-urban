@@ -6,6 +6,8 @@
 共识与争议，给出观点、建议和常见做法——每条有文献依据的判断都带 APA 第 7 版引用，文末列参考文献。
 只转述文献，不放原文全文。
 
+> 在线预览：<https://mappedinfo.github.io/think-series/think-in-urban/> · 系列站：<https://mappedinfo.github.io/think-series/>
+
 ## 内容
 
 | 文件 | 说明 |
