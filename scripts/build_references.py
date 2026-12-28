@@ -946,10 +946,30 @@ def scan_file(path, index):
         first = re.match(_NAME, authors.strip(), re.IGNORECASE)
         key = fold(first.group(0)) if first else fold(authors)
         for y in re.findall(r"\d{4}[a-z]?", years):
-            e = index.get((key, y))
-            if not e:
+            cands = index.get((key, y)) or []
+            if not cands:
                 errors.append((line_of(pos), shown, "文献表里没有"))
                 continue
+            # 同一第一作者、同一年可能有多篇（如 Zheng & Zheng 2014 与 Zheng et al. 2014）：
+            # 先按引用形态选匹配的那一篇（et al. 要 3+ 作者；duo 要 2 位且第二作者同姓；single 要 1 位）。
+            e = None
+            for c in cands:
+                n = len(entry_authors(c))
+                if c.get("cite_as"):
+                    e = c
+                    break
+                if mode == "etal" and n >= 3:
+                    e = c
+                    break
+                if mode == "duo" and n == 2 and fold(second or "") == fold(entry_authors(c)[1].get("family") or entry_authors(c)[1].get("name") or ""):
+                    e = c
+                    break
+                if mode == "single" and n <= 1:
+                    e = c
+                    break
+            if e is None:
+                shape = {"etal": lambda n: n >= 3, "duo": lambda n: n == 2, "single": lambda n: n <= 1}[mode]
+                e = next((c for c in cands if shape(len(entry_authors(c)))), cands[0])
             used.add(e["id"])
             msg = check_form(mode, e, second)
             if msg:
@@ -991,7 +1011,9 @@ def cmd_check(args):
     data = load()
     es = sorted(entries(data), key=sort_key)
     assign_suffixes(es)
-    index = {(fold(short_cite(e)), e["cite_year"]): e for e in es}
+    index = {}
+    for e in es:
+        index.setdefault((fold(short_cite(e)), e["cite_year"]), []).append(e)
     ids = {e["id"] for e in es}
     files = [SKILL_DIR / "SKILL.md"] + sorted(p for p in REF_DIR.glob("*.md") if p.name not in GENERATED)
     all_errors, all_warnings, used = [], [], set()
