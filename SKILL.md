@@ -268,7 +268,7 @@ description: >
 ## 知识底座：GIStudioNote
 
 判断背后要有知识。GIStudioNote 是同系列的知识花园，有更深的讲解（概念、推导、案例）——
-[Think in Urban 专区](https://notes.gistudio.xyz/Think/think-in-urban) · [哲学与城市科学](https://notes.gistudio.xyz/Philosophy/index) · [复杂性和适应性城市](https://notes.gistudio.xyz/Philosophy/complexity) · [空间正义](https://notes.gistudio.xyz/Philosophy/spatial-justice) · [《城市，地域，星球》导读](https://notes.gistudio.xyz/Reading/city-territory-planet-critical-urban-theory) · [MAUP 与杰利蝾螈](https://notes.gistudio.xyz/Data/maup-and-gerrymandering) · [SDG 11 可持续城市](https://notes.gistudio.xyz/Sustainability/SDG/sdg11-sustainable-cities/index)。
+[Think in Urban 专区](https://notes.gistudio.xyz/think/think-in-urban) · [哲学与城市科学](https://notes.gistudio.xyz/philosophy/index) · [复杂性和适应性城市](https://notes.gistudio.xyz/philosophy/complexity) · [空间正义](https://notes.gistudio.xyz/philosophy/spatial-justice) · [《城市，地域，星球》导读](https://notes.gistudio.xyz/reading/city-territory-planet-critical-urban-theory) · [MAUP 与杰利蝾螈](https://notes.gistudio.xyz/data/maup-and-gerrymandering) · [SDG 11 可持续城市](https://notes.gistudio.xyz/sustainability/sdg/sdg11-sustainable-cities/index)。
 遇到「这个词到底指什么」「这个式子怎么来」时，去那里读更深一层的讲解。
 
 ## 维护：增删文献
