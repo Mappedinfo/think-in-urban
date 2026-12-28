@@ -271,6 +271,8 @@ description: >
 [Think in Urban 专区](https://notes.gistudio.xyz/think/think-in-urban) · [哲学与城市科学](https://notes.gistudio.xyz/philosophy/index) · [复杂性和适应性城市](https://notes.gistudio.xyz/philosophy/complexity) · [空间正义](https://notes.gistudio.xyz/philosophy/spatial-justice) · [《城市，地域，星球》导读](https://notes.gistudio.xyz/reading/city-territory-planet-critical-urban-theory) · [MAUP 与杰利蝾螈](https://notes.gistudio.xyz/data/maup-and-gerrymandering) · [SDG 11 可持续城市](https://notes.gistudio.xyz/sustainability/sdg/sdg11-sustainable-cities/index)。
 遇到「这个词到底指什么」「这个式子怎么来」时，去那里读更深一层的讲解。
 
+注意：GIStudioNote 为个人维护的笔记，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
+
 ## 维护：增删文献
 
 文献表不手改。增删走 `scripts/build_references.py`：`search` / `add`（三道闸：第一作者、年份、题目片段）→ `build`
