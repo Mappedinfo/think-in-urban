@@ -984,6 +984,19 @@ def scan_file(path, index):
             if pm:
                 resolve(pm.group(1), pm.group(3), offset, pm.group(0).strip())
             offset += len(part) + 1
+    # 字面量补扫：上面的正则只认纯字母作者名；含数字/点号/空格的机构缩写（DPA 2018、OGL 3.0、
+    # DATA.GOV.HK Terms）或多词机构名（Open Science Collaboration）会漏。按条目字面量再找一遍。
+    for cands in index.values():
+        for e in cands:
+            if e["id"] in used:
+                continue
+            ca = e.get("cite_as") or short_cite(e)
+            if not ca or ca == "?":
+                continue
+            y = re.escape(str(e["cite_year"]))
+            pat = re.compile(r"(?<![\w])" + re.escape(ca) + r"(?:\s+et\s+al\.?)?\s*(?:[（(]\s*" + y + r"|[,，]\s*" + y + r")")
+            if pat.search(text):
+                used.add(e["id"])
     for q in re.finditer(r'"([^"\n]{100,})"', raw):
         s = q.group(1)
         if sum(c.isascii() and c.isalpha() for c in s) / len(s) > 0.5:
