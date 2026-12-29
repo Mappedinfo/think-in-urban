@@ -1,152 +1,152 @@
-# 研究范式与学科地图：城市科学的范式、框架、流程、数据、方法、指标
+# Research Paradigms and the Discipline Map: Paradigms, Frameworks, Workflow, Data, Methods, and Indicators in Urban Science
 
-回答"城市科学有哪些范式与传统、一项研究怎么从问题走到证据、数据与方法怎么选、指标怎么用"的问题。
-做研究设计、写文献综述、评审论文或判断一个城市研究结论是否可信时读。
-详细解析见 GIStudioNote 的《城市科学研究范式与学科地图》（research-map-urban）。
+Answers what paradigms and traditions urban science has, how a study gets from question to evidence, how data and methods are chosen, and how indicators are used.
+Read when designing research, writing a literature review, reviewing a paper, or judging whether an urban research finding is credible.
+For a detailed analysis, see GIStudioNote's "Urban Science Research Paradigms and Discipline Map" (research-map-urban).
 
-## 核心观点
+## Core arguments
 
-1. **范式决定你问什么问题、把什么当证据、视什么为解释。** 城市经济学问集聚为何发生、租金归谁；城市社会学问空间如何被权力生产；规划理论问在多元价值下如何行动；城市生态问物质与能量怎样流动；复杂系统问宏观格局如何从个体互动涌现。Scott & Storper (2015) 把城市理论的根本问题归为三个：集聚经济的动态、城市空间的生产、二者与不平等和治理的互动。读一篇城市研究先认它站在哪个传统里，再判断证据是否回答了它的假设。【经验】
+1. **Paradigms determine what you ask, what counts as evidence, and what counts as explanation.** Urban economics asks why agglomeration happens and who gets the rent; urban sociology asks how space is produced by power; planning theory asks how to act under value pluralism; urban ecology asks how matter and energy flow; complex systems ask how macro patterns emerge from individual interaction. Scott & Storper (2015) group the fundamental questions of urban theory into three: the dynamics of agglomeration economies, the production of urban space, and how the two interact with inequality and governance. When reading an urban study, first identify which tradition it stands in, then judge whether the evidence answers its hypothesis. [Experience]
 
-2. **城市是有序复杂系统、多尺度、路径依赖；把城市当机器会犯涌现与尺度两类错误。** Jacobs (1961) 的"有序复杂"、Alexander (1965) 的"半格"、Batty (2008, 2013b) 的网络与流、Bettencourt et al. (2007) 的标度都指向：宏观形态是无数个体互动的涌现结果。边界不是技术细节——Arcaute et al. (2015) 用数千种边界划分检验标度律，指数随划分方案与指标结构大幅波动。先声明尺度与边界再谈规律，不要把邻里尺度的系数直接推到城市。【经验】
+2. **Cities are organized complex systems, multiscale and path-dependent; treating the city as a machine commits two errors—ignoring emergence and ignoring scale.** The "organized complexity" of Jacobs (1961), the "semi-lattice" of Alexander (1965), the networks and flows of Batty (2008, 2013b), and the scaling of Bettencourt et al. (2007) all point the same way: macro form is an emergent outcome of countless individual interactions. Boundaries are not a technical detail—Arcaute et al. (2015) tested scaling laws with thousands of boundary partitions and found that exponents fluctuate widely with the partition scheme and the structure of the indicator. Declare scale and boundary before you talk about regularities, and do not push neighborhood-scale coefficients straight to the city. [Experience]
 
-3. **数据口径决定结论：边界、样本、单位与分类都是结论的一部分。** Arcaute et al. (2015) 的边界检验、Massey & Denton (1988) 的五维隔离、Handy & Niemeier (1997) 的可达性度量都表明没有唯一正确的指标；Batty (2013a) 与 Kitchin (2013) 提醒大数据缺理论、带样本与伦理偏差。任何指标先问：边界怎么划、覆盖谁、为了什么目的。
+3. **Data definitions determine conclusions: boundaries, samples, units, and classifications are part of the conclusion.** The boundary test of Arcaute et al. (2015), the five-dimensional segregation scheme of Massey & Denton (1988), and the accessibility measures of Handy & Niemeier (1997) all show that there is no single correct indicator; Batty (2013a) and Kitchin (2013) remind us that big data lacks theory and carries sampling and ethical biases. For any indicator, first ask: how is the boundary drawn, whom does it cover, and for what purpose.
 
-4. **规范、实证与设计是三种不同的知识生产，不能互相冒充。** 规划理论把规划看作不确定与多元价值下的集体决策 (Friedmann, 1987; Healey, 1997; Campbell, 1996)，主张多为规范性；城市经济学与定量城市科学以可检验假设和识别策略为主，但空间均衡是分析框架不是经验结论 (Glaeser & Gottlieb, 2009)，标度模型多为说明性的 (Batty, 2013b)；城市设计以观察、案例与构形分析积累判断 (Lynch, 1960; Whyte, 1980; Gehl, 2010; Hillier et al., 1993)。价值判断——城市该多大、为谁规划——只能明说，文献提供权衡 (Campbell, 1996; Harvey, 2008)。
+4. **Normative, empirical, and design work are three different kinds of knowledge production and cannot pass for one another.** Planning theory treats planning as collective decision-making under uncertainty and value pluralism (Friedmann, 1987; Healey, 1997; Campbell, 1996), and its claims are mostly normative; urban economics and quantitative urban science rely on testable hypotheses and identification strategies, but spatial equilibrium is an analytical framework, not an empirical finding (Glaeser & Gottlieb, 2009), and scaling models are mostly illustrative (Batty, 2013b); urban design accumulates judgment through observation, cases, and configurational analysis (Lynch, 1960; Whyte, 1980; Gehl, 2010; Hillier et al., 1993). Value judgments—how big a city should be, whom planning is for—can only be stated openly; the literature supplies the trade-offs (Campbell, 1996; Harvey, 2008).
 
-5. **因果识别是分水岭：观测数据里的相关会被自选择、分类与双向因果污染。** Combes et al. (2011) 综述识别集聚效应的主要偏误与解决办法；Combes et al. (2010) 用法国工资数据表明双向因果偏误相对较小、高技能工人的空间分类（sorting）才是更大的偏误来源；Duranton & Turner (2011) 用工具变量估计道路—拥堵关系；Chetty et al. (2016) 与 Ludwig et al. (2011) 的 MTO 随机实验给出邻里效应的因果证据。先写下"谁会选择住/工作在这里"，再决定用 IV、DID、RD、面板还是实验。【经验】
+5. **Causal identification is the watershed: correlation in observational data is contaminated by self-selection, sorting, and reverse causality.** Combes et al. (2011) review the main biases in identifying agglomeration effects and how to address them; Combes et al. (2010) use French wage data to show that reverse-causality bias is relatively small and that the spatial sorting of high-skilled workers is the larger source of bias; Duranton & Turner (2011) estimate the roads–congestion relationship with instrumental variables; the MTO randomized experiment of Chetty et al. (2016) and Ludwig et al. (2011) provides causal evidence on neighborhood effects. Write down "who would choose to live or work here" before choosing IV, DID, RD, panel, or experiment. [Experience]
 
-6. **方法跟着问题走：没有哪种方法更高级，只有它能不能回答你问的那一类问题。** 描述与标度用于发现规律 (Batty, 2008; Bettencourt et al., 2007)；因果识别用于政策与机制 (Duranton & Turner, 2011; Chetty et al., 2016)；空间分析、GIS 与形态测度用于把地理关系放进模型 (Porta et al., 2006; Hillier et al., 1993; Arcaute et al., 2015)；可计算模型与模拟用于情景比较 (Lowry, 1964; Wegener, 1994; Batty, 2013b)；定性案例、比较历史与民族志用于过程、意义与制度 (Gans, 1962; Scott, 1998; Hsing, 2010)。混合方法不是拼盘，每种方法要补上另一种看不见的偏误。【经验】
+6. **Method follows the question: no method is inherently superior; the only question is whether it can answer the kind of question you are asking.** Description and scaling reveal regularities (Batty, 2008; Bettencourt et al., 2007); causal identification addresses policy and mechanisms (Duranton & Turner, 2011; Chetty et al., 2016); spatial analysis, GIS, and morphological measurement put geographic relations into models (Porta et al., 2006; Hillier et al., 1993; Arcaute et al., 2015); computable models and simulation compare scenarios (Lowry, 1964; Wegener, 1994; Batty, 2013b); qualitative case studies, comparative history, and ethnography address process, meaning, and institutions (Gans, 1962; Scott, 1998; Hsing, 2010). Mixed methods are not a sampler platter: each method should compensate for a bias the other cannot see. [Experience]
 
-7. **指标是理论的具体化：没有中性指标，只有适不适合目的的指标。** 密度既衡量集聚收益也带来房价、拥堵等不经济 (Ahlfeldt & Pietrostefani, 2019)；可达性依赖机会分布与阻抗设定 (Handy & Niemeier, 1997)；隔离要分五个不能互相替代的维度 (Massey & Denton, 1988)；标度指数对边界敏感 (Arcaute et al., 2015)；韧性要先回答为谁、对何种扰动、什么时间尺度 (Meerow et al., 2016)。报告指标时给出定义、口径、数据来源与敏感性。【经验】
+7. **Indicators are concretized theory: there are no neutral indicators, only indicators that fit the purpose.** Density measures agglomeration benefits and also brings diseconomies such as house prices and congestion (Ahlfeldt & Pietrostefani, 2019); accessibility depends on the distribution of opportunities and the impedance setting (Handy & Niemeier, 1997); segregation has five dimensions that cannot substitute for one another (Massey & Denton, 1988); scaling exponents are sensitive to boundaries (Arcaute et al., 2015); resilience first requires answering for whom, to what disturbance, and on what time scale (Meerow et al., 2016). When reporting an indicator, give its definition, measurement basis, data source, and sensitivity. [Experience]
 
-## 学科地图速览
+## Discipline map at a glance
 
-| 维度 | 速览 |
+| Dimension | At a glance |
 |---|---|
-| 主导范式 | 城市经济学（均衡与识别）、城市社会学与批判城市研究（权力与空间生产）、规划理论与城市设计（规范与设计）、城市生态与韧性（社会—生态耦合）、复杂系统与定量城市科学（涌现与标度）、中国城市化研究（制度与政治经济） |
-| 研究框架 | 集聚经济、城市标度律、土地利用—交通互动、住房过滤与绅士化、邻里效应、可持续与韧性、制度与空间生产 |
-| 典型流程 | 问题与理论 → 研究设计 → 数据 → 采集清洗与空间关联 → 分析 → 稳健性与异质性 → 政策或设计含义 |
-| 常用数据 | 普查与统计年鉴、土地/经济普查、遥感与夜光、POI 与路网、交通刷卡/手机/GPS、住房成交、问卷/访谈/案例、政策文本 |
-| 常用方法 | 因果识别（IV/DID/RD/面板）、空间分析与 GIS、形态测度、可计算城市模型与 ABM、定性案例与比较历史、问卷与实验、标度与描述分析 |
-| 数据处理 | 空间单元与边界、统计口径统一、价格与人口权重、地理编码、分类体系、面板匹配、缺失处理与稳健性 |
-| 评价指标 | 密度与规模、可达性、通勤与出行、隔离指数、住房负担、地价、工资溢价与集聚、创新与专利、标度指数、公平/可持续/韧性 |
+| Dominant paradigms | Urban economics (equilibrium and identification); urban sociology and critical urban studies (power and the production of space); planning theory and urban design (normative and design); urban ecology and resilience (social–ecological coupling); complex systems and quantitative urban science (emergence and scaling); Chinese urbanization studies (institutions and political economy) |
+| Research frameworks | Agglomeration economies; urban scaling laws; land-use–transport interaction; housing filtering and gentrification; neighborhood effects; sustainability and resilience; institutions and the production of space |
+| Typical workflow | Question and theory → research design → data → collection, cleaning, and spatial linkage → analysis → robustness and heterogeneity → policy or design implications |
+| Commonly used data | Censuses and statistical yearbooks; land and economic censuses; remote sensing and nighttime lights; POI and road networks; transit smart-card, mobile phone, and GPS data; housing transactions; surveys, interviews, and cases; policy texts |
+| Commonly used methods | Causal identification (IV/DID/RD/panel); spatial analysis and GIS; morphological measurement; computable urban models and ABM; qualitative cases and comparative history; surveys and experiments; scaling and descriptive analysis |
+| Data processing | Spatial units and boundaries; harmonizing statistical definitions; price and population weights; geocoding; classification systems; panel matching; missing-data handling and robustness |
+| Evaluation indicators | Density and size; accessibility; commuting and travel; segregation indices; housing affordability; land prices; wage premium and agglomeration; innovation and patents; scaling exponents; equity/sustainability/resilience |
 
-## 范式与传统
+## Paradigms and traditions
 
-**城市经济学 / 新经济地理**　核心假设：家庭与企业在地点间权衡通勤、地租与工资，空间均衡下无套利；集聚来自共享、匹配、学习三种机制，受拥堵等不经济制约 (Marshall, 1890; Duranton & Puga, 2004; Glaeser & Gottlieb, 2009)。典型问题：为什么集聚、城市该多大、房价由供给弹性还是需求决定、土地管制与空间错配的代价 (Alonso, 1964; Saiz, 2010; Glaeser & Gyourko, 2018; Hsieh & Moretti, 2019)。代表引用：Marshall (1890)、Krugman (1991)、Alonso (1964)、Glaeser et al. (1992)、Glaeser & Gottlieb (2009)、Combes et al. (2011)。局限：同质偏好与自由移动等强假设，对制度、历史与权力着墨少；空间均衡在短期或强管制下不成立 (Glaeser & Gottlieb, 2009)；实证面临工人分类与双向因果 (Combes et al., 2010)。
+**Urban economics / new economic geography** Core assumption: households and firms trade off commuting, land rent, and wages across locations, so that there is no arbitrage under spatial equilibrium; agglomeration comes from three mechanisms—sharing, matching, and learning—and is constrained by diseconomies such as congestion (Marshall, 1890; Duranton & Puga, 2004; Glaeser & Gottlieb, 2009). Typical questions: why agglomerate, how big should a city be, do house prices follow supply elasticity or demand, and what is the cost of land-use regulation and spatial mismatch (Alonso, 1964; Saiz, 2010; Glaeser & Gyourko, 2018; Hsieh & Moretti, 2019). Representative citations: Marshall (1890), Krugman (1991), Alonso (1964), Glaeser et al. (1992), Glaeser & Gottlieb (2009), Combes et al. (2011). Limitations: strong assumptions such as homogeneous preferences and free mobility, and little attention to institutions, history, and power; spatial equilibrium fails in the short run or under heavy regulation (Glaeser & Gottlieb, 2009); empirical work faces worker sorting and reverse causality (Combes et al., 2010).
 
-**城市社会学与批判城市研究**　核心假设：空间不是中性的容器，而是社会关系的产物与再生产工具；城市格局由政治经济过程生产 (Lefebvre, 1991; Molotch, 1976; Logan & Molotch, 1987)。典型问题：谁在城市中受益、隔离与集中贫困如何形成、绅士化是资本回流还是居民偏好、城市权利归谁 (Cutler et al., 1999; Smith, 1979; Harvey, 2008; Lees et al., 2008)。代表引用：Park et al. (1925)、Wirth (1938)、Gans (1962)、Molotch (1976)、Logan & Molotch (1987)、Lefebvre (1991)、Sassen (2001)、Harvey (2008)。局限：概念抽象、经验检验与因果识别弱；单一城市民族志外推有限 (Gans, 1962; Hsing, 2010)；"城市权利"是规范主张而非可检验假设 (Harvey, 2008)。
+**Urban sociology and critical urban studies** Core assumption: space is not a neutral container but a product of social relations and a tool for their reproduction; urban patterns are produced by political-economic processes (Lefebvre, 1991; Molotch, 1976; Logan & Molotch, 1987). Typical questions: who benefits in the city, how segregation and concentrated poverty form, whether gentrification is capital returning or residents' preferences, and whose right to the city it is (Cutler et al., 1999; Smith, 1979; Harvey, 2008; Lees et al., 2008). Representative citations: Park et al. (1925), Wirth (1938), Gans (1962), Molotch (1976), Logan & Molotch (1987), Lefebvre (1991), Sassen (2001), Harvey (2008). Limitations: abstract concepts, weak empirical testing and causal identification; single-city ethnography has limited generalizability (Gans, 1962; Hsing, 2010); "the right to the city" is a normative claim rather than a testable hypothesis (Harvey, 2008).
 
-**规划理论与城市设计**　核心假设：规划是在不确定、多元价值与权力不对称下的集体行动，不是求最优解 (Lindblom, 1959; Friedmann, 1987; Healey, 1997; Campbell, 1996)。典型问题：城市能不能被规划、参与是否真实、如何评价公共空间与小街区、增长与环境如何权衡 (Jacobs, 1961; Arnstein, 1969; Whyte, 1980; Scott, 1998; Campbell, 1996)。代表引用：Howard (1902)、Le Corbusier (1973)、Jacobs (1961)、Alexander (1965)、Lynch (1960)、Hall (2014)、Carmona et al. (2010)、Hillier & Hanson (1984)。局限：规范与倡导多于因果检验；设计观察多为小样本、单城市 (Lynch, 1960; Whyte, 1980)；协作规划面对权力不对等，"共识"可能排除弱势群体 (Healey, 1997)。
+**Planning theory and urban design** Core assumption: planning is collective action under uncertainty, value pluralism, and asymmetrical power, not an optimization problem (Lindblom, 1959; Friedmann, 1987; Healey, 1997; Campbell, 1996). Typical questions: can the city be planned, is participation genuine, how should public space and small blocks be evaluated, and how to trade off growth against environment (Jacobs, 1961; Arnstein, 1969; Whyte, 1980; Scott, 1998; Campbell, 1996). Representative citations: Howard (1902), Le Corbusier (1973), Jacobs (1961), Alexander (1965), Lynch (1960), Hall (2014), Carmona et al. (2010), Hillier & Hanson (1984). Limitations: more normative and advocacy than causal testing; design observation is mostly small-sample and single-city (Lynch, 1960; Whyte, 1980); collaborative planning faces power asymmetries, and "consensus" may exclude the vulnerable (Healey, 1997).
 
-**城市生态、可持续与韧性**　核心假设：城市是人与自然耦合的社会—生态系统，物质与能量在多个尺度上流动；城市既是环境问题的来源，也是解决场所 (Grimm et al., 2008; Rees & Wackernagel, 1996)。典型问题：热岛怎么测与缓解、城市扩张的生态代价、密度与排放的关系、韧性对谁而言 (Oke, 1982; Stewart & Oke, 2012; Seto et al., 2012; Glaeser & Kahn, 2010; Meerow et al., 2016)。代表引用：WCED (1987)、Holling (1973)、Grimm et al. (2008)、IPCC (2022)、Meerow et al. (2016)。局限：概念多、测量少（城市韧性缺乏测量工具）(Meerow et al., 2016)；预测依赖情景；可持续是规范概念，三角之内往哪走是价值问题 (WCED, 1987; Campbell, 1996)。
+**Urban ecology, sustainability, and resilience** Core assumption: cities are coupled social–ecological systems of people and nature, with matter and energy flowing across scales; cities are both sources of environmental problems and sites of solution (Grimm et al., 2008; Rees & Wackernagel, 1996). Typical questions: how to measure and mitigate the heat island, the ecological cost of urban expansion, the relation between density and emissions, and resilience for whom (Oke, 1982; Stewart & Oke, 2012; Seto et al., 2012; Glaeser & Kahn, 2010; Meerow et al., 2016). Representative citations: WCED (1987), Holling (1973), Grimm et al. (2008), IPCC (2022), Meerow et al. (2016). Limitations: many concepts, few measurements—urban resilience lacks measurement tools (Meerow et al., 2016); projections depend on scenarios; sustainability is a normative concept, and where to go within the triangle is a question of values (WCED, 1987; Campbell, 1996).
 
-**复杂系统与定量城市科学**　核心假设：城市是大量异质个体互动的复杂适应系统，标度、网络与流等宏观规律从微观互动中涌现 (Batty, 2008, 2013b; Bettencourt, 2021)。典型问题：城市规模与产出/成本的关系、街道网络与人类移动的规律、如何用模型做情景比较 (Bettencourt et al., 2007; González et al., 2008; Porta et al., 2006; Wegener, 1994)。代表引用：Schelling (1971)、Krugman (1991)、Batty (2008)、Bettencourt et al. (2007)、Bettencourt (2013)、Arcaute et al. (2015)。局限：标度指数的普适性有争议、对边界敏感 (Arcaute et al., 2015)；模型多为说明性的，不是经计量检验的实证结论 (Schelling, 1971; Batty, 2013b)；对制度与历史解释弱 (Bettencourt, 2021)。
+**Complex systems and quantitative urban science** Core assumption: the city is a complex adaptive system of many heterogeneous interacting individuals, and macro regularities such as scaling, networks, and flows emerge from micro interaction (Batty, 2008, 2013b; Bettencourt, 2021). Typical questions: how city size relates to output and costs, the regularities of street networks and human mobility, and how to use models for scenario comparison (Bettencourt et al., 2007; González et al., 2008; Porta et al., 2006; Wegener, 1994). Representative citations: Schelling (1971), Krugman (1991), Batty (2008), Bettencourt et al. (2007), Bettencourt (2013), Arcaute et al. (2015). Limitations: the universality of scaling exponents is contested and sensitive to boundaries (Arcaute et al., 2015); models are mostly illustrative, not econometrically tested empirical findings (Schelling, 1971; Batty, 2013b); weak on institutional and historical explanation (Bettencourt, 2021).
 
-**中国城市化研究传统**　核心假设：中国城市化是规模空前的制度实验，户籍、土地制度与规划体制塑造了独特的空间过程，通用理论要过制度这一关 (Friedmann, 2006; Chan & Zhang, 1999; Lin & Ho, 2005)。典型问题：户籍如何分割人口与公共服务、土地财政如何驱动扩张、规划为何为增长服务、城中村与城乡结合部如何形成 (Wu, 2015; Hsing, 2010; Lin & Ho, 2005; Bai et al., 2014)。代表引用：Friedmann (2006)、Chan & Zhang (1999)、Lin & Ho (2005)、Seto & Kaufmann (2003)、Hsing (2010)、Wu (2015)。局限：制度变化快，政策分析容易过时（Chan & Zhang 的 1999 年分析不描述当前户籍）；案例多集中在大都市边缘，不能当全国统计结论 (Hsing, 2010)；统计口径与行政区划的坑要先处理。
+**The Chinese urbanization research tradition** Core assumption: Chinese urbanization is an institutional experiment of unprecedented scale; the household registration (hukou) system, land institutions, and the planning system shape distinctive spatial processes, and general theories have to pass through the gate of institutions (Friedmann, 2006; Chan & Zhang, 1999; Lin & Ho, 2005). Typical questions: how hukou divides population and public services, how land finance drives expansion, why planning serves growth, and how urban villages and urban–rural fringe areas form (Wu, 2015; Hsing, 2010; Lin & Ho, 2005; Bai et al., 2014). Representative citations: Friedmann (2006), Chan & Zhang (1999), Lin & Ho (2005), Seto & Kaufmann (2003), Hsing (2010), Wu (2015). Limitations: institutions change fast and policy analysis goes stale easily (the 1999 analysis of Chan & Zhang does not describe current hukou); cases concentrate at metropolitan fringes and cannot stand as national statistical conclusions (Hsing, 2010); statistical definitions and administrative division pitfalls must be handled first.
 
-## 研究框架
+## Research frameworks
 
-**集聚经济**：靠近带来共享、匹配、学习三种微观机制 (Marshall, 1890; Duranton & Puga, 2004)；效应随地理尺度迅速衰减，在几英里内最强 (Rosenthal & Strange, 2004)。研究上先问机制、再问尺度、再看识别——工人分类与双向因果是主要偏误 (Combes et al., 2010; Combes et al., 2011)；收益端看工资与生产率，成本端看房价、拥堵等不经济 (Ahlfeldt & Pietrostefani, 2019; Glaeser & Gottlieb, 2009)。
+**Agglomeration economies**: Proximity brings three micro mechanisms—sharing, matching, and learning (Marshall, 1890; Duranton & Puga, 2004); effects decay rapidly with geographic scale and are strongest within a few miles (Rosenthal & Strange, 2004). In research, ask mechanism first, then scale, then identification—worker sorting and reverse causality are the main biases (Combes et al., 2010; Combes et al., 2011); on the benefit side look at wages and productivity, on the cost side at diseconomies such as house prices and congestion (Ahlfeldt & Pietrostefani, 2019; Glaeser & Gottlieb, 2009).
 
-**城市标度律**：用幂律关系描述指标随人口的变化——专利、工资、GDP 等超线性，道路、管线等基础设施亚线性 (Bettencourt et al., 2007)；理论解释是交互收益与跨越距离的成本相平衡 (Bettencourt, 2013)。边界定义会改变指数 (Arcaute et al., 2015)，所以只引用定性的方向，不用具体指数做预测。
+**Urban scaling laws**: Power-law relations describe how indicators change with population—patents, wages, and GDP are superlinear, infrastructure such as roads and pipes sublinear (Bettencourt et al., 2007); the theoretical explanation is a balance between interaction benefits and the cost of distance (Bettencourt, 2013). Boundary definitions change the exponents (Arcaute et al., 2015), so cite only the qualitative direction and do not use specific exponents for prediction.
 
-**土地利用—交通互动（四阶段模型）**：可达性决定土地用途与地价 (Hansen, 1959; Alonso, 1964)；可操作的土地利用—交通模型从 Lowry (1964) 的三个子模型迭代开始，Wegener (1994) 综述十多个综合模型并给出评估框架，经典出行预测把需求拆成生成、分布、方式划分与路网分配四阶段。建成环境对出行的单个变量弹性很小、多变量叠加才可能大 (Cervero & Kockelman, 1997; Ewing & Cervero, 2010)；长期看新增道路会被新增里程吃掉 (Duranton & Turner, 2011)。
+**Land-use–transport interaction (four-stage model)**: Accessibility determines land use and land value (Hansen, 1959; Alonso, 1964); operational land-use–transport models begin with the iteration of the three submodels of Lowry (1964); Wegener (1994) reviews more than ten integrated models and gives an evaluation framework; classical travel forecasting splits demand into four stages: generation, distribution, mode split, and network assignment. The elasticity of any single built-environment variable for travel is small; only stacked variables may be large (Cervero & Kockelman, 1997; Ewing & Cervero, 2010); in the long run new roads are eaten up by new mileage (Duranton & Turner, 2011).
 
-**住房过滤与绅士化**：住房供给弹性决定需求冲击变成房价还是人口 (Saiz, 2010; Glaeser & Gyourko, 2018)；绅士化有地租差/资本回流 (Smith, 1979) 与居民偏好/迁入者构成变化 (Freeman, 2005) 两派解释；直接驱逐的证据有限，间接排斥更难测 (Freeman, 2005; Lees et al., 2008)。空间错配把住宅隔离与就业可达连起来 (Kain, 1968; Massey & Denton, 1988)。
+**Housing filtering and gentrification**: Housing supply elasticity determines whether a demand shock becomes house prices or population (Saiz, 2010; Glaeser & Gyourko, 2018); gentrification has two families of explanation—the rent gap / capital flow-back story (Smith, 1979) and the resident-preference / in-mover composition story (Freeman, 2005); evidence on direct displacement is limited, and indirect exclusion is harder to measure (Freeman, 2005; Lees et al., 2008). Spatial mismatch links residential segregation to job accessibility (Kain, 1968; Massey & Denton, 1988).
 
-**邻里效应**：邻里通过社会互动、制度资源与集体效能影响居民与儿童结果 (Sampson et al., 2002; Sampson, 2012)；最大难题是选择偏误，MTO 随机实验给出因果证据、暴露时长是关键 (Ludwig et al., 2011; Chetty et al., 2016)；描述性的地理相关不能识别因果机制 (Chetty et al., 2014)。
+**Neighborhood effects**: Neighborhoods affect residents and children's outcomes through social interaction, institutional resources, and collective efficacy (Sampson et al., 2002; Sampson, 2012); the biggest difficulty is selection bias; the MTO randomized experiment provides causal evidence, and exposure duration is key (Ludwig et al., 2011; Chetty et al., 2016); descriptive geographic correlations cannot identify causal mechanisms (Chetty et al., 2014).
 
-**可持续与韧性**：可持续看代际公平与规划师三角的取舍 (WCED, 1987; Campbell, 1996)；城市生态看社会—生态耦合与多尺度效应 (Grimm et al., 2008)；韧性是吸收扰动后维持功能、适应并转型 (Holling, 1973; Meerow et al., 2016)。紧凑形态与公交导向可大幅减排 (IPCC, 2022)，高密度、依赖公交的城市人均碳排放更低 (Glaeser & Kahn, 2010)；但"为谁韧性"是价值判断 (Meerow et al., 2016)。
+**Sustainability and resilience**: Sustainability concerns intergenerational equity and the trade-offs of the planner's triangle (WCED, 1987; Campbell, 1996); urban ecology concerns social–ecological coupling and multiscale effects (Grimm et al., 2008); resilience is maintaining function after absorbing a disturbance, adapting, and transforming (Holling, 1973; Meerow et al., 2016). Compact form and transit orientation can cut emissions substantially (IPCC, 2022), and high-density, transit-reliant cities have lower per-capita carbon emissions (Glaeser & Kahn, 2010); but "resilience for whom" is a value judgment (Meerow et al., 2016).
 
-## 典型流程
+## Typical workflow
 
-1. **问题与理论**：从三个根本问题出发 (Scott & Storper, 2015)；先查综述与元分析，别重复已回答的问题 (Ewing & Cervero, 2010; Ahlfeldt & Pietrostefani, 2019)；把主张拆成经验、机制、价值三类 (Campbell, 1996)。
-2. **研究设计**：按问题选设计——案例（单案例/比较历史）、准实验或计量（IV/DID/RD/面板）、模拟（可计算模型/ABM）或混合；先写清识别假设与竞争性解释 (Combes et al., 2011; Wegener, 1994)。
-3. **数据**：列出需要的变量与图层，先查口径、覆盖与可得性；大数据与小数据互补 (Batty, 2013a)。
-4. **采集、清洗与空间关联**：统一空间单元与边界、统计口径、时间与价格基准；地理编码；处理缺失与异常。
-5. **分析**：描述与可视化 → 模型估计、模拟或文本编码；报告效应量与不确定性，不只报显著性。
-6. **稳健性与异质性**：换边界、换样本、换权重、换设定 (Arcaute et al., 2015)；分尺度、分人群看异质性 (Combes et al., 2010)。
-7. **政策/设计含义**：把结果放回机制与适用条件；价值取舍明说 (Campbell, 1996)；给区间与参照类别 (Flyvbjerg, 2014)。
+1. **Question and theory**: Start from the three fundamental questions (Scott & Storper, 2015); check reviews and meta-analyses first so as not to repeat answered questions (Ewing & Cervero, 2010; Ahlfeldt & Pietrostefani, 2019); split claims into empirical, mechanistic, and value kinds (Campbell, 1996).
+2. **Research design**: Choose the design by question—case (single case / comparative history), quasi-experimental or econometric (IV/DID/RD/panel), simulation (computable model / ABM), or mixed; write down the identification assumptions and competing explanations first (Combes et al., 2011; Wegener, 1994).
+3. **Data**: List the variables and layers you need; check definitions, coverage, and availability first; big data and small data complement each other (Batty, 2013a).
+4. **Collection, cleaning, and spatial linkage**: Harmonize spatial units and boundaries, statistical definitions, time, and price bases; geocode; handle missing and anomalous values.
+5. **Analysis**: Description and visualization → model estimation, simulation, or text coding; report effect sizes and uncertainty, not just significance.
+6. **Robustness and heterogeneity**: Change boundaries, samples, weights, and specifications (Arcaute et al., 2015); examine heterogeneity by scale and by population group (Combes et al., 2010).
+7. **Policy/design implications**: Put results back into mechanisms and applicability conditions; state value trade-offs openly (Campbell, 1996); give ranges and reference classes (Flyvbjerg, 2014).
 
-## 常用数据
+## Commonly used data
 
-| 数据类型 | 来源/例子 | 典型用途 | 主要局限 |
+| Data type | Source/examples | Typical use | Main limitations |
 |---|---|---|---|
-| 普查与统计年鉴 | 人口普查、经济普查、城市统计年鉴 | 人口/经济/住房结构、跨城市面板比较 | 统计口径与行政区划变动；小尺度多需汇总，MAUP 与抽样误差【经验】 |
-| 土地/经济普查与审批 | 土地利用变更、出让与规划许可 | 城市扩张、土地财政、用途变化 | 登记口径不一、不覆盖全部存量，时效与可得性差 (Lin & Ho, 2005) |
-| 遥感与夜光 | Landsat/NPP-VIIRS 夜光、地表覆盖 | 建成区识别、扩张与人类活动代理 | 分辨率与分类误差；夜光只是活动代理；预测有不确定性 (Seto et al., 2012) |
-| POI/路网 | 地图 POI、OpenStreetMap 路网 | 设施可达性、密度/多样性、街道形态 | 平台覆盖与更新偏差；商业 POI 不等于全部设施；路网层级不全 (Porta et al., 2006) |
-| 交通刷卡/手机/GPS | 公交 IC 卡、手机信令、车载 GPS | 通勤与出行、移动与集聚 | 单一运营商/人群的覆盖偏差、定位误差；结论是群体统计 (González et al., 2008) |
-| 住房成交与租金 | 交易登记、中介挂牌、租金调查 | 房价、住房负担、绅士化、供给弹性 | 挂牌价≠成交价、样本选择；部分城市数据不公开 (Glaeser & Gyourko, 2018) |
-| 问卷/访谈/案例 | 社区调查、系统观察、访谈、民族志 | 机制、意义、邻里社会过程、公共空间使用 | 自选择与回忆偏差；样本小、外推有限 (Gans, 1962; Whyte, 1980; Sampson, 2012) |
-| 政策文本与制度资料 | 规划文件、法规、制度史、政府工作报告 | 制度与空间生产、规划意图 | 文本不等于执行，需与访谈/统计交叉验证 (Wu, 2015; Scott, 1998) |
+| Censuses and statistical yearbooks | Population census, economic census, urban statistical yearbooks | Population/economic/housing structure; cross-city panel comparison | Changing statistical definitions and administrative divisions; small-scale data often must be aggregated; MAUP and sampling error [Experience] |
+| Land/economic censuses and permits | Land-use change, land transfer, and planning permits | Urban expansion, land finance, use change | Inconsistent registration definitions; does not cover the whole stock; poor timeliness and availability (Lin & Ho, 2005) |
+| Remote sensing and nighttime lights | Landsat/NPP-VIIRS nighttime lights, land cover | Built-up area identification, expansion, proxy for human activity | Resolution and classification error; nighttime lights are only a proxy for activity; prediction is uncertain (Seto et al., 2012) |
+| POI / road networks | Map POIs, OpenStreetMap road networks | Facility accessibility, density/diversity, street form | Platform coverage and update bias; commercial POIs are not all facilities; incomplete road hierarchy (Porta et al., 2006) |
+| Transit smart cards / mobile phones / GPS | Transit IC cards, mobile phone signaling, vehicle GPS | Commuting and travel, mobility and agglomeration | Coverage bias for a single operator or population, location error; conclusions are group statistics (González et al., 2008) |
+| Housing transactions and rents | Transaction records, brokerage listings, rent surveys | House prices, housing affordability, gentrification, supply elasticity | Listing price ≠ transaction price, sample selection; data for some cities are not public (Glaeser & Gyourko, 2018) |
+| Surveys / interviews / cases | Community surveys, systematic observation, interviews, ethnography | Mechanisms, meaning, neighborhood social processes, public space use | Self-selection and recall bias; small samples, limited generalizability (Gans, 1962; Whyte, 1980; Sampson, 2012) |
+| Policy texts and institutional materials | Planning documents, statutes, institutional histories, government work reports | Institutions and the production of space, planning intent | Text is not implementation; needs cross-validation with interviews/statistics (Wu, 2015; Scott, 1998) |
 
-## 常用方法
+## Commonly used methods
 
-| 方法族 | 何时用 | 代表做法 | 局限 |
+| Method family | When to use | Representative practice | Limitations |
 |---|---|---|---|
-| 因果识别（IV/DID/RD/面板） | 回答政策、设施或集聚的因果效应 | 工具变量、双重差分、断点回归、固定效应与事件研究 | 排除性约束不可检验、外推有限；工人分类与双向因果 (Combes et al., 2010; Combes et al., 2011; Duranton & Turner, 2011) |
-| 实验与准实验 | 随机化可行，或政策形成断点 | 随机对照（MTO）、自然实验 | 成本与伦理限制、外推有限；随机的是券不是邻里 (Ludwig et al., 2011; Chetty et al., 2016) |
-| 空间分析与 GIS/形态测度 | 要处理空间依赖、边界与形态 | 空间自相关与回归、街道网络中心性、空间句法、密度与形状指标 | 空间权重设定敏感、MAUP；中心性≠流量 (Porta et al., 2006; Hillier et al., 1993; Arcaute et al., 2015) |
-| 可计算城市模型/ABM | 做情景比较与机制实验 | 土地利用—交通模型、元胞自动机、多主体模拟 | 校验与参数不确定；模型是实验室不是预言机 (Lowry, 1964; Wegener, 1994; Batty, 2013b; Schelling, 1971) |
-| 定性案例/比较历史/民族志 | 要理解过程、意义与制度 | 参与观察、访谈、档案与比较历史 | 外推有限、可复现性弱、案例选择偏差 (Gans, 1962; Scott, 1998; Hsing, 2010) |
-| 问卷/观察/实验 | 要测行为、感知与社会过程 | 系统观察、认知地图、加速度计、社会调查 | 横截面相关、自选择、回忆偏差 (Lynch, 1960; Whyte, 1980; Sallis et al., 2016; Sampson, 2012) |
-| 标度与描述分析 | 找宏观规律、做预测基线 | 幂律拟合、密度梯度、分布与网络统计 | 相关不等于因果；对边界与样本敏感 (Batty, 2008; Bettencourt et al., 2007; Arcaute et al., 2015) |
+| Causal identification (IV/DID/RD/panel) | Answering causal effects of policy, facilities, or agglomeration | Instrumental variables, difference-in-differences, regression discontinuity, fixed effects and event studies | Exclusion restriction untestable, limited generalizability; worker sorting and reverse causality (Combes et al., 2010; Combes et al., 2011; Duranton & Turner, 2011) |
+| Experiments and quasi-experiments | Randomization is feasible, or policy creates a discontinuity | Randomized controlled (MTO), natural experiments | Cost and ethical constraints, limited generalizability; what is randomized is the voucher, not the neighborhood (Ludwig et al., 2011; Chetty et al., 2016) |
+| Spatial analysis and GIS / morphological measurement | Handling spatial dependence, boundaries, and form | Spatial autocorrelation and regression, street network centrality, space syntax, density and shape indicators | Sensitive to spatial weight specification, MAUP; centrality ≠ flow (Porta et al., 2006; Hillier et al., 1993; Arcaute et al., 2015) |
+| Computable urban models / ABM | Scenario comparison and mechanism experiments | Land-use–transport models, cellular automata, agent-based simulation | Validation and parameter uncertainty; the model is a laboratory, not an oracle (Lowry, 1964; Wegener, 1994; Batty, 2013b; Schelling, 1971) |
+| Qualitative cases / comparative history / ethnography | Understanding process, meaning, and institutions | Participant observation, interviews, archives, and comparative history | Limited generalizability, weak reproducibility, case-selection bias (Gans, 1962; Scott, 1998; Hsing, 2010) |
+| Surveys / observation / experiments | Measuring behavior, perception, and social processes | Systematic observation, cognitive maps, accelerometers, social surveys | Cross-sectional correlation, self-selection, recall bias (Lynch, 1960; Whyte, 1980; Sallis et al., 2016; Sampson, 2012) |
+| Scaling and descriptive analysis | Finding macro regularities, building a prediction baseline | Power-law fitting, density gradients, distribution and network statistics | Correlation is not causation; sensitive to boundary and sample (Batty, 2008; Bettencourt et al., 2007; Arcaute et al., 2015) |
 
-## 数据处理
+## Data processing
 
-- **空间单元与边界**：先确定分析单元（区县、街道、网格、街区、交通分析区），内外边界不能混用；报告至少两种边界下的结果 (Arcaute et al., 2015)。
-- **统计口径统一**：行政区划调整、城乡划分、常住/户籍/流动人口口径不同；跨年比较先做区划与口径对照表【经验】，中国研究尤其要核对统计年鉴口径 (Chan & Zhang, 1999)。
-- **价格、通胀与人口权重**：跨年金额用价格指数平减；分清总量与人均；人口加权与面积加权会改变结论【经验】。
-- **地理编码**：地址→坐标的匹配率与偏移；POI 与地址库版本；多源坐标不一致时保留匹配率与误差报告。
-- **分类体系**：用地分类、行业分类、职业分类的版本差异；土地覆盖与局地气候区分类要报告分类方案与精度 (Stewart & Oke, 2012; Seto et al., 2012)。
-- **面板匹配**：行政区划代码变更、企业与个体迁移、样本轮换；匹配后检查平衡面板与幸存者偏差【经验】。
-- **缺失与稳健性**：空间缺失往往非随机；插补要说明假设；做替换、剔除、边界、权重四类敏感性 (Arcaute et al., 2015; Handy & Niemeier, 1997)。
+- **Spatial units and boundaries**: Decide the analysis unit first (district/county, subdistrict, grid, block, traffic analysis zone); internal and external boundaries must not be mixed; report results under at least two boundaries (Arcaute et al., 2015).
+- **Harmonizing statistical definitions**: Administrative division adjustments, urban–rural classification, and resident/hukou/floating population definitions differ; for cross-year comparison first build a concordance table of divisions and definitions [Experience]; Chinese research in particular must check statistical yearbook definitions (Chan & Zhang, 1999).
+- **Prices, inflation, and population weights**: Deflate cross-year monetary amounts with a price index; distinguish totals from per-capita figures; population weighting and area weighting change conclusions [Experience].
+- **Geocoding**: Match rate and offset from address to coordinates; versions of POI and address databases; when coordinates from multiple sources disagree, keep the match rate and error report.
+- **Classification systems**: Version differences in land-use, industry, and occupation classifications; for land cover and local climate zone classification, report the classification scheme and accuracy (Stewart & Oke, 2012; Seto et al., 2012).
+- **Panel matching**: Changes in administrative division codes, firm and individual moves, sample rotation; after matching, check balanced panels and survivor bias [Experience].
+- **Missing data and robustness**: Spatial missingness is often non-random; imputation must state its assumptions; run four types of sensitivity checks—substitution, exclusion, boundary, and weighting (Arcaute et al., 2015; Handy & Niemeier, 1997).
 
-## 评价指标
+## Evaluation indicators
 
-| 指标 | 衡量什么 | 注意 |
+| Indicator | What it measures | Notes |
 |---|---|---|
-| 密度/规模 | 人口、就业、建成区密度与城市规模 | 密度效应稳定为正，但伴随房价、拥堵等不经济 (Ahlfeldt & Pietrostefani, 2019; Batty, 2008) |
-| 可达性 | 到就业、设施、公交等机会的潜在可达 | 机会分布、阻抗与尺度要声明；没有唯一正确度量 (Hansen, 1959; Handy & Niemeier, 1997) |
-| 通勤/出行 | 出行距离、方式分担、出行生成、拥堵 | 建成环境弹性小 (Ewing & Cervero, 2010)；新增道路长期被诱导需求吃掉 (Duranton & Turner, 2011) |
-| 隔离指数 | 均衡、接触、集中、中心化、聚集五个维度 | 维度不可互相替代，一个指数说不完整；格局不能反推动机 (Massey & Denton, 1988; Schelling, 1971) |
-| 住房负担 | 房价收入比、租金负担、供给弹性 | 名义与实际、自有与租赁要分开；供给弹性低的城市需求冲击表现为房价 (Saiz, 2010; Glaeser & Gyourko, 2018) |
-| 地价 | 竞租与地价梯度、土地出让价 | 梯度是机制说明而非预测 (Alonso, 1964)；地租差与再开发 (Smith, 1979) |
-| 工资溢价/集聚 | 城市规模—工资弹性、生产率优势 | 必须处理工人分类与生活成本；空间均衡下工资差会被房价抵消 (Combes et al., 2010; Glaeser & Gottlieb, 2009) |
-| 创新/专利 | 专利、创业、产业多样化 | 专利只是创新的代理；超线性标度有争议 (Bettencourt et al., 2007; Glaeser et al., 1992; Jacobs, 1969) |
-| 标度指数 | 指标随人口幂律的指数 | 对城市边界与指标结构敏感；引用方向、不引用具体值 (Bettencourt et al., 2007; Arcaute et al., 2015) |
-| 公平/可持续/韧性 | 基尼、空间正义、碳排放、韧性能力 | 规范性概念，先问"对谁、何种扰动、什么时间尺度" (Harvey, 2008; WCED, 1987; Meerow et al., 2016; Glaeser & Kahn, 2010) |
+| Density / size | Population, employment, built-up density, and city size | Density effects are consistently positive but come with diseconomies such as house prices and congestion (Ahlfeldt & Pietrostefani, 2019; Batty, 2008) |
+| Accessibility | Potential access to jobs, facilities, transit, and other opportunities | State the opportunity distribution, impedance, and scale; there is no single correct measure (Hansen, 1959; Handy & Niemeier, 1997) |
+| Commuting / travel | Trip distance, mode share, trip generation, congestion | Built-environment elasticities are small (Ewing & Cervero, 2010); new roads are absorbed by induced demand in the long run (Duranton & Turner, 2011) |
+| Segregation indices | Five dimensions: evenness, exposure, concentration, centralization, clustering | The dimensions are not substitutable; one index cannot tell the whole story; pattern cannot be inverted to motive (Massey & Denton, 1988; Schelling, 1971) |
+| Housing affordability | Price-to-income ratio, rent burden, supply elasticity | Separate nominal from real, owner-occupied from rental; in low-elasticity cities, demand shocks show up as prices (Saiz, 2010; Glaeser & Gyourko, 2018) |
+| Land prices | Bid rent and land price gradients, land transfer prices | The gradient is a mechanism illustration, not a prediction (Alonso, 1964); rent gap and redevelopment (Smith, 1979) |
+| Wage premium / agglomeration | City size–wage elasticity, productivity advantage | Must handle worker sorting and cost of living; under spatial equilibrium, wage gaps are offset by house prices (Combes et al., 2010; Glaeser & Gottlieb, 2009) |
+| Innovation / patents | Patents, entrepreneurship, industrial diversity | Patents are only a proxy for innovation; superlinear scaling is contested (Bettencourt et al., 2007; Glaeser et al., 1992; Jacobs, 1969) |
+| Scaling exponents | The exponent of the power law relating an indicator to population | Sensitive to city boundaries and indicator structure; cite the direction, not specific values (Bettencourt et al., 2007; Arcaute et al., 2015) |
+| Equity / sustainability / resilience | Gini, spatial justice, carbon emissions, resilience capacity | Normative concepts: first ask "for whom, to what disturbance, on what time scale" (Harvey, 2008; WCED, 1987; Meerow et al., 2016; Glaeser & Kahn, 2010) |
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the discipline sees it | Evidence |
 |---|---|---|
-| 城市研究就是规划研究 | 城市科学是多范式集合，经济学、社会学、生态、复杂系统各有假设与证据标准 | (Scott & Storper, 2015; Bettencourt, 2021) |
-| 存在一个万能的城市理论 | 没有；范式之间对"什么算解释"有分歧，先认传统再谈证据 | (Scott & Storper, 2015) |
-| 数据够多就不用理论 | 大数据缺理论、带样本与伦理偏差；规划仍需小数据 | (Batty, 2013a; Kitchin, 2013) |
-| 有相关就有因果 | 自选择、分类、双向因果是常态；先写清识别策略 | (Combes et al., 2010; Combes et al., 2011) |
-| 指标越客观越好 | 指标是理论的具体化；边界、尺度、目的决定结论 | (Arcaute et al., 2015; Handy & Niemeier, 1997) |
-| 模拟就是预测 | 模型是实验室；用于情景比较与机制检验 | (Batty, 2013b; Wegener, 1994) |
-| 案例研究不算科学 | 定性研究提供机制、意义与制度过程；但要说明外推边界 | (Gans, 1962; Scott, 1998; Hsing, 2010) |
-| 国外理论可以直接套中国 | 户籍、双轨土地与规划体制是制度前提 | (Chan & Zhang, 1999; Lin & Ho, 2005; Wu, 2015) |
+| Urban research is planning research | Urban science is a collection of multiple paradigms; economics, sociology, ecology, and complex systems each have their own assumptions and evidentiary standards | (Scott & Storper, 2015; Bettencourt, 2021) |
+| There is one universal theory of the city | No; paradigms disagree on what counts as explanation; identify the tradition first, then the evidence | (Scott & Storper, 2015) |
+| With enough data you don't need theory | Big data lacks theory and carries sampling and ethical biases; planning still needs small data | (Batty, 2013a; Kitchin, 2013) |
+| Correlation implies causation | Self-selection, sorting, and reverse causality are the norm; write down the identification strategy first | (Combes et al., 2010; Combes et al., 2011) |
+| The more objective the indicator, the better | Indicators are concretized theory; boundary, scale, and purpose determine the conclusion | (Arcaute et al., 2015; Handy & Niemeier, 1997) |
+| Simulation is prediction | The model is a laboratory, used for scenario comparison and mechanism testing | (Batty, 2013b; Wegener, 1994) |
+| Case study is not science | Qualitative research supplies mechanisms, meaning, and institutional process, but must state the boundaries of generalization | (Gans, 1962; Scott, 1998; Hsing, 2010) |
+| Foreign theory can be applied directly to China | Hukou, the dual-track land system, and the planning system are institutional preconditions | (Chan & Zhang, 1999; Lin & Ho, 2005; Wu, 2015) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **标度律的普适性**（有争议）：Bettencourt et al. (2007) 的超线性标度、Bettencourt (2013) 的理论，对阵 Arcaute et al. (2015) 的边界检验；引用定性方向，不引用具体指数。
-- **集聚机制谁更重要**（有争议）：共享、匹配、学习三种机制缺乏公认的量化比较 (Duranton & Puga, 2004; Rosenthal & Strange, 2004)。
-- **绅士化：资本还是人**（有争议）：Smith (1979) 的地租差对阵 Freeman (2005) 的继替解释；直接驱逐证据有限，间接排斥难测。
-- **韧性、可持续的规范性**（概念争议）：为谁韧性、何种均衡、什么时间尺度 (Meerow et al., 2016)；三角取舍是价值问题 (Campbell, 1996)。
-- **因果识别方法的前沿**（初步）：Combes et al. (2011) 之后的新识别策略与新数据不在本表；引用时标"前沿、初步"，不凭记忆补文献。
+- **The universality of scaling laws** (contested): the superlinear scaling of Bettencourt et al. (2007) and the theory of Bettencourt (2013) versus the boundary test of Arcaute et al. (2015); cite the qualitative direction, not specific exponents.
+- **Which agglomeration mechanism matters more** (contested): the three mechanisms of sharing, matching, and learning lack an agreed quantitative comparison (Duranton & Puga, 2004; Rosenthal & Strange, 2004).
+- **Gentrification: capital or people** (contested): the rent gap of Smith (1979) versus the succession explanation of Freeman (2005); evidence on direct displacement is limited, and indirect exclusion is hard to measure.
+- **The normativity of resilience and sustainability** (conceptual controversy): resilience for whom, which equilibrium, what time scale (Meerow et al., 2016); trade-offs in the triangle are a matter of values (Campbell, 1996).
+- **Frontier of causal identification methods** (preliminary): new identification strategies and new data after Combes et al. (2011) are not in this table; when citing, mark it as "frontier, preliminary" and do not fill in literature from memory.
 
-## 引用边界
+## Citation boundaries
 
-- 本文件的框架性判断以 `source-notes.md` 的要点卡为准。Scott & Storper (2015) 的三个问题是理论框架，Bettencourt (2021) 是教科书式综合，二者都不是实证结论。
-- Batty (2013a) 是大数据评论，Batty (2013b) 是复杂系统专著，别混。
-- Combes et al. (2011) 是方法综述，不提供具体城市结论；"分类是更大偏误"出自 Combes et al. (2010)，不是 Combes et al. (2011)。Combes et al. (2010) 是法国数据的方法论章节。
-- Lowry (1964) 与 Wegener (1994) 是模型传统的源头与 1994 年的综述，不是对当前模型的评价。
-- 标度、隔离、可达性指标对边界与定义敏感：引用方向与机制，不背具体指数 (Arcaute et al., 2015; Handy & Niemeier, 1997; Massey & Denton, 1988)。
-- 中国研究的制度分析有时效性：Chan & Zhang (1999) 不描述当前户籍；Lin & Ho (2005) 数据截至 2000 年前后；制度变化见 Wu (2015)。
-- 定性观察多为单城市、小样本，外推要谨慎 (Lynch, 1960; Whyte, 1980; Gans, 1962)。
+- The framework judgments in this file follow the note cards in `source-notes.md`. The three questions of Scott & Storper (2015) are a theoretical framework, and Bettencourt (2021) is a textbook-style synthesis; neither is an empirical finding.
+- Batty (2013a) is a commentary on big data; Batty (2013b) is a monograph on complex systems—do not confuse them.
+- Combes et al. (2011) is a methodological review and provides no specific city-level findings; "sorting is the larger bias" comes from Combes et al. (2010), not Combes et al. (2011). Combes et al. (2010) is a methodological chapter using French data.
+- Lowry (1964) and Wegener (1994) are the source of the modeling tradition and a 1994 review, not an assessment of current models.
+- Scaling, segregation, and accessibility indicators are sensitive to boundaries and definitions: cite the direction and mechanism, not specific exponents (Arcaute et al., 2015; Handy & Niemeier, 1997; Massey & Denton, 1988).
+- Institutional analysis in Chinese studies has a shelf life: Chan & Zhang (1999) does not describe current hukou; Lin & Ho (2005) data run to around 2000; for institutional change see Wu (2015).
+- Qualitative observations are mostly single-city and small-sample; generalize with caution (Lynch, 1960; Whyte, 1980; Gans, 1962).

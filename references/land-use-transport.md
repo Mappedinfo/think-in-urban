@@ -1,161 +1,161 @@
-# 土地利用与交通：交通和土地怎么互相塑造
+# Land Use and Transport: How Transport and Land Shape Each Other
 
-回答"可达性与地价、建成环境与出行、拥堵、TOD、紧凑城市、交通与健康、公交网络"的问题。用户问修路、地铁修到
-哪、TOD 怎么做时读。关联文件：`city-as-complex-system.md`（街道网络）、`environment-climate-sustainability.md`
-（排放）、`housing-segregation-gentrification.md`（住房）、`urban-data-methods.md`（模型评估）。
+For questions about accessibility and land prices, the built environment and travel, congestion, TOD, compact cities, transport and health, or transit networks. Read when the user asks about
+building roads, where the subway should go, or how to do TOD. Related files: `city-as-complex-system.md` (street networks), `environment-climate-sustainability.md`
+(emissions), `housing-segregation-gentrification.md` (housing), `urban-data-methods.md` (model evaluation).
 
-## 核心观点
+## Core arguments
 
-1. **交通通过可达性塑造土地：可达性高的地方被开发为更高强度的用途，地价与用途随可达性改变。**
-   Hansen (1959) 提出"可达性"——一个地点与其他地点发生相互作用的潜力——并论证可达性决定土地用途与
-   土地价值：可达性高的地点被开发为更高强度的用途；这是土地利用—交通模型的核心机制。Alonso (1964)
-   的竞租模型把它讲成家庭在土地面积与通勤成本之间的权衡：地价由中心向外递减，用途由竞租能力决定。
-   推论：修地铁或快速路，最先变化的是沿线地价与用途；地价上涨是政策要面对的结果。证据强度：机制
-   共识；Alonso 单中心、无外部性强假设，用来说明机制而非预测现实城市。
+1. **Transport shapes land through accessibility: highly accessible locations are developed for higher-intensity uses, and land prices and uses change with accessibility.**
+   Hansen (1959) proposed "accessibility"—the potential of a location to interact with other locations—and argued that accessibility determines land use and
+   land value: highly accessible locations are developed for higher-intensity uses; this is the core mechanism of land-use–transport models. The bid-rent model of Alonso (1964)
+   frames it as households trading off land area against commuting cost: land prices decline from the center outward, and uses are determined by ability to pay rent.
+   Implication: when a subway or expressway is built, the first things to change are land prices and uses along the corridor; rising land prices are a result policy has to confront. Strength of evidence: mechanism
+   consensus; Alonso's assumptions of a monocentric city and no externalities are strong, and the model is used to explain the mechanism rather than to predict real cities.
 
-2. **可达性怎么量是规范问题：没有唯一正确的指标，度量必须跟着评估目的走。** Handy & Niemeier (1997)
-   在学术文献与规划实践之间搭桥：提出可达性绩效度量的一般框架，梳理必须处理的问题——机会的空间
-   分布、需求、出行阻抗、个人与地点尺度——并用两个案例说明取径。推论：同一项工程，"到最近医院的
-   距离"与"30 分钟内能到的岗位数"会给出完全不同的结论。证据强度：方法论共识；没有标准指标。
+2. **How to measure accessibility is a normative question: there is no single correct indicator, and measurement must follow the purpose of the evaluation.** Handy & Niemeier (1997)
+   bridge the academic literature and planning practice: they propose a general framework for accessibility performance measures and lay out the issues that must be addressed—the spatial
+   distribution of opportunities, demand, travel impedance, and the individual and place scales—and illustrate the approach with two cases. Implication: for the same project, "distance to the nearest hospital"
+   and "number of jobs reachable within 30 minutes" will yield completely different conclusions. Strength of evidence: methodological consensus; there is no standard indicator.
 
-3. **建成环境对出行有影响，但单个变量的弹性很小；叠加起来才可能大。** Cervero & Kockelman (1997)
-   提出"3D"框架——密度（density）、多样性（diversity）、设计（design）——并用旧金山湾区数据表明，
-   三者对机动车出行需求有显著但很小的弹性。Ewing & Cervero (2010) 对截至 2009 年的文献做元分析：
-   没有任何一个建成环境变量的加权平均弹性绝对值超过 0.39，但多个变量叠加效应可能很大；车英里数与
-   目的地可达性关系最强，其次街道网络设计；步行与公交分别对用地与街道设计、到公交站距离更敏感。
-   边界：多数为横截面相关，自选择只部分处理；推论：单改一个街区或加一条自行车道，别指望拥堵明显下降。
+3. **The built environment affects travel, but the elasticity of any single variable is small; only stacked effects may be large.** Cervero & Kockelman (1997)
+   proposed the "3D" framework—density, diversity, and design—and showed with San Francisco Bay Area data that all three have significant but small elasticities for motorized travel
+   demand. Ewing & Cervero (2010) meta-analyzed the literature through 2009: no built-environment variable has a weighted average elasticity with absolute value above 0.39, but the combined effect of
+   multiple variables may be large; vehicle miles traveled is most strongly related to destination accessibility, followed by street network design; walking and transit are more sensitive to land use
+   and street design, and to distance to transit, respectively. Boundary: mostly cross-sectional correlations, with self-selection only partly addressed; implication: don't expect congestion to fall noticeably from
+   redesigning one block or adding one bike lane.
 
-4. **"多修路治堵"被"拥堵基本定律"否定：新增车道带来几乎等比例的新增行驶里程。** Duranton & Turner
-   (2011) 用美国城市数据的工具变量估计表明：车道公里数增加带来车辆行驶里程几乎等比例增加（州际公路
-   约等于 1），新增里程几乎不会分流其他道路的交通，公交供给对行驶里程没有影响；多修路或多修公交都
-   不太可能缓解拥堵。证据强度：学界共识（美国都市区面板、约十年的长期效应）；边界：不适用于短期或
-   特定走廊。推论："诱导需求"是这条定律的通俗说法；治堵要问新增出行从哪来，而不是只看车道够不够。
+4. **"Build more roads to cure congestion" is refuted by the "fundamental law of congestion": new lanes bring almost proportionally more vehicle miles traveled.** Duranton & Turner
+   (2011), using instrumental-variable estimates on US city data, show that added lane-kilometers bring almost proportionally more vehicle miles traveled (about equal to 1 for interstate highways),
+   new mileage barely diverts traffic from other roads, and transit supply has no effect on vehicle miles traveled; neither more roads nor more transit is
+   likely to relieve congestion. Strength of evidence: scholarly consensus (US metropolitan panel, long-run effects over roughly a decade); boundary: does not apply to the short run or to
+   specific corridors. Implication: "induced demand" is the plain-language name for this law; to cure congestion, ask where the new trips come from, rather than only whether there are enough lanes.
 
-5. **TOD 是规范主张：设计纲领清楚，但客流与减排的证据远弱于口号。** Calthorpe (1993) 提出"公交导向
-   开发"（TOD）与区域城市愿景：以步行为尺度的混合用途、中等密度、紧邻公交站点的社区为基本单元，
-   用公交走廊串联、保护绿带。表内能支持的效果只有：到公交站距离与步行、公交使用相关且弹性大于用地
-   变量 (Ewing & Cervero, 2010)；3D 影响显著但小 (Cervero & Kockelman, 1997)；公交供给本身不减少
-   车辆行驶里程 (Duranton & Turner, 2011)。Calthorpe (1993) 是倡导著作，评估需另找实证；TOD 的系统
-   评估不在本表，别引用未核数字。价值判断：有限公交投资要不要压在 TOD 走廊上，是价值与分配问题。
+5. **TOD is a normative claim: the design program is clear, but the evidence on ridership and emissions is far weaker than the slogan.** Calthorpe (1993) proposed "transit-oriented
+   development" (TOD) and a regional city vision: walk-scale, mixed-use, medium-density communities adjacent to transit stops as the basic unit,
+   linked by transit corridors and protecting greenbelts. The effects the table can support are only: distance to transit is correlated with walking and transit use, with elasticities larger than those of land-use
+   variables (Ewing & Cervero, 2010); the 3Ds have significant but small effects (Cervero & Kockelman, 1997); and transit supply itself does not reduce
+   vehicle miles traveled (Duranton & Turner, 2011). Calthorpe (1993) is an advocacy work; evaluation requires separate empirical evidence; systematic
+   evaluations of TOD are not in this table, so do not cite unverified numbers. Value judgment: whether limited transit investment should be concentrated on TOD corridors is a question of values and distribution.
 
-6. **紧凑城市之争：密度有经济与环境红利，也有真实成本；净效应多大是争议，好不好是价值判断。**
-   Ahlfeldt & Pietrostefani (2019) 综合：密度对生产率、创新与便利性有稳定小幅正效应，同时抬高房价，
-   带来拥堵与污染；控制分类与不经济后净效应仍为正，但量级远小于简单相关。环境一侧：Glaeser & Kahn
-   (2010) 用美国家庭驾车、取暖与用电数据估算都市区碳足迹——人口密度高、气候温和、依赖公交的地区人均碳排放
-   显著更低；IPCC (2022) 评估紧凑形态与公交导向开发等组合可大幅减排；Bettencourt et al. (2007)
-   发现基础设施随人口亚线性增长。保留一侧：Ewing & Cervero (2010) 弹性很小；Duranton & Turner
-   (2011) 表明道路扩容不治堵。表内没有直接比较紧凑与蔓延福利效应的实证；"好不好"不能只凭这些
-   文献下结论。
+6. **The compact city debate: density brings economic and environmental dividends but also real costs; how large the net effect is remains contested, and whether it is good is a value judgment.**
+   Ahlfeldt & Pietrostefani (2019) synthesize: density has consistently small positive effects on productivity, innovation, and amenities, while raising house prices and
+   bringing congestion and pollution; after controlling for sorting and diseconomies the net effect remains positive, but its magnitude is far smaller than simple correlations suggest. On the environmental side: Glaeser & Kahn
+   (2010) use US household driving, heating, and electricity data to estimate metropolitan carbon footprints—areas with high population density, mild climate, and transit reliance have significantly lower per-capita carbon emissions;
+   IPCC (2022) assesses that combinations such as compact form and transit-oriented development can cut emissions substantially; Bettencourt et al. (2007)
+   find infrastructure grows sublinearly with population. On the reservation side: the elasticities in Ewing & Cervero (2010) are small; Duranton & Turner
+   (2011) show road expansion does not cure congestion. The table contains no empirical study directly comparing the welfare effects of compact versus sprawling development; "whether it is good" cannot be concluded from these
+   works alone.
 
-7. **交通与健康：建成环境与身体活动的关联方向一致，但证据以横截面相关为主，不能排除自选择。**
-   Sallis et al. (2016) 在 10 个国家的 14 个城市用加速度计测量成人体力活动，发现居住密度、交叉口
-   密度、公交站点密度与公园数量等建成环境特征与中高强度体力活动正相关。Galea & Vlahov (2005) 把
-   城市环境对健康的影响归为物理环境、社会环境、卫生与社会服务可及性三类。Ewing & Cervero (2010)
-   的元分析里，步行对用地与街道设计、到公交站的距离更敏感。边界：横截面相关、不能排除自选择；
-   不要引用具体分钟数；空气污染与交通伤害的量化不在本表。
+7. **Transport and health: the association between the built environment and physical activity is consistent in direction, but the evidence is mainly cross-sectional correlation and cannot rule out self-selection.**
+   Sallis et al. (2016) measured adult physical activity with accelerometers in 14 cities across 10 countries and found that built-environment features such as residential density, intersection
+   density, transit stop density, and number of parks are positively associated with moderate-to-vigorous physical activity. Galea & Vlahov (2005) group
+   urban environmental influences on health into three categories: the physical environment, the social environment, and access to health and social services. The meta-analysis by Ewing & Cervero (2010)
+   finds walking more sensitive to land use and street design, and to distance to transit. Boundary: cross-sectional correlation, cannot rule out self-selection;
+   do not cite specific minute counts; quantification of air pollution and traffic injuries is not in this table.
 
-8. **公交网络设计是用户与运营者两本账的权衡，不是画线游戏。** Ceder & Israeli (1998) 从用户与运营者
-   两个角度给出线网设计的基本框架：线路、频率与网络结构的优化要同时兼顾乘客的换乘、等待与车内
-   时间，以及运营者的成本与效益。推论：网格还是放射、频率还是覆盖，取舍取决于目标。Duranton &
-   Turner (2011) 提醒：多开公交不减少车辆行驶里程，公交的价值要在可达性、健康与公平上论证。
-   边界：Ceder & Israeli 是方法性短文、概述性的，不是实证评估。
+8. **Transit network design is a trade-off between two ledgers, users and operators, not a line-drawing game.** Ceder & Israeli (1998) provide a basic framework for network design from both user and operator
+   perspectives: optimizing routes, frequencies, and network structure must weigh passengers' transfer, waiting, and in-vehicle
+   times alongside operator costs and benefits. Implication: grid versus radial, frequency versus coverage—the trade-off depends on the objective. Duranton &
+   Turner (2011) caution that running more transit does not reduce vehicle miles traveled; the value of transit must be argued on accessibility, health, and equity.
+   Boundary: Ceder & Israeli is a short methodological, overview paper, not an empirical evaluation.
 
-9. **土地—交通模型是把这些机制串起来的工具，不是预言机。** Lowry (1964) 建立了第一个可操作的大都市
-   土地利用—交通模型：基础部门就业的区位、人口与服务的相互作用、路网分配三个子模型，迭代至平衡；
-   Wegener (1994) 综述十多个实际用于政策分析的综合模型，并提出按综合性、结构、理论基础、技术、动态、
-   数据、校验、可操作性与应用来评估的框架。边界：都是时代产物，Lowry 基于 1960 年代美国结构，
-   Wegener 的综述止于 1994 年；详见 `urban-data-methods.md`。
+9. **Land-use–transport models are tools that connect these mechanisms, not oracles.** Lowry (1964) built the first operational metropolitan
+   land-use–transport model: three submodels—location of basic-sector employment, interaction of population and services, and road network assignment—iterated to equilibrium;
+   Wegener (1994) reviewed more than ten integrated models actually used in policy analysis and proposed an evaluation framework based on comprehensiveness, structure, theoretical basis, technique, dynamics,
+   data, validation, operability, and application. Boundary: both are products of their time—Lowry is based on 1960s US structure,
+   and Wegener's review stops at 1994; see `urban-data-methods.md` for details.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**用户问"修路 / 扩车道能不能治堵"**
-- 直接答：长期看不能——新增车道带来几乎等比例的新增里程，公交供给也不减少行驶里程 (Duranton &
-  Turner, 2011)。证据是美国都市区的长期效应；短期、特定瓶颈走廊另当别论【经验】。
-- 治堵的备选：价格（拥堵收费）、公共交通、土地用途与目的地可达性 (Ewing & Cervero, 2010)。
-  表内没有拥堵收费的实证，涉及时另核，别凭通识给数字。
-- 任何扩容方案都要写清：新容量吸引的出行从哪来，原本能不能用别的时段、路线或方式【经验】。
+**The user asks "can building roads / widening lanes cure congestion?"**
+- Answer directly: not in the long run—new lanes bring almost proportionally more vehicle miles traveled, and transit supply does not reduce vehicle miles traveled either (Duranton &
+  Turner, 2011). The evidence is long-run effects in US metropolitan areas; the short run and specific bottleneck corridors are a different matter [Experience].
+- Alternatives for congestion: pricing (congestion charging), public transit, and land use and destination accessibility (Ewing & Cervero, 2010).
+  The table has no empirical evidence on congestion charging; verify separately when relevant, and do not give numbers from general knowledge.
+- Any capacity expansion proposal must state where the trips attracted by new capacity come from, and whether they could have used another time, route, or mode [Experience].
 
-**用户问"提高密度 / 混合用途 / 改街道能不能减少开车"**
-- 先给量级：单个建成环境变量的弹性很小 (Cervero & Kockelman, 1997; Ewing & Cervero, 2010)，
-  别承诺大幅下降。
-- 三个杠杆里，车英里数与目的地可达性关系最强，其次街道网络设计；步行、公交看用地、街道设计、
-  到公交站距离 (Ewing & Cervero, 2010)。
-- 同时算不经济：房价、拥堵、污染 (Ahlfeldt & Pietrostefani, 2019)。
-- 用元分析的弹性做情景，不要把横截面相关写成因果 (Ewing & Cervero, 2010)。
+**The user asks "will raising density / mixing uses / redesigning streets reduce driving?"**
+- Give the order of magnitude first: the elasticity of any single built-environment variable is small (Cervero & Kockelman, 1997; Ewing & Cervero, 2010);
+  do not promise large declines.
+- Among the three levers, vehicle miles traveled is most strongly related to destination accessibility, followed by street network design; walking and transit depend on land use, street design,
+  and distance to transit (Ewing & Cervero, 2010).
+- Count the diseconomies at the same time: house prices, congestion, pollution (Ahlfeldt & Pietrostefani, 2019).
+- Use meta-analytic elasticities for scenarios; do not turn cross-sectional correlations into causal claims (Ewing & Cervero, 2010).
 
-**用户问"要不要做 TOD / 这条地铁线周边怎么开发"**
-- 先量可达性 (Handy & Niemeier, 1997)：到站距离、覆盖的岗位与人口，而不是在地图上画一圈【经验】。
-- 设计照 Calthorpe (1993)：步行尺度、混合用途、中等密度、紧邻站点；效果预期按实证降级：到站距离与
-  步行、公交使用相关，弹性有限 (Ewing & Cervero, 2010)。
-- 不要承诺"TOD 让全城不堵"：公交供给对车辆行驶里程没有影响 (Duranton & Turner, 2011)。
-- 地价与房价会沿可达性变化 (Alonso, 1964; Hansen, 1959)；增值归谁、原居民能否留下是政策的核心，
-  也是价值判断。增值捕获与可负担住房工具的评估文献不在本表，另核。
-- 【经验】先写清"为谁做"：现有居民、通勤者，还是开发商与财政。
+**The user asks "should we do TOD / how should the area around this subway line be developed?"**
+- Measure accessibility first (Handy & Niemeier, 1997): distance to station, jobs and population covered—not a circle drawn on a map [Experience].
+- Design follows Calthorpe (1993): walk scale, mixed use, medium density, adjacent to stations; downgrade expected effects to match the evidence: distance to station is
+  correlated with walking and transit use, with limited elasticities (Ewing & Cervero, 2010).
+- Do not promise "TOD will unclog the whole city": transit supply has no effect on vehicle miles traveled (Duranton & Turner, 2011).
+- Land and house prices will change along accessibility (Alonso, 1964; Hansen, 1959); who captures the value and whether existing residents can stay are the core policy questions
+  and value judgments. Evaluation literature on value capture and affordable housing tools is not in this table; verify separately.
+- [Experience] First state clearly "for whom": existing residents, commuters, or developers and public finance.
 
-**用户问"紧凑城市好不好 / 高密度好还是低密度好"**
-- 分三本账：效率 (Ahlfeldt & Pietrostefani, 2019; Bettencourt et al., 2007)、环境 (Glaeser & Kahn,
-  2010; IPCC, 2022)、成本 (Ahlfeldt & Pietrostefani, 2019)；出行一侧的弹性小 (Ewing & Cervero, 2010)。
-- "好"是价值问题：为谁、什么尺度（城市还是街区）、多长时间；别引用具体密度门槛或"最优密度"数字。
+**The user asks "is the compact city good / is high density better than low density?"**
+- Separate three ledgers: efficiency (Ahlfeldt & Pietrostefani, 2019; Bettencourt et al., 2007), environment (Glaeser & Kahn,
+  2010; IPCC, 2022), costs (Ahlfeldt & Pietrostefani, 2019); the travel-side elasticity is small (Ewing & Cervero, 2010).
+- *Good* is a value question: for whom, at what scale (city or neighborhood), over what time horizon; do not cite specific density thresholds or *optimal density* numbers.
 
-**用户要做公交线网 / 站点规划**
-- 两本账：乘客的换乘、等待、车内时间；运营者的成本与效益 (Ceder & Israeli, 1998)。
-- 先定目标与可达性指标 (Handy & Niemeier, 1997)，再把可达性变化落到地价与用途上 (Hansen, 1959;
-  Alonso, 1964)。用模型按评估框架报告：校验、数据、可操作性与应用 (Wegener, 1994; Lowry, 1964)。
-- 覆盖与频率、放射与网格没有普适答案，取决于城市规模、客流走廊与运营约束 (Ceder & Israeli, 1998)
-  【经验】。
+**The user wants to do transit network / station planning**
+- Two ledgers: passengers' transfer, waiting, and in-vehicle time; operators' costs and benefits (Ceder & Israeli, 1998).
+- Set objectives and accessibility indicators first (Handy & Niemeier, 1997), then translate accessibility changes into land prices and uses (Hansen, 1959;
+  Alonso, 1964). Report models against the evaluation framework: validation, data, operability, and application (Wegener, 1994; Lowry, 1964).
+- Coverage versus frequency, radial versus grid: there is no universal answer; it depends on city size, ridership corridors, and operating constraints (Ceder & Israeli, 1998)
+  [Experience].
 
-**用户要评估交通项目的健康影响**
-- 证据类型：建成环境—体力活动是横截面相关 (Sallis et al., 2016; Ewing & Cervero, 2010)；路径有
-  体力活动、物理与社会环境、服务可及性 (Galea & Vlahov, 2005)。别写具体收益分钟数 (Sallis et al., 2016)。
+**The user wants to assess the health impacts of a transport project**
+- Type of evidence: built environment–physical activity is cross-sectional correlation (Sallis et al., 2016; Ewing & Cervero, 2010); pathways run through
+  physical activity, the physical and social environment, and service access (Galea & Vlahov, 2005). Do not write specific minutes of health benefit (Sallis et al., 2016).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the discipline sees it | Evidence |
 |---|---|---|
-| 多修路能缓解拥堵 | 新增车道带来几乎等比例新增里程；公交供给也不减少行驶里程 | (Duranton & Turner, 2011) |
-| 改建建成环境能显著减少开车 | 单个变量弹性小；多个叠加才可能大；多为横截面 | (Cervero & Kockelman, 1997; Ewing & Cervero, 2010) |
-| 可达性有标准指标 | 度量跟着目的走；机会分布、需求、阻抗、尺度都要选 | (Handy & Niemeier, 1997) |
-| 地价由中心向外递减，单中心模型能描述城市 | 单中心、无外部性是强假设；只作机制基准 | (Alonso, 1964) |
-| 交通只是跟随土地用途 | 互为因果：可达性先改变地价与用途，开发再产生新交通 | (Hansen, 1959; Alonso, 1964) |
-| 修了地铁站就有人来坐 | 站点距离与步行、公交使用相关但弹性有限；倡导不等于评估 | (Calthorpe, 1993; Ewing & Cervero, 2010) |
-| 公交优先能治堵 | 公交供给对车辆行驶里程没有影响 | (Duranton & Turner, 2011) |
-| 高密度一定更可持续 | 人均碳更低（美国），但房价、拥堵、污染等不经济真实存在 | (Glaeser & Kahn, 2010; Ahlfeldt & Pietrostefani, 2019) |
-| 紧凑城市之争已有定论 | 有争议 + 价值判断；表内没有直接的福利比较实证 | (Ahlfeldt & Pietrostefani, 2019) |
-| 土地—交通模型能预测未来 | 工具是情景比较；要看校验与适用性 | (Wegener, 1994; Lowry, 1964) |
-| 公交线网有一套最优设计 | 用户与运营者两本账，取舍取决于目标 | (Ceder & Israeli, 1998) |
+| Building more roads relieves congestion | New lanes bring almost proportionally more miles traveled; transit supply does not reduce vehicle miles traveled either | (Duranton & Turner, 2011) |
+| Changing the built environment can significantly reduce driving | Single-variable elasticities are small; only stacked effects may be large; mostly cross-sectional | (Cervero & Kockelman, 1997; Ewing & Cervero, 2010) |
+| There is a standard accessibility indicator | Measurement follows purpose; opportunity distribution, demand, impedance, and scale all have to be chosen | (Handy & Niemeier, 1997) |
+| Land prices decline from the center outward, so a monocentric model can describe the city | Monocentricity and no externalities are strong assumptions; only a mechanism benchmark | (Alonso, 1964) |
+| Transport merely follows land use | Mutual causation: accessibility changes land prices and uses first, and development generates new travel | (Hansen, 1959; Alonso, 1964) |
+| Build a subway station and people will come and ride | Station distance is correlated with walking and transit use but elasticities are limited; advocacy is not evaluation | (Calthorpe, 1993; Ewing & Cervero, 2010) |
+| Transit priority can cure congestion | Transit supply has no effect on vehicle miles traveled | (Duranton & Turner, 2011) |
+| High density is necessarily more sustainable | Per-capita carbon is lower (in the US), but diseconomies such as house prices, congestion, and pollution are real | (Glaeser & Kahn, 2010; Ahlfeldt & Pietrostefani, 2019) |
+| The compact city debate is settled | Contested + value judgment; the table has no direct empirical welfare comparison | (Ahlfeldt & Pietrostefani, 2019) |
+| Land-use–transport models can predict the future | The tools are for scenario comparison; check validation and applicability | (Wegener, 1994; Lowry, 1964) |
+| There is an optimal transit network design | Two ledgers, users and operators; the trade-off depends on the objective | (Ceder & Israeli, 1998) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **紧凑城市之争**（有争议 + 价值判断）：支持密度的一侧：密度净经济效应为正 (Ahlfeldt &
-  Pietrostefani, 2019)、高密度公交地区人均碳更低 (Glaeser & Kahn, 2010)、基础设施亚线性
-  (Bettencourt et al., 2007)、紧凑形态与 TOD 组合可大幅减排 (IPCC, 2022)。保留的一侧：不经济真实
-  (Ahlfeldt & Pietrostefani, 2019)、建成环境改出行的弹性小 (Ewing & Cervero, 2010)、扩容治不了
-  拥堵 (Duranton & Turner, 2011)。表内没有直接比较紧凑与蔓延的福利效应的实证，经典反紧凑文献
-  （如对紧凑城市成本与福利的批评）不在本表，涉及时另核。"均衡点在哪、为谁算账"是价值判断。
-- **TOD 的效果**（证据弱于倡导）：Calthorpe (1993) 是设计纲领；表内证据只支持"到站距离与步行、公交
-  使用相关" (Ewing & Cervero, 2010)。TOD 对全城车英里数、房价与公平的因果评估不在本表。
-- **拥堵基本定律的边界**（有争议）：Duranton & Turner (2011) 是美国都市区面板、约十年的长期效应；
-  短期、特定走廊、收费与新型出行方式下是否成立，表内无证据。
-- **3D 的因果性**（方法争议）：Cervero & Kockelman (1997) 是单区域截面；Ewing & Cervero (2010)
-  自选择只部分处理；因果效应可能小于相关。
-- **交通与健康**：Sallis et al. (2016) 是 14 个城市的横截面研究；因果未定，空气污染与伤害的量化
-  不在本表。
+- **The compact city debate** (contested + value judgment): the pro-density side: the net economic effect of density is positive (Ahlfeldt &
+  Pietrostefani, 2019), high-density transit areas have lower per-capita carbon (Glaeser & Kahn, 2010), infrastructure is sublinear
+  (Bettencourt et al., 2007), and combinations of compact form and TOD can cut emissions substantially (IPCC, 2022). The reservation side: diseconomies are real
+  (Ahlfeldt & Pietrostefani, 2019), the elasticity of the built environment for travel is small (Ewing & Cervero, 2010), and expansion cannot cure
+  congestion (Duranton & Turner, 2011). There is no empirical study in the table directly comparing the welfare effects of compact versus sprawling development; classic anti-compact literature
+  (e.g., critiques of compact city costs and welfare) is not in this table; verify separately when relevant. "Where the balance point is and for whom the accounts are drawn" is a value judgment.
+- **The effects of TOD** (evidence weaker than advocacy): Calthorpe (1993) is a design program; the evidence in the table supports only that "distance to station is correlated with walking and transit
+  use" (Ewing & Cervero, 2010). Causal evaluations of TOD on citywide vehicle miles traveled, house prices, and equity are not in this table.
+- **Boundaries of the fundamental law of congestion** (contested): Duranton & Turner (2011) is a US metropolitan panel of long-run effects over about a decade;
+  whether it holds in the short run, on specific corridors, under pricing and new travel modes has no evidence in the table.
+- **Causality of the 3Ds** (methodological controversy): Cervero & Kockelman (1997) is a single-region cross-section; Ewing & Cervero (2010)
+  address self-selection only partly; causal effects may be smaller than correlations.
+- **Transport and health**: Sallis et al. (2016) is a cross-sectional study of 14 cities; causation is undetermined, and quantification of air pollution and injuries
+  is not in this table.
 
-## 引用边界
+## Citation boundaries
 
-- Hansen (1959)：概念性文章加旧金山湾区单一案例，不是因果识别；可达性度量后来有多种发展。
-- Alonso (1964)：单中心、无外部性等强假设；用于说明机制而非预测现实城市。
-- Handy & Niemeier (1997)：方法性文章，两个案例只是示例；要点据摘要与通识，未核全文。
-- Cervero & Kockelman (1997)：单一区域（旧金山湾区）的截面分析；弹性小，不能单靠建成环境改变出行；
-  要点据通识，未核全文。
-- Ewing & Cervero (2010)：多数为横截面相关，自选择只得到部分处理，不能直接推断因果。
-- Duranton & Turner (2011)：美国都市区面板数据、关注约十年的长期效应；不适用于短期或特定走廊。
-- Calthorpe (1993)：设计倡导性著作，案例以美国西部为主；效果评估需另找实证。
-- Ceder & Israeli (1998)：方法性短文（5 页）、概述性的，不是实证评估；要点据摘要与通识，未核全文。
-- Ahlfeldt & Pietrostefani (2019)：综述性综合，原始研究识别策略差异大；具体弹性数值需回原文核对；
-  要点据通识，未核摘要与全文。
-- Glaeser & Kahn (2010)：美国数据；只计家庭直接能耗，不含消费品隐含碳，未处理自选择；要点据通识。
-- IPCC (2022)：全球层面综合，具体措施效果因城市而异；要点据通识，未核全文。
-- Sallis et al. (2016)：横截面相关，不能排除自选择；要点据通识，未核摘要与全文，不要引用具体分钟数。
-- Bettencourt et al. (2007)：相关性证据，个别指数稳健性有争议；不能拿它证明城市越大越好。
-- Lowry (1964)：1960 年代的概念模型，作为建模传统的源头引用；要点据通识。Wegener (1994)：1994 年综述。
+- Hansen (1959): a conceptual paper plus a single San Francisco Bay Area case, not causal identification; accessibility measurement has since developed in many ways.
+- Alonso (1964): strong assumptions such as monocentricity and no externalities; used to explain the mechanism, not to predict real cities.
+- Handy & Niemeier (1997): a methodological article; the two cases are only illustrations; key points from the abstract and general knowledge, full text not checked.
+- Cervero & Kockelman (1997): cross-sectional analysis of a single region (San Francisco Bay Area); elasticities are small and the built environment alone cannot change travel;
+  key points from general knowledge, full text not checked.
+- Ewing & Cervero (2010): mostly cross-sectional correlations, self-selection only partly addressed; causal inference cannot be drawn directly.
+- Duranton & Turner (2011): US metropolitan panel data, long-run effects over about a decade; does not apply to the short run or specific corridors.
+- Calthorpe (1993): a design advocacy work, with cases mainly from the western US; effect evaluation requires separate empirical evidence.
+- Ceder & Israeli (1998): a short methodological article (5 pages), an overview, not an empirical evaluation; key points from the abstract and general knowledge, full text not checked.
+- Ahlfeldt & Pietrostefani (2019): a synthesis; identification strategies of the underlying studies vary widely; specific elasticities need checking against the originals;
+  key points from general knowledge, abstract and full text not checked.
+- Glaeser & Kahn (2010): US data; counts only direct household energy use, excludes embodied carbon in consumption, does not address self-selection; key points from general knowledge.
+- IPCC (2022): global-level synthesis; the effects of specific measures vary by city; key points from general knowledge, full text not checked.
+- Sallis et al. (2016): cross-sectional correlation, cannot rule out self-selection; key points from general knowledge, abstract and full text not checked; do not cite specific minute counts.
+- Bettencourt et al. (2007): correlational evidence; robustness of individual exponents is contested; cannot be used to show that bigger cities are better.
+- Lowry (1964): a 1960s conceptual model, cited as the origin of the modeling tradition; key points from general knowledge. Wegener (1994): a 1994 review.

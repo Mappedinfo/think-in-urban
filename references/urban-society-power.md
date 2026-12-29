@@ -1,166 +1,157 @@
-# 城市社会与权力：城市如何塑造人，空间如何被生产
+# Urban Society and Power: How Cities Shape People and How Space Is Produced
 
-回答"城市生活为什么不同、谁在推动城市发展、社会资本与不平等从哪来"的问题。用户问城市性（urbanism）、
-芝加哥学派、社会资本、增长机器、全球城市、城市权利、创意阶层时读。隔离的测量与绅士化在
-`housing-segregation-gentrification.md`；规划思想在 `planning-thought.md`；中国土地政治在
-`china-urbanization.md`。
+Answers why urban life is different, who drives urban development, and where social capital and inequality come from. Read when the user asks about urbanism,
+the Chicago School, social capital, the growth machine, global cities, the right to the city, or the creative class. The measurement of segregation and the literature on gentrification are in
+`housing-segregation-gentrification.md`; planning thought is in `planning-thought.md`; Chinese land politics are in
+`china-urbanization.md`.
 
-## 核心观点
+## Core arguments
 
-1. **城市理论不是个案叙事的集合：它必须回答三个一般问题——人和经济活动为什么在空间上集聚、城市空间如何
-   被生产出来、二者如何与不平等和治理互动。** Scott & Storper (2015) 把这三个问题当作城市研究的共同
-   基础，主张回到一般性机制，而不是停留在各城市的故事里。证据强度：这是一个理论纲领（作者的个人框架），
-   不是新的实证结论；它的用处是给城市问题找共同坐标，而不是替代具体研究。
+1. **Urban theory is not a collection of case narratives: it must answer three general questions—why people and economic activity agglomerate in space, how urban space is
+   produced, and how both interact with inequality and governance.** Scott & Storper (2015) take these three questions as the common foundation of urban research and argue for returning to general mechanisms rather than staying with the stories of individual cities. Strength of evidence: this is a theoretical program (the authors' own framework),
+   not a new empirical conclusion; its use is to find common coordinates for urban questions, not to replace concrete research.
 
-2. **城市不只是一种物理空间，更是一种生活方式：规模、密度与异质性塑造社会关系与心理。** Simmel (1971)
-   在 1903 年的论说文里指出，大都市密集的感官刺激与货币经济催生理性算计、保持距离与"厌倦"（blasé）的
-   态度，同时也带来一种独特的个人自由；Wirth (1938) 把城市主义归为规模、密度与人口异质性三要素的结果：
-   初级关系弱化、工具性的次级关系主导、社会异质性与个体化增强。证据强度：经典理论论说，不是经验研究；
-   后来被批评忽略了阶层与生活方式的差异，不能拿它证明城市生活必然疏离。边界：Simmel 按 1971 年 Levine
-   编英译本引用，原作为 1903 年德文。
+2. **The city is not only a physical space but a way of life: size, density, and heterogeneity shape social relations and psychology.** Simmel (1971),
+   in a 1903 essay, points out that the dense sensory stimuli and money economy of the metropolis give rise to rational calculation, keeping distance, and a "blasé" attitude,
+   while also bringing a distinctive individual freedom; Wirth (1938) attributes urbanism to three elements—size, density, and population heterogeneity: weakening of primary ties, dominance of instrumental secondary relations, and increased social heterogeneity and individualization. Strength of evidence: classic theoretical argument, not empirical research;
+   it was later criticized for ignoring differences of class and lifestyle, and cannot be used to prove that urban life is necessarily alienating. Boundary: Simmel is cited from the 1971 English translation edited by Levine; the original is a 1903 German text.
 
-3. **芝加哥学派把城市看成一个人类生态学系统：城市由"自然区域"镶嵌而成，竞争、入侵与演替塑造空间与社会
-   组织。** Park et al. (1925) 的奠基文集把生态学过程引入城市研究，Burgess 的同心圆模型即出自本书。
-   边界：1925 年的论集，同心圆模型是对芝加哥的理想化概括，后被多中心等模型修正；它描述的是特定历史与
-   城市，不是普遍规律。推论：读"城市向哪扩张"这类问题，别把同心圆当自然法则，先问交通、地价与制度。
+3. **The Chicago School sees the city as a human-ecology system: the city is a mosaic of "natural areas," and competition, invasion, and succession shape spatial and social
+   organization.** Park et al. (1925), the founding collection, brought ecological processes into urban research; Burgess's concentric-zone model comes from this book.
+   Boundary: a 1925 collection; the concentric-zone model is an idealized summary of Chicago, later revised by polycentric and other models; it describes a specific history and
+   city, not a universal law. Implication: when reading questions like "which way will the city expand," do not treat concentric zones as a natural law; first ask about transport, land prices, and institutions.
 
-4. **空间不是中性的容器，而是社会关系的产物与再生产工具。** Lefebvre (1991) 提出"空间的生产"：每一种
-   生产方式都生产出自己的空间，并以"空间实践—空间的表征—表征性空间"三元框架分析空间的社会生产。
-   Harvey (2008) 把"城市权利"定义为通过改变城市来改变我们自己的集体权利，而不只是个人进入城市资源的
-   自由；他指出在金融化与城市财产权面前这一权利被系统性忽视。边界：Lefebvre 是哲学性论述，概念抽象，
-   经验应用需谨慎；Harvey 是评论性文章，非经验研究，概念源自 Lefebvre 1968 年的同名著作。价值判断：
-   城市权利是规范性主张，不是对现实的描述。
+4. **Space is not a neutral container but a product of social relations and a tool for reproducing them.** Lefebvre (1991) proposes "the production of space": every mode of
+   production produces its own space, and he analyzes the social production of space through the triad "spatial practice—representations of space—representational spaces."
+   Harvey (2008) defines the "right to the city" as the collective right to change ourselves by changing the city, not merely an individual freedom to access urban resources; he points out that this right is systematically ignored in the face of financialization and urban property rights. Boundary: Lefebvre is philosophical writing with abstract concepts,
+   so empirical application requires caution; Harvey is a review essay, not empirical research, and the concept derives from Lefebvre's 1968 book of the same name. Value judgment:
+   the right to the city is a normative claim, not a description of reality.
 
-5. **地方政治的主导逻辑是增长，而增长对精英是阶层利益，不是公共利益。** Molotch (1976) 把城市视为
-   "增长机器"：地主、开发商、银行、媒体与政客围绕土地的交换价值形成联盟，推动持续增长是城市政治的
-   主导逻辑。Logan & Molotch (1987) 系统阐述城市政治经济学：城市是财富积累的场所，居民与邻里以住房的
-   使用价值抵抗增长，增长机器的强度因城市而异。边界：以美国城市为基础，对国家角色的分析相对薄弱；
-   增长联盟的普遍性有争议（后续有城市政权等修正理论，表外）。推论：分析任何城市开发，先问谁的土地在
-   增值、谁的使用价值被牺牲。
+5. **The dominant logic of local politics is growth, and for elites growth is a class interest, not a public interest.** Molotch (1976) treats the city as a
+   "growth machine": landowners, developers, banks, media, and politicians form coalitions around the exchange value of land, and promoting continuous growth is the
+   dominant logic of urban politics. Logan & Molotch (1987) systematically expound urban political economy: the city is a place of wealth accumulation, residents and neighborhoods resist growth with the use value of housing, and the strength of the growth machine varies across cities. Boundary: based on US cities, with a relatively weak analysis of the role of the state;
+   the generality of growth coalitions is contested (later revisions such as urban regime theory are outside the table). Implication: to analyze any urban development, first ask whose land is
+   appreciating and whose use value is sacrificed.
 
-6. **弱关系传递新信息与新机会：社会资本不只存在于强纽带里。** Granovetter (1973) 的"弱关系强度"假设
-   指出，传递新信息、机会与工作线索的往往是很少见面的熟人，因为强关系网络内部的信息高度重叠；他用
-   波士顿郊区求职者的样本说明，通过个人关系找到工作的人里多数靠弱关系。边界：1970 年代美国一个郊区的
-   求职样本；关系的"强度"是多维的（时间、情感、亲密、互惠），测量方式会影响结论。推论：只问"你认识
-   多少人"量不出社会资本，要问信息从哪条边来。
+6. **Weak ties transmit new information and new opportunities: social capital does not reside only in strong ties.** The "strength of weak ties" hypothesis of Granovetter (1973)
+   states that new information, opportunities, and job leads often come from acquaintances seen rarely, because information within strong-tie networks is highly redundant; using a sample of job seekers in a
+   Boston suburb, he shows that among those who found jobs through personal contacts, most relied on weak ties. Boundary: a 1970s job-search sample from one US suburb; the *strength* of a tie is multidimensional (time, emotional intensity, intimacy, reciprocal services), and measurement affects conclusions. Implication: asking only "how many people do you know" cannot measure social capital; ask which edge the information came from.
 
-7. **贫困与隔离是被空间和制度生产出来的，不是文化缺陷或个人选择的加总。** Wilson (1987) 论证美国内城的
-   就业流失、中产黑人家庭外迁与集中贫困相互作用，形成与社会主流隔离的"底层阶级"；其根源是经济结构
-   变迁而不是文化缺陷，政策应着眼于就业。Cutler et al. (1999) 用 1890–1990 年的数据表明，20 世纪中叶的
-   黑人—白人隔离主要源于白人排除黑人的集体行动，到 1990 年则表现为白人愿为住在白人社区支付更高房价。
-   边界：Wilson 是 1987 年的分析，"底层阶级"概念本身有争议，以美国为背景；Cutler et al. 的描述性强于
-   因果。机制一侧：温和的同类偏好也能涌现出极端隔离 (Schelling, 1971)。
+7. **Poverty and segregation are produced by space and institutions, not the sum of cultural deficiency or individual choices.** Wilson (1987) argues that inner-city job loss,
+   middle-class Black out-migration, and concentrated poverty interact in US inner cities to form an "underclass" isolated from mainstream society; its root is economic structural
+   change rather than cultural deficiency, and policy should focus on employment. Cutler et al. (1999) use data for 1890–1990 to show that mid-twentieth-century
+   Black–white segregation arose mainly from collective white action to exclude Black residents, while by 1990 it showed up as whites' willingness to pay higher house prices to live in white neighborhoods.
+   Boundary: Wilson is a 1987 analysis, the "underclass" concept itself is contested, and the context is the US; Cutler et al. are more descriptive than
+   causal. On the mechanism side: mild same-group preferences can also generate extreme segregation (Schelling, 1971).
 
-8. **全球城市是全球资本的控制与指挥中心，同时生产新的极化。** Friedmann (1986) 的"世界城市假设"用
-   七条假设概括世界城市的形成与动态：全球资本基地、世界城市层级、生产者服务业集中、国际移民流入与
-   尖锐的社会极化；它是假设性框架，后被 Sassen 等检验与修正，层级度量有方法争议。Sassen (2001) 以纽约、
-   伦敦、东京为例论证"全球城市"：金融、会计、法律、咨询等生产者服务高度集中于少数城市，它们是全球
-   资本运作的指挥与服务中心，同时产生高度的不平等与新的内部分化。边界：三城市案例研究；概念在后续
-   文献中被泛化，不要拿它证明所有大城市都是全球城市。
+8. **Global cities are control and command centers of global capital and simultaneously produce new polarization.** The "world city hypothesis" of Friedmann (1986) summarizes the formation and dynamics of world cities in
+   seven hypotheses: a global capital base, a world-city hierarchy, concentration of producer services, inflow of international migrants, and
+   sharp social polarization; it is a hypothetical framework, later tested and revised by Sassen and others, and measurement of the hierarchy is methodologically contested. Sassen (2001) uses New York,
+   London, and Tokyo to argue that in "global cities," producer services such as finance, accounting, law, and consulting are highly concentrated in a few cities; they are command and service centers of global
+   capital operation and simultaneously produce high inequality and new internal differentiation. Boundary: a three-city case study; the concept has been generalized in later
+   literature, so do not use it to prove that every large city is a global city.
 
-9. **城市靠什么吸引人：消费便利性、面对面的 buzz，还是"创意阶层"的宽容度？证据多为相关，远不到因果
-   定律。** Glaeser et al. (2001) 的"消费城市"理论认为，企业流动性增强后城市成败越来越取决于它作为
-   消费中心的作用：高便利性城市增长更快、租金比工资涨得更快、反向通勤增加，说明人们为工资之外的理由
-   住在城市；美国数据，便利性度量较粗，描述性证据多于因果。Storper & Venables (2004) 论证面对面接触
-   在信息不完全、快速变化、难以编码的环境里尤其重要（buzz），但这是理论与综述性论证，不是量化估计，
-   远程通信的替代程度需随技术重新评估。"创意阶层"（creative class）论及批评不在本表，需要点名时另核
-   （见"争议与前沿"）；表内能替代它的是消费城市与面对面接触两条机制。
+9. **What attracts people to cities: consumption amenities, face-to-face buzz, or the tolerance of the "creative class"? The evidence is mostly correlational, far from a causal law.**
+   The "consumer city" theory of Glaeser et al. (2001) argues that as firms become more mobile, urban success increasingly depends on the city's role as a
+   consumption center: high-amenity cities grow faster, rents rise faster than wages, and reverse commuting increases, indicating that people live in cities for reasons other than wages; US data, amenities are measured coarsely, and descriptive evidence outweighs causal identification. Storper & Venables (2004) argue that face-to-face contact
+   is especially important in environments with incomplete information, rapid change, and difficult codification (buzz), but this is a theoretical and review-style argument, not a quantitative estimate, and the degree of substitution by remote communication needs to be reassessed as technology changes. The "creative class" theory and its critiques are not in this table; verify separately when it needs to be named
+   (see "Controversies and frontier"); what can stand in for it in the table are the two mechanisms of the consumer city and face-to-face contact.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**用户问"这座城市的增长是谁推动的 / 为什么总在拆迁重建"**
-- 画增长联盟：地主、开发商、银行、媒体、政客，各自拿什么 (Molotch, 1976)；居民与邻里拿什么（使用价值）
-  (Logan & Molotch, 1987)。
-- 问土地增值归谁、成本由谁承担、"公共利益"是谁定义的 (Logan & Molotch, 1987; Harvey, 2008)。
-- 中国语境：地方政府、村庄与资本围绕土地开发形成增长联盟 (Hsing, 2010)，规划为增长服务 (Wu, 2015)；
-  详见 `china-urbanization.md`。
+**The user asks "who drives this city's growth / why is it always being demolished and rebuilt?"**
+- Draw the growth coalition: landowners, developers, banks, media, politicians—what each gets (Molotch, 1976); residents and neighborhoods—what they get (use value)
+  (Logan & Molotch, 1987).
+- Ask who gets the land value gain, who bears the cost, and who defines the "public interest" (Logan & Molotch, 1987; Harvey, 2008).
+- Chinese context: local governments, villages, and capital form growth coalitions around land development (Hsing, 2010), and planning serves growth (Wu, 2015);
+  see `china-urbanization.md` for details.
 
-**用户用"城市性 / 大都市人格 / 城市让人冷漠"这类说法**
-- 回到经典理论：Simmel (1971) 的 blasé 态度与个人自由；Wirth (1938) 的规模—密度—异质性。
-- 标明这是理论论说而不是经验定律：它忽略了阶层、生命周期与生活方式差异；城市生活是否疏离取决于具体
-  人群与情境 (Wirth, 1938 边界)。
-- 当代城市里的面对面接触仍有价值，但替代程度在变 (Storper & Venables, 2004)。
+**The user uses phrases like "urbanism / metropolitan personality / cities make people cold"**
+- Go back to the classic theories: the blasé attitude and individual freedom of Simmel (1971); the size–density–heterogeneity of Wirth (1938).
+- Note that these are theoretical arguments, not empirical laws: they ignore class, life-cycle, and lifestyle differences; whether urban life is alienating depends on specific
+  groups and situations (boundary of Wirth, 1938).
+- Face-to-face contact still has value in contemporary cities, but the degree of substitution is changing (Storper & Venables, 2004).
 
-**用户研究社会资本、社区网络、求职与信息扩散**
-- 先分强关系与弱关系：新信息更可能来自弱关系 (Granovetter, 1973)。
-- 测度写清维度：时间、情感、亲密、互惠；不同测量会给出不同结论 (Granovetter, 1973)。
-- 邻里层面的信任与干预意愿是集体效能 (Sampson, 2012)，不要把社会资本等同于"关系多"；详见
-  `neighborhood-health-society.md`。
+**The user studies social capital, community networks, job search, and information diffusion**
+- First distinguish strong and weak ties: new information is more likely to come from weak ties (Granovetter, 1973).
+- State measurement dimensions clearly: time, emotional intensity, intimacy, reciprocal services; different measures give different conclusions (Granovetter, 1973).
+- Trust and willingness to intervene at the neighborhood level are collective efficacy (Sampson, 2012); do not equate social capital with "knowing many people"; see
+  `neighborhood-health-society.md` for details.
 
-**用户谈"全球城市 / 国际化 / 总部经济"**
-- 先定义：是否生产者服务业高度集中、是否指挥控制全球资本 (Sassen, 2001; Friedmann, 1986)。
-- 看三组证据：生产者服务业（金融、会计、法律、咨询）的集中、指挥控制功能、社会极化（收入与职业结构） (Sassen, 2001)。
-- 不要把所有大城市或"国际化程度高"的城市都叫全球城市：概念来自三城市案例 (Sassen, 2001)，层级度量
-  有争议 (Friedmann, 1986)。
+**The user talks about "global cities / internationalization / headquarters economy"**
+- Define first: are producer services highly concentrated, do they command and control global capital (Sassen, 2001; Friedmann, 1986).
+- Look at three sets of evidence: concentration of producer services (finance, accounting, law, consulting), command-and-control functions, and social polarization (income and occupational structure) (Sassen, 2001).
+- Do not call every large city or every "highly internationalized" city a global city: the concept comes from a three-city case study (Sassen, 2001), and measurement of the hierarchy
+  is contested (Friedmann, 1986).
 
-**用户谈"创意阶层 / 人才政策 / 城市活力"**
-- 先看证据：消费城市的便利性 (Glaeser et al., 2001)、面对面的 buzz (Storper & Venables, 2004) 都是
-  相关性或理论论证，不是因果识别。
-- 创意阶层论与批评不在本表；要拿它作政策依据时另核（见"争议与前沿"）。
-- 价值判断：优先吸引"创意人才"还是优先住房与公共服务，是分配选择；从城市权利看，先问谁有权利留在城市 (Harvey, 2008)。
+**The user talks about "the creative class / talent policy / urban vitality"**
+- Look at the evidence first: the amenities of the consumer city (Glaeser et al., 2001) and face-to-face buzz (Storper & Venables, 2004) are
+  correlations or theoretical arguments, not causal identification.
+- The creative class theory and its critiques are not in this table; verify separately before using it as a policy basis (see "Controversies and frontier").
+- Value judgment: whether to prioritize attracting "creative talent" or housing and public services is a distributional choice; from the right to the city perspective, first ask who has the right to stay in the city (Harvey, 2008).
 
-**用户引用"城市权利"**
-- 用法要准确：Harvey (2008) 的城市权利是通过改变城市来改变我们自己的集体权利，不只是个人进入城市
-  资源的自由；概念源自 Lefebvre 1968 年的同名著作（不在本表；Harvey 文中有交代）。
-- 它是规范性主张，不是经验结论；别拿它当政策评估指标，除非先把它具体化 (Harvey, 2008)。
+**The user cites "the right to the city"**
+- Use it accurately: the right to the city of Harvey (2008) is the collective right to change ourselves by changing the city, not merely an individual freedom to access urban
+  resources; the concept derives from Lefebvre's 1968 book of the same name (not in this table; Harvey explains this in the article).
+- It is a normative claim, not an empirical conclusion; do not use it as a policy-evaluation indicator unless it is first made concrete (Harvey, 2008).
 
-**用户分析隔离与不平等**
-- 先问结构：就业流失与集中贫困 (Wilson, 1987)；历史上白人的集体排除 (Cutler et al., 1999)。
-- 机制上，温和偏好也能涌现极端隔离 (Schelling, 1971)；但是否由偏好驱动要看历史 (Cutler et al., 1999)。
-- 隔离的测量与后果见 `housing-segregation-gentrification.md`。
+**The user analyzes segregation and inequality**
+- Ask about structure first: job loss and concentrated poverty (Wilson, 1987); historical collective white exclusion (Cutler et al., 1999).
+- Mechanistically, mild preferences can also generate extreme segregation (Schelling, 1971); but whether it is preference-driven depends on history (Cutler et al., 1999).
+- Measurement and consequences of segregation are in `housing-segregation-gentrification.md`.
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the discipline sees it | Evidence |
 |---|---|---|
-| 城市只是放大的小镇 | 规模、密度与异质性改变社会关系；城市是一种生活方式 | (Wirth, 1938; Simmel, 1971) |
-| 城市生活必然让人冷漠疏离 | 经典理论论说，被批评忽略阶层与生活方式；大城市同时带来个人自由 | (Simmel, 1971; Wirth, 1938) |
-| 城市发展符合每个人的公共利益 | 对地方精英，增长是阶层利益；居民以使用价值抵抗 | (Molotch, 1976; Logan & Molotch, 1987) |
-| 居民反对开发是非理性 NIMBY | 居民捍卫的是使用价值，与交换价值对立 | (Logan & Molotch, 1987) |
-| 空间是中性的容器 | 空间是社会关系的产物与再生产工具 | (Lefebvre, 1991) |
-| 贫困是文化缺陷 | 经济结构变迁与集中贫困相互作用 | (Wilson, 1987) |
-| 隔离严重说明居民偏见强 | 集体排除与历史制度造成；温和偏好也能涌现极端格局 | (Cutler et al., 1999; Schelling, 1971) |
-| 社会资本 = 认识的人多、社区热络 | 弱关系传新信息；强关系内信息重叠 | (Granovetter, 1973) |
-| 全球城市 = 国际化程度高的大城市 | 生产者服务业的指挥控制中心，且伴随极化 | (Sassen, 2001; Friedmann, 1986) |
-| 同心圆是城市结构的普遍规律 | 对芝加哥的理想化概括，后被多中心等模型修正 | (Park et al., 1925) |
-| 创意阶层是城市增长引擎 | 相关性；消费城市与面对面接触是替代机制 | (Glaeser et al., 2001; Storper & Venables, 2004) |
-| 城市权利 = 可以自由进城、用城市设施 | 是通过改变城市改变我们自己的集体权利 | (Harvey, 2008) |
+| A city is just a scaled-up small town | Size, density, and heterogeneity change social relations; the city is a way of life | (Wirth, 1938; Simmel, 1971) |
+| Urban life inevitably makes people cold and alienated | A classic theoretical argument, criticized for ignoring class and lifestyle; big cities also bring individual freedom | (Simmel, 1971; Wirth, 1938) |
+| Urban development serves everyone's public interest | For local elites, growth is a class interest; residents resist with use value | (Molotch, 1976; Logan & Molotch, 1987) |
+| Residents opposing development are irrational NIMBYs | Residents defend use value, which is opposed to exchange value | (Logan & Molotch, 1987) |
+| Space is a neutral container | Space is a product and reproduction tool of social relations | (Lefebvre, 1991) |
+| Poverty is cultural deficiency | Economic structural change interacts with concentrated poverty | (Wilson, 1987) |
+| Severe segregation means residents are strongly prejudiced | It is caused by collective exclusion and historical institutions; mild preferences can generate extreme patterns | (Cutler et al., 1999; Schelling, 1971) |
+| Social capital = knowing many people, a lively community | Weak ties transmit new information; information within strong ties is redundant | (Granovetter, 1973) |
+| Global city = a large city with a high degree of internationalization | A command-and-control center of producer services, accompanied by polarization | (Sassen, 2001; Friedmann, 1986) |
+| Concentric zones are a universal law of urban structure | An idealized summary of Chicago, later revised by polycentric and other models | (Park et al., 1925) |
+| The creative class is the engine of urban growth | Correlation; the consumer city and face-to-face contact are alternative mechanisms | (Glaeser et al., 2001; Storper & Venables, 2004) |
+| The right to the city = being free to enter and use the city's facilities | It is the collective right to change ourselves by changing the city | (Harvey, 2008) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **城市性理论还成立吗**（有争议）：Simmel (1971) 与 Wirth (1938) 的"城市性是一种生活方式"是经典论说；
-  批评者指出它忽略了阶层、生命周期与生活方式的差异，通信技术也改变了"都市人格"的物质基础。表内
-  Storper & Venables (2004) 论证面对面接触仍然重要，但同时承认其替代程度要随技术重新评估。
-- **增长机器理论的普遍性**（有争议）：Molotch (1976) 与 Logan & Molotch (1987) 基于美国城市；后续有
-  城市政权（urban regime）等修正（表外）；中国的增长联盟嵌在土地制度与地方政府竞争里 (Hsing, 2010)，不能照搬。
-- **世界城市 / 全球城市的层级与度量**（有争议）：Friedmann (1986) 是假设性框架，Sassen (2001) 是三
-  城市案例；后续"全球城市"被泛化使用，层级排序的方法争议不在本表。
-- **创造性阶层之争**（有争议）：Florida (2002) 的创意阶层论主张人才随宽容、便利与文化而集聚；批评者
-  认为它更像相关性叙事、忽视了不平等与住房成本 (Peck, 2005)。Gans (1962) 对波士顿西区的民族志则提示：
-  被这种叙事忽略的工人社区有其自身紧密的同乡网络与社会生活。消费城市 (Glaeser et al., 2001) 与面对面
-  接触 (Storper & Venables, 2004) 的证据都不支持强因果主张。
-- **城市理论要不要一般理论**（有争议）：Scott & Storper (2015) 主张回到三个一般问题、反对个案叙事；
-  这一纲领本身是论战性的，表内没有反对一方的文献。
-- **城市权利怎么落地**（价值判断）：Harvey (2008) 的城市权利是规范性主张，不是可操作的分配方案；
-  "谁的城市"是价值问题，文献只能提供权衡。
+- **Does the theory of urbanism still hold?** (contested): Simmel (1971) and Wirth (1938) on "urbanism as a way of life" are classic arguments;
+  critics point out that they ignore class, life-cycle, and lifestyle differences, and communication technology has changed the material basis of the "metropolitan personality." In the table,
+  Storper & Venables (2004) argue that face-to-face contact remains important while acknowledging that its degree of substitution must be reassessed as technology changes.
+- **The generality of growth machine theory** (contested): Molotch (1976) and Logan & Molotch (1987) are based on US cities; later revisions such as the urban regime
+  are outside the table; China's growth coalitions are embedded in the land system and local government competition (Hsing, 2010), and cannot be copied directly.
+- **Hierarchy and measurement of world cities / global cities** (contested): Friedmann (1986) is a hypothetical framework, Sassen (2001) is a three-city
+  case study; "global city" has since been used in a generalized way, and methodological disputes about hierarchy rankings are outside this table.
+- **The creative class debate** (contested): The creative class theory of Florida (2002) argues that talent clusters with tolerance, amenities, and culture; critics
+  consider it more a correlation narrative and say it ignores inequality and housing costs (Peck, 2005). Gans (1962), in an ethnography of Boston's West End, suggests that
+  working-class communities ignored by this narrative have their own dense networks of fellow villagers and social life. Neither the consumer city (Glaeser et al., 2001) nor face-to-face
+  contact (Storper & Venables, 2004) supports strong causal claims.
+- **Should urban theory aim at general theory?** (contested): Scott & Storper (2015) argue for returning to the three general questions and against case narratives;
+  this program is itself polemical, and the table contains no literature from the opposing side.
+- **How to realize the right to the city** (value judgment): the right to the city of Harvey (2008) is a normative claim, not an operational distributional scheme;
+  "whose city" is a question of values, and the literature can only provide trade-offs.
 
-## 引用边界
+## Citation boundaries
 
-- Simmel (1971)：1903 年的论说文，非经验研究；按 1971 年 Levine 编英译本引用，原作为 1903 年德文。
-- Wirth (1938)：理论论说，后被甘斯等批评忽略了阶层与生活方式的差异；不能拿它证明城市生活必然疏离。
-- Park et al. (1925)：1925 年的论集，同心圆模型是对芝加哥的理想化概括，后被多中心等模型修正；DOI 链接
-  为 1984 年重印本。
-- Lefebvre (1991)：哲学性论述，概念抽象，经验应用需谨慎；引用的是 1991 年英译本，原作为 1974 年法文。
-- Harvey (2008)：评论性文章，非经验研究；概念源自 Lefebvre 1968 年的同名著作。
-- Molotch (1976)：1976 年的美国案例；增长联盟的普遍性有争议，后续有 urban regime 等修正理论。
-- Logan & Molotch (1987)：以美国城市为基础，对国家角色的分析相对薄弱；要点据通识，未核全文。
-- Granovetter (1973)：基于 1970 年代美国一个郊区的求职样本；关系"强度"是多维的，测量方式会影响结论。
-- Wilson (1987)：1987 年的分析，"底层阶级"概念本身有争议，以美国为背景；要点据通识，未核全文。
-- Cutler et al. (1999)：美国普查数据，描述性强于因果。
-- Friedmann (1986)：假设性框架，后被 Sassen、Taylor 等检验与修正；城市层级的度量存在方法争议；要点据通识，未核摘要与全文。
-- Sassen (2001)：三城市案例研究；"全球城市"概念在后续被泛化，不要拿它证明所有大城市都是全球城市；要点据通识，未核全文。
-- Scott & Storper (2015)：理论性文章，不提供新的实证；"三个根本问题"的划分是作者的框架。
-- Glaeser et al. (2001)：美国数据，便利性度量较粗；描述性证据多于因果识别。
-- Storper & Venables (2004)：理论与综述性论证，不是量化估计；远程通信对面对面接触的替代程度会随技术变化而需重新评估。
-- Hsing (2010)：制度与民族志分析，案例集中在大都市边缘地区；不要当作全国层面的统计结论。
-- Schelling (1971)：抽象模型，用来解释机制而非预测具体城市。Wu (2015) 的边界见 `planning-thought.md`。
+- Simmel (1971): a 1903 essay, not empirical research; cited in the 1971 English translation edited by Levine; the original is 1903 German.
+- Wirth (1938): a theoretical argument, later criticized by Gans and others for ignoring class and lifestyle differences; cannot be used to prove that urban life is necessarily alienating.
+- Park et al. (1925): a 1925 collection; the concentric-zone model is an idealized summary of Chicago, later revised by polycentric and other models; the DOI link
+  is for the 1984 reprint.
+- Lefebvre (1991): philosophical writing with abstract concepts, empirical application requires caution; cited from the 1991 English translation, the original is 1974 French.
+- Harvey (2008): a review essay, not empirical research; the concept derives from Lefebvre's 1968 book of the same name.
+- Molotch (1976): a 1976 US case; the generality of growth coalitions is contested, with later revisions such as urban regime theory.
+- Logan & Molotch (1987): based on US cities, with a relatively weak analysis of the role of the state; key points from general knowledge, full text not checked.
+- Granovetter (1973): based on a 1970s job-search sample from one US suburb; tie "strength" is multidimensional, and measurement affects conclusions.
+- Wilson (1987): a 1987 analysis; the "underclass" concept itself is contested, and the context is the US; key points from general knowledge, full text not checked.
+- Cutler et al. (1999): US census data, more descriptive than causal.
+- Friedmann (1986): a hypothetical framework, later tested and revised by Sassen, Taylor, and others; measurement of the urban hierarchy is methodologically contested; key points from general knowledge, abstract and full text not checked.
+- Sassen (2001): a three-city case study; the "global city" concept has since been generalized, do not use it to prove that every large city is a global city; key points from general knowledge, full text not checked.
+- Scott & Storper (2015): a theoretical article offering no new empirical evidence; the division into "three fundamental questions" is the authors' framework.
+- Glaeser et al. (2001): US data, amenities measured coarsely; descriptive evidence outweighs causal identification.
+- Storper & Venables (2004): theoretical and review-style argument, not a quantitative estimate; the degree to which remote communication substitutes for face-to-face contact will need reassessment as technology changes.
+- Hsing (2010): institutional and ethnographic analysis, with cases concentrated in metropolitan fringe areas; do not treat it as a national-level statistical conclusion.
+- Schelling (1971): an abstract model used to explain mechanisms rather than predict specific cities. For the boundary of Wu (2015), see `planning-thought.md`.

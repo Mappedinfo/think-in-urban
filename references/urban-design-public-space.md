@@ -1,166 +1,163 @@
-# 城市设计与公共空间：什么样的空间是好空间
+# Urban Design and Public Space: What Makes a Good Space
 
-回答"这条街、这个广场、这个街区怎么改、为什么有人气、可步行性怎么量"的问题。用户问城市意象、街道眼、
-多样性、公共空间行为观察、空间句法、可步行性或公共空间设计方案时读。街道网络作为复杂系统的部分在
-`city-as-complex-system.md`；建成环境与出行的证据在 `land-use-transport.md`；绿地与健康在
-`neighborhood-health-society.md`。
+Answers how this street, square, or block should be changed, why a place has life, and how walkability is measured. Read when the user asks about city image, eyes on the street,
+diversity, behavioral observation in public space, space syntax, walkability, or a public-space design proposal. The street network as a complex system is in
+`city-as-complex-system.md`; evidence on the built environment and travel is in `land-use-transport.md`; green space and health are in
+`neighborhood-health-society.md`.
 
-## 核心观点
+## Core arguments
 
-1. **好空间的第一标准是可读性与人的使用，不是造型。** Lynch (1960) 通过波士顿、泽西城与洛杉矶的认知
-   地图研究提出城市意象的五元素——路径、边界、区域、节点、地标，并把可读性（legibility）作为设计质量的
-   核心标准；边界：三个美国城市的小样本，关注视觉认知，未涉及社会与经济维度。Whyte (1980) 基于纽约
-   小型广场与口袋公园的直接观察发现，成功空间的共同要素是可坐性、阳光、树木、水、食物与"三角效应"，
-   人们倾向坐在人流与活动附近而不是空旷处；空间使用可以通过系统观察来测量。Gehl (2010) 以步行速度、
-   视线高度与感官范围为人尺度，把户外活动分为必要、可选与社会活动，认为可选活动的多少是城市质量的
-   最佳指标。证据强度：以直接观察为基础的经典研究，不是因果识别；要素的有效性因气候与文化而异。
+1. **The first criterion of good space is legibility and human use, not form-making.** Lynch (1960), through cognitive-map research in Boston, Jersey City, and Los Angeles,
+   proposes the five elements of the city image—paths, edges, districts, nodes, landmarks—and makes legibility the core criterion of design quality; boundary: a small sample of
+   three US cities, focused on visual cognition and not on social or economic dimensions. Whyte (1980), based on direct observation of small plazas and pocket parks in New York,
+   finds that the common ingredients of successful spaces are sitability, sun, trees, water, food, and "triangulation," and that people tend to sit near flows and activity rather than in empty
+   places; space use can be measured through systematic observation. Gehl (2010) takes walking speed, eye level, and sensory range as the human scale, divides outdoor activities into necessary, optional, and social activities, and treats the amount of optional activity as the best
+   indicator of urban quality. Strength of evidence: classic research based on direct observation, not causal identification; the effectiveness of the elements varies with climate and culture.
 
-2. **活力来自多样性，而多样性有四个可检查的生成器。** Jacobs (1961) 主张街道活力来自混合用途、小街区、
-   不同年代的建筑与足够密度，并加上"街道眼"对安全的作用；她批判巨型项目、功能分区与超级街区，把城市
-   问题定性为"有序复杂"。边界：基于纽约等地的观察与论说，不是系统实证；密度门槛等具体数字缺乏严格
-   依据。推论：评审一个街区方案，四个生成器逐个问，缺一个就是缺一类活力来源；不是"业态越多越好"。
+2. **Vitality comes from diversity, and diversity has four checkable generators.** Jacobs (1961) argues that street vitality comes from mixed uses, small blocks,
+   buildings of different ages, and sufficient density, plus the safety role of "eyes on the street"; she criticizes megaprojects, functional zoning, and superblocks, and characterizes the urban
+   problem as "organized complexity." Boundary: observation and argument based on New York and elsewhere, not systematic empirics; specific numbers such as density thresholds lack rigorous
+   basis. Implication: when reviewing a neighborhood proposal, ask about each of the four generators; missing one means missing one source of vitality—it is not "the more business types the better."
 
-3. **城市不是树，而是重叠的半格：功能与人的活动天然交叠，树形规划会把交叠的多样性规划掉。**
-   Alexander (1965) 区分"树形"结构与"半格"（semi-lattice）结构：自然生长的城市是重叠、交错的半格，
-   而现代规划习惯把城市切成互不重叠的树；规划师需要能表达重叠关系的结构。边界：概念性论证，对城市
-   案例的解读是定性的，"半格"借自数学，不是实证分类。推论：评价用地混合与功能布局，看的是"同一空间
-   能不能承载不同时间、不同人的活动"，不是分区图上的类别。
+3. **The city is not a tree but an overlapping semi-lattice: functions and human activities naturally overlap, and tree-shaped planning plans away that overlapping diversity.**
+   Alexander (1965) distinguishes *tree* structure from *semi-lattice* structure: naturally grown cities are overlapping, interlocked semi-lattices,
+   while modern planning tends to cut the city into non-overlapping trees; planners need structures that can express overlapping relations. Boundary: conceptual argument, the reading of urban
+   cases is qualitative, and *semi-lattice* is borrowed from mathematics, not an empirical classification. Implication: to evaluate land-use mixing and functional layout, look at whether the same space
+   can host activities of different times and different people, not at categories on a zoning map.
 
-4. **街道网络构形本身生成流量——空间句法的"自然运动"。** Hillier & Hanson (1984) 提出空间句法：社会
-   的空间形态由空间构形与人的运动、相遇模式之间的关系构成，空间构形本身携带社会信息。Hillier et al.
-   (1993) 用伦敦四个城区的观察数据表明，街道段的行人流量在很大程度上可以由它在网络中的构形（整合度、
-   选择度）预测；用地混合度只在局部起调节作用。边界：观察性研究，不是因果识别，伦敦案例；空间句法
-   指标与社会结果的关系在不同文化中强度不同 (Hillier & Hanson, 1984)。Porta et al. (2006) 以街道段为
-   节点、交叉口为边，用介数中心性识别街道层级，发现少数街道承担不成比例的中心性；中心性与实际交通
-   流量的关系因城市而异。推论：改一条路的层级效应会沿网络传播；只评走廊本身会漏掉别处的变化。
+4. **Street-network configuration itself generates flows—the "natural movement" of space syntax.** Hillier & Hanson (1984) propose space syntax: the
+   spatial form of society is constituted by relations between spatial configuration and patterns of human movement and encounter, and spatial configuration itself carries social information. Hillier et al.
+   (1993), using observational data from four London districts, show that pedestrian flow on a street segment can be largely predicted by its configuration in the network (integration,
+   choice); land-use mix only moderates locally. Boundary: observational research, not causal identification; London cases; the strength of the relation between
+   space-syntax measures and social outcomes varies across cultures (Hillier & Hanson, 1984). Porta et al. (2006) take street segments as nodes and intersections as edges, use betweenness centrality to identify the street hierarchy, and find that a few streets carry disproportionate centrality; the relation between centrality and actual traffic
+   flow varies by city. Implication: the hierarchy effect of changing one road propagates through the network; evaluating only the corridor misses changes elsewhere.
 
-5. **公共空间的使用可以被系统测量：先观察，再设计。** Whyte (1980) 的方法就是直接观察：人们坐在哪、
-   看什么、什么设施被使用；他发现人们倾向坐在人流与活动附近而不是空旷处。Gehl (2010) 的三类活动
-   （必要、可选、社会）与"可选活动是城市质量最佳指标"的命题，给了观察一个可操作的判据。证据强度：
-   观察研究，可以复制，但不是因果实验。【经验】观察方案：分时段、多天气计数与行为映射，记录"坐、站、
-   看、经过"四种状态；别只在晴天工作日下午看一次。
+5. **Public-space use can be measured systematically: observe first, then design.** The method of Whyte (1980) is direct observation: where people sit,
+   what they look at, which facilities are used; he finds that people tend to sit near flows and activity rather than in empty places. Gehl (2010) distinguishes three types of activity
+   (necessary, optional, social) and argues that "optional activity is the best indicator of urban quality," giving observation an operational criterion. Strength of evidence:
+   observational research, replicable, but not a causal experiment. [Experience] Observation protocol: counts across time periods and weather conditions, plus behavior mapping, recording four states—"sitting, standing,
+   looking, passing"; do not observe only once on a sunny weekday afternoon.
 
-6. **可步行性是多维的，建成环境对步行的影响真实但弹性很小。** Ewing & Cervero (2010) 的元分析发现：
-   没有任何一个建成环境变量的加权平均弹性绝对值超过 0.39，但多个变量的叠加效应可能很大；车英里数与
-   目的地可达性关系最强，步行与公交使用则分别对用地与街道设计、到公交站的距离更敏感。Cervero &
-   Kockelman (1997) 的 3D（密度、多样性、设计）对机动车出行影响显著但弹性很小；Sallis et al. (2016)
-   在 10 个国家 14 个城市用加速度计发现，居住密度、交叉口密度、公交站点密度与公园数量等与中高强度体力
-   活动正相关。证据强度：多数为横截面相关，自选择只得到部分处理，不能直接推断因果 (Ewing & Cervero,
-   2010)。Handy & Niemeier (1997) 提醒：可达性没有唯一正确的度量，选法取决于评估目的（机会的空间
-   分布、需求、出行阻抗、个人与地点尺度）。
+6. **Walkability is multidimensional; the built environment's effect on walking is real but its elasticity is small.** The meta-analysis of Ewing & Cervero (2010) finds:
+   no built-environment variable has a weighted average elasticity with an absolute value above 0.39, but the combined effect of several variables may be large; vehicle miles traveled are most strongly related to destination accessibility, while walking and transit use are more sensitive to land use and street design, and distance to transit, respectively. The 3D (density, diversity, design) study of Cervero &
+   Kockelman (1997) finds significant but small elasticities for motor-vehicle travel; Sallis et al. (2016),
+   using accelerometers in 14 cities across 10 countries, find that residential density, intersection density, bus-stop density, and the number of parks are positively associated with moderate-to-vigorous physical
+   activity. Strength of evidence: mostly cross-sectional correlation, self-selection is only partly addressed, and causation cannot be inferred directly (Ewing & Cervero,
+   2010). Handy & Niemeier (1997) warn: there is no single correct measure of accessibility, and the choice depends on the purpose of the assessment (spatial
+   distribution of opportunities, demand, travel impedance, individual versus place scale).
 
-7. **城市设计是介于规划与建筑之间、受公共政策塑造的公共领域活动，不是建筑设计的放大版。**
-   Carmona et al. (2010) 的教科书把城市设计的维度拆为形态、认知、社会、视觉、功能与时间，以及从
-   设计到开发、管理的过程；它主张城市设计是受公共政策塑造的公共领域活动。边界：教科书式综述，以英国
-   经验为主。推论：评一个城市设计方案不能只评效果图，还要问使用、管理、时间与公共政策。
+7. **Urban design is a public-realm activity between planning and architecture, shaped by public policy, not a scaled-up version of architectural design.**
+   The textbook of Carmona et al. (2010) breaks the dimensions of urban design into morphological, perceptual, social, visual, functional, and temporal, plus the process from
+   design to development and management; it argues that urban design is a public-realm activity shaped by public policy. Boundary: a textbook synthesis, mainly British
+   experience. Implication: evaluating an urban design proposal cannot rely on renderings alone; ask about use, management, time, and public policy.
 
-8. **"好空间"没有放之四海皆准的配方：设计要素的效果因气候、文化与使用者而异。** Whyte (1980) 的观察
-   以纽约为主，具体设计要素的有效性因气候与文化而异；Gehl (2010) 是以哥本哈根与欧洲经验为基础的
-   倡导性著作，效果证据需参考其他实证；Carmona et al. (2010) 以英国经验为主。价值判断：为谁设计、谁
-   的安全、谁的舒适、什么算"活力"，都是价值问题，文献只能提供权衡。推论：拿到一份"成功空间要素清单"
-   （可坐、绿树、水、食物……），先问它在当地气候、人群与治理下是否成立。
+8. **There is no universal recipe for "good space": the effects of design elements vary with climate, culture, and users.** The observations of Whyte (1980)
+   are mainly from New York, and the effectiveness of specific design elements varies with climate and culture; the book by Gehl (2010) is an advocacy work based on Copenhagen and European
+   experience, and evidence on effects needs to be sought in other empirical studies; the textbook of Carmona et al. (2010) is mainly based on British experience. Value judgment: who a space is designed for, whose
+   safety, whose comfort, and what counts as "vitality" are questions of values; the literature can only provide trade-offs. Implication: when handed a "successful-space checklist"
+   (sittable, trees, water, food...), first ask whether it holds under local climate, people, and governance.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**用户要改造一条街 / 一个广场 / 一个街区**
-- 先看构形：街道在网络里的整合度、选择度与中心性，行人流量有没有"自然运动"的基线 (Hillier et al.,
-  1993; Porta et al., 2006)。
-- 再看界面与设施：可坐性、阳光、树木、水、食物、三角效应 (Whyte, 1980)；人的尺度与可选活动
-  (Gehl, 2010)；街道眼 (Jacobs, 1961)。
-- 查四个多样性生成器：混合用途、小街区、不同年代的建筑、足够密度 (Jacobs, 1961)。
-- 查可读性：路径、边界、区域、节点、地标是否清楚 (Lynch, 1960)。
-- 查可步行性：交叉口密度、居住密度、公交站点、公园 (Sallis et al., 2016)；但建成环境弹性小，别承诺
-  单靠设计就能大幅改变出行 (Ewing & Cervero, 2010)。
-- 最后看过程与管理：谁来维护、谁来运营、时间上怎么用 (Carmona et al., 2010)。
-- 【经验】先观察再设计：数人流、记录坐与站的位置、看人们看什么；不同时段、不同天气各看一次。
+**The user wants to retrofit a street / a square / a block**
+- First look at configuration: integration, choice, and centrality of the street in the network; whether pedestrian flow has a "natural movement" baseline (Hillier et al.,
+  1993; Porta et al., 2006).
+- Then look at edges and facilities: sitability, sun, trees, water, food, triangulation (Whyte, 1980); human scale and optional activity
+  (Gehl, 2010); eyes on the street (Jacobs, 1961).
+- Check the four diversity generators: mixed uses, small blocks, buildings of different ages, sufficient density (Jacobs, 1961).
+- Check legibility: are paths, edges, districts, nodes, and landmarks clear (Lynch, 1960).
+- Check walkability: intersection density, residential density, bus stops, parks (Sallis et al., 2016); but built-environment elasticities are small, so do not promise
+  that design alone will substantially change travel (Ewing & Cervero, 2010).
+- Finally look at process and management: who maintains it, who operates it, how it is used over time (Carmona et al., 2010).
+- [Experience] Observe before designing: count pedestrians, record where people sit and stand, see what they look at; observe once at different times and in different weather.
 
-**用户问"这个广场为什么没人 / 这条街为什么没活力"**
-- 先排除硬条件：有没有可坐的地方，有没有阳光、树、水、食物 (Whyte, 1980)。
-- 看人坐在哪：人们倾向坐在人流与活动附近而不是空旷处；空场往往是"没东西可看" (Whyte, 1980)。
-- 看构形：这个空间是否在主要人流路径上 (Hillier et al., 1993)；中心性低的街道再好的设施也难有人。
-- 看活动：可选活动多不多，是城市质量的最佳指标 (Gehl, 2010)。
-- 混合用途只是局部调节项，不要把所有问题都归给"业态不够" (Hillier et al., 1993)。
+**The user asks "why is this square empty / why does this street have no life?"**
+- First rule out hard conditions: is there anywhere to sit, is there sun, trees, water, food (Whyte, 1980).
+- See where people sit: they tend to sit near flows and activity rather than in empty places; empty plazas are often places with "nothing to look at" (Whyte, 1980).
+- Look at configuration: is the space on a main pedestrian route (Hillier et al., 1993); a street with low centrality is hard to animate even with good facilities.
+- Look at activity: how much optional activity is there—the best indicator of urban quality (Gehl, 2010).
+- Mixed use is only a local moderator; do not attribute all problems to "not enough business types" (Hillier et al., 1993).
 
-**用户要量可步行性 / 做街道评估**
-- 先写目的：给谁看、比较什么、会触发什么决定；没有唯一正确的可达性度量 (Handy & Niemeier, 1997)。
-- 用成熟指标：交叉口密度、居住密度、公交站点密度、公园数量 (Sallis et al., 2016)；目的地可达性、
-  街道设计、到公交站的距离 (Ewing & Cervero, 2010)。
-- 报告相关性时说明自选择与横截面局限 (Ewing & Cervero, 2010; Sallis et al., 2016)。
-- 别把空间句法指标直接当交通量预测；先在自己的城市里与实测流量对照 (Hillier et al., 1993; Porta et
-  al., 2006)。
+**The user wants to measure walkability / conduct a street assessment**
+- State the purpose first: for whom, comparing what, triggering what decision; there is no single correct measure of accessibility (Handy & Niemeier, 1997).
+- Use established measures: intersection density, residential density, bus-stop density, number of parks (Sallis et al., 2016); destination accessibility,
+  street design, distance to transit (Ewing & Cervero, 2010).
+- When reporting correlations, state the limits of self-selection and cross-sectional data (Ewing & Cervero, 2010; Sallis et al., 2016).
+- Do not treat space-syntax measures directly as traffic forecasts; first compare them with measured flows in your own city (Hillier et al., 1993; Porta et
+  al., 2006).
 
-**用户关心"街道眼 / 公共空间安全"**
-- Jacobs (1961) 的街道眼：街道上的眼睛与持续使用，让陌生人之间形成非正式的监督；这是观察与论说，不是
-  因果识别。
-- 社会一侧：邻里之间的信任与在公共空间干预的意愿是"集体效能" (Sampson, 2012)；物理设计不能单独产生
-  安全，要配社会网络与制度。
-- 【经验】不要把摄像头、围栏当"街道眼"：Jacobs 讲的是持续的人的使用，不是监控设备。
+**The user is concerned about "eyes on the street / public-space safety"**
+- The eyes on the street of Jacobs (1961): eyes on the street and continuous use create informal surveillance among strangers; this is observation and argument, not
+  causal identification.
+- The social side: trust among neighbors and willingness to intervene in public space are "collective efficacy" (Sampson, 2012); physical design cannot produce
+  safety alone; it needs social networks and institutions.
+- [Experience] Do not treat cameras and fences as "eyes on the street": Jacobs is talking about continuous human use, not surveillance equipment.
 
-**用户引用经典概念（意象五元素 / 四生成器 / 树与半格 / 模式语言）**
-- 五元素出自三个美国城市的认知地图小样本，是视觉认知的框架，不是城市设计的硬性公式 (Lynch, 1960)。
-- 四个多样性生成器是观察与论说；密度门槛等具体数字缺乏严格依据 (Jacobs, 1961)。
-- "城市不是树"是概念性论证，不是实证分类 (Alexander, 1965)。
-- "模式语言"是 Alexander 与同事 1977 年的后续著作：253 个可复用的"模式"连成层级网络，主张使用者用
-  共同语言参与设计 (Alexander et al., 1977)；它与 1965 年的"树与半格"一脉相承。
+**The user cites classic concepts (five elements of the image / four generators / tree and semi-lattice / pattern language)**
+- The five elements come from a small-sample cognitive-map study of three US cities; they are a framework for visual cognition, not a rigid formula for urban design (Lynch, 1960).
+- The four diversity generators are observation and argument; specific numbers such as density thresholds lack rigorous basis (Jacobs, 1961).
+- "A city is not a tree" is a conceptual argument, not an empirical classification (Alexander, 1965).
+- "A pattern language" is the 1977 follow-up by Alexander and colleagues: 253 reusable "patterns" linked into a hierarchical network, arguing that users should participate in design
+  through a common language (Alexander et al., 1977); it descends directly from "tree and semi-lattice" of 1965.
 
-**用户要评审公共空间 / 城市设计方案**
-- 按 Carmona et al. (2010) 的维度过一遍：形态、认知、社会、视觉、功能、时间——六个维度都要问，不能
-  只看视觉。
-- 问"为谁、在什么时间、谁来维护"；把价值问题摆到台面 (Gehl, 2010; Whyte, 1980)。
-- 用观察数据说话，不要只靠效果图 (Whyte, 1980)。
+**The user wants to review a public-space / urban design proposal**
+- Go through the dimensions of Carmona et al. (2010): morphological, perceptual, social, visual, functional, temporal—ask about all six, not
+  just the visual.
+- Ask "for whom, at what times, and who maintains it"; put value questions on the table (Gehl, 2010; Whyte, 1980).
+- Argue with observational data, not just renderings (Whyte, 1980).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the discipline sees it | Evidence |
 |---|---|---|
-| 好空间主要靠美学与造型 | 先看构形、坐具、活动与人流 | (Whyte, 1980; Gehl, 2010; Hillier et al., 1993) |
-| 广场没人是因为不够大、不够气派 | 可坐性、阳光、树、水、食物与"三角效应"；人坐人流附近而非空旷处 | (Whyte, 1980) |
-| 加了绿地、拓宽人行道，人就会多走路 | 单个建成环境变量弹性很小；多个变量叠加才可能有大效应 | (Ewing & Cervero, 2010; Cervero & Kockelman, 1997) |
-| 可步行性就是有没有人行道 | 多维：密度、交叉口、公交、公园、目的地可达性 | (Sallis et al., 2016; Ewing & Cervero, 2010) |
-| 街道眼 = 装摄像头 / 多开商铺 | 街道眼是持续的人的使用与非正式监督；社会一侧是集体效能 | (Jacobs, 1961; Sampson, 2012) |
-| 混合用途是万灵药 | 构形在很大程度上预测人流，用地混合只在局部调节 | (Hillier et al., 1993) |
-| 功能分区让城市更清晰 | 自然城市是重叠的半格，树形思维丢掉交叠的多样性 | (Alexander, 1965) |
-| 老建筑破旧，应当拆掉重建 | 不同年代的建筑是多样性的生成器之一 | (Jacobs, 1961) |
-| 人的使用是主观的，没法量 | Whyte 直接观察（谁坐在哪、看什么）；Gehl 的三类活动提供判据 | (Whyte, 1980; Gehl, 2010) |
-| 城市设计 = 建筑设计放大版 | 城市设计介于规划与建筑之间、受公共政策塑造的公共领域活动 | (Carmona et al., 2010) |
-| 空间句法指标可以直接当车流 / 人流预测 | 观察性研究，城市差异大，需与实测对照 | (Hillier et al., 1993; Porta et al., 2006) |
-| 五元素是城市设计的标准答案 | 三个美国城市的认知地图小样本，视觉认知框架 | (Lynch, 1960) |
+| Good space is mainly about aesthetics and form | Look first at configuration, seating, activity, and flows | (Whyte, 1980; Gehl, 2010; Hillier et al., 1993) |
+| A square is empty because it is not big or grand enough | Sitability, sun, trees, water, food, and "triangulation"; people sit near flows, not in empty places | (Whyte, 1980) |
+| Add green space and widen sidewalks and people will walk more | Single built-environment variables have tiny elasticities; only combined variables may have large effects | (Ewing & Cervero, 2010; Cervero & Kockelman, 1997) |
+| Walkability is just whether there are sidewalks | Multidimensional: density, intersections, transit, parks, destination accessibility | (Sallis et al., 2016; Ewing & Cervero, 2010) |
+| Eyes on the street = installing cameras / opening more shops | Eyes on the street are continuous human use and informal surveillance; the social side is collective efficacy | (Jacobs, 1961; Sampson, 2012) |
+| Mixed use is a panacea | Configuration largely predicts pedestrian flow; land-use mix only moderates locally | (Hillier et al., 1993) |
+| Functional zoning makes the city clearer | Natural cities are overlapping semi-lattices; tree thinking loses overlapping diversity | (Alexander, 1965) |
+| Old buildings are dilapidated and should be demolished and rebuilt | Buildings of different ages are one of the diversity generators | (Jacobs, 1961) |
+| Human use is subjective and cannot be measured | Whyte's direct observation (who sits where, what people look at); Gehl's three activities provide criteria | (Whyte, 1980; Gehl, 2010) |
+| Urban design = a scaled-up architectural design | Urban design is a public-realm activity between planning and architecture, shaped by public policy | (Carmona et al., 2010) |
+| Space-syntax measures can be used directly as traffic / pedestrian forecasts | Observational research; cities differ greatly; compare with measured flows | (Hillier et al., 1993; Porta et al., 2006) |
+| The five elements are the standard answer to urban design | A small-sample cognitive-map study of three US cities; a framework for visual cognition | (Lynch, 1960) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **构形 vs 用地与活动**（有争议）：Hillier et al. (1993) 认为网络构形主导行人流，用地混合只在局部
-  调节；Porta et al. (2006) 提醒中心性与实际流量的关系因城市而异；Hillier & Hanson (1984) 指出空间
-  句法指标与社会结果的关系在不同文化中强度不同。
-- **建成环境与步行 / 出行**（有争议）：Ewing & Cervero (2010) 的元分析显示弹性小、多为横截面相关；
-  Sallis et al. (2016) 的 14 城市研究也是横截面，自选择不能排除；因果方向未定。
-- **街道眼与安全**（有争议）：Jacobs (1961) 强调街道使用与非正式监督；Sampson (2012) 把邻里安全的
-  关键机制归为集体效能——信任与干预意愿。两者不完全对立，争的是物理设计与社会机制的相对权重。
-- **好空间的标准是否普适**（有争议）：Whyte (1980) 的纽约观察、Gehl (2010) 的哥本哈根经验与
-  Carmona et al. (2010) 的英国教科书，各有气候、文化与制度前提；把要素清单搬到别处要先验证。
-- **模式语言与生成式设计**（前沿）：Alexander et al. (1977) 的模式语言是规范性的设计体系，缺少实证
-  评价；计算性的生成设计与形态语法文献不在本表，需要时另核。
-- **价值判断**：什么算"活力"、谁的安全、为谁设计——文献给的是观察与权衡，不是答案 (Carmona et al.,
-  2010; Gehl, 2010; Whyte, 1980)。
+- **Configuration vs. land use and activity** (contested): Hillier et al. (1993) argue that network configuration dominates pedestrian flows and that land-use mix only moderates
+  locally; Porta et al. (2006) warn that the relation between centrality and actual flows varies by city; Hillier & Hanson (1984) note that the strength of the relation between space-
+  syntax measures and social outcomes varies across cultures.
+- **Built environment and walking / travel** (contested): The meta-analysis of Ewing & Cervero (2010) shows small elasticities and mostly cross-sectional correlations;
+  the 14-city study of Sallis et al. (2016) is also cross-sectional, and self-selection cannot be ruled out; causal direction is unsettled.
+- **Eyes on the street and safety** (contested): Jacobs (1961) emphasizes street use and informal surveillance; Sampson (2012) locates the key mechanism of neighborhood safety
+  in collective efficacy—trust and willingness to intervene. The two are not fully opposed; the dispute is over the relative weight of physical design and social mechanisms.
+- **Are the criteria of good space universal?** (contested): the New York observations of Whyte (1980), the Copenhagen experience of Gehl (2010), and
+  the British textbook of Carmona et al. (2010) each have climate, cultural, and institutional premises; transplanting the element checklist elsewhere requires verification first.
+- **Pattern language and generative design** (frontier): the pattern language of Alexander et al. (1977) is a normative design system that lacks empirical
+  evaluation; computational generative design and shape-grammar literature are outside this table; verify separately if needed.
+- **Value judgment**: what counts as "vitality," whose safety, and for whom to design—the literature offers observation and trade-offs, not answers (Carmona et al.,
+  2010; Gehl, 2010; Whyte, 1980).
 
-## 引用边界
+## Citation boundaries
 
-- Jacobs (1961)：基于纽约等地的观察与论说，不是系统实证；密度门槛等具体数字缺乏严格依据；ISBN 为
-  Vintage 版。
-- Lynch (1960)：三个美国城市的小样本；关注视觉认知，未涉及社会与经济维度。
-- Alexander (1965)：概念性论证，对城市案例的解读是定性的；"半格"借自数学，不是实证分类。
-- Whyte (1980)：以纽约为主的观察研究；具体设计要素的有效性因气候与文化而异；ISBN 为 2001 年 Project
-  for Public Spaces 重印本。
-- Gehl (2010)：以哥本哈根与欧洲经验为基础的倡导性著作，效果证据需参考其他实证；要点据通识，未核全文。
-- Hillier & Hanson (1984)：理论与方法著作；空间句法指标与社会结果的关系在不同文化中强度不同；要点据
-  通识，未核全文。
-- Hillier et al. (1993)：伦敦四个城区的观察性研究，不是因果识别；要点据通识，未核全文。
-- Porta et al. (2006)：方法性文章；中心性指标与实际交通流量的关系因城市而异。
-- Ewing & Cervero (2010)：多数为横截面相关，自选择问题只得到部分处理，不能直接推断因果。
-- Cervero & Kockelman (1997)：单一区域（旧金山湾区）的截面分析；弹性小，不能单靠建成环境改变出行；
-  要点据通识，未核全文。
-- Sallis et al. (2016)：横截面相关，不能排除自选择；不要引用具体分钟数；要点据通识，未核摘要与全文。
-- Handy & Niemeier (1997)：方法性文章，两个案例只是示例；要点据通识，未核全文。
-- Carmona et al. (2010)：教科书式综述，以英国经验为主；要点据通识，未核全文。
-- Sampson (2012)：以芝加哥为基地的单城市研究，向其他国家推广需谨慎；要点据通识，未核全文。
-- 街道网络作为复杂系统一侧的边界（Batty, 2013b; Hillier et al., 1993; Porta et al., 2006）见
-  `city-as-complex-system.md`。
+- Jacobs (1961): observation and argument based on New York and elsewhere, not systematic empirics; specific numbers such as density thresholds lack rigorous basis; the ISBN is for
+  the Vintage edition.
+- Lynch (1960): a small sample of three US cities; focused on visual cognition, not social or economic dimensions.
+- Alexander (1965): a conceptual argument; the reading of city cases is qualitative; "semi-lattice" is borrowed from mathematics, not an empirical classification.
+- Whyte (1980): observational research mainly from New York; the effectiveness of specific design elements varies with climate and culture; the ISBN is for the 2001 Project
+  for Public Spaces reprint.
+- Gehl (2010): an advocacy work based on Copenhagen and European experience; evidence on effects needs to be sought in other empirical studies; key points from general knowledge, full text not checked.
+- Hillier & Hanson (1984): a theoretical and methodological work; the strength of the relation between space-syntax measures and social outcomes varies across cultures; key points from
+  general knowledge, full text not checked.
+- Hillier et al. (1993): an observational study of four London districts, not causal identification; key points from general knowledge, full text not checked.
+- Porta et al. (2006): a methodological article; the relation between centrality measures and actual traffic flows varies by city.
+- Ewing & Cervero (2010): mostly cross-sectional correlations, self-selection only partly addressed, cannot directly infer causation.
+- Cervero & Kockelman (1997): a single-region (San Francisco Bay Area) cross-sectional analysis; elasticities are small; the built environment alone cannot change travel;
+  key points from general knowledge, full text not checked.
+- Sallis et al. (2016): cross-sectional correlation, cannot rule out self-selection; do not cite specific minute counts; key points from general knowledge, abstract and full text not checked.
+- Handy & Niemeier (1997): a methodological article, the two cases are only examples; key points from general knowledge, full text not checked.
+- Carmona et al. (2010): a textbook synthesis, mainly British experience; key points from general knowledge, full text not checked.
+- Sampson (2012): a single-city study based in Chicago; generalization to other countries requires caution; key points from general knowledge, full text not checked.
+- The boundary of the street network as a complex system (Batty, 2013b; Hillier et al., 1993; Porta et al., 2006) is in
+  `city-as-complex-system.md`.

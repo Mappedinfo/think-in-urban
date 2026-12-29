@@ -1,158 +1,155 @@
-# 城市与环境：热岛、生态、扩张、足迹与气候行动
+# Cities and Environment: Heat Islands, Ecology, Expansion, Footprints, and Climate Action
 
-回答"城市如何改变自然、城市能不能可持续、气候减缓与适应该怎么做"的问题。用户问城市热岛、绿化降温、
-城市生态与生物多样性、城市扩张与土地、生态足迹、城市形态与碳排放、紧凑城市、气候韧性时读。城市扩张的
-驱动机制与中国案例在 `china-urbanization.md`；土地利用—交通与出行弹性在 `land-use-transport.md`；
-韧性概念与指标陷阱在 `urban-data-methods.md`。
+For questions about how cities change nature, whether cities can be sustainable, and how climate mitigation and adaptation should be done. Read when the user asks about urban heat islands, cooling
+through greenery, urban ecology and biodiversity, urban expansion and land, ecological footprints, urban form and carbon emissions, compact cities, or climate resilience. Drivers of urban expansion
+and Chinese cases are in `china-urbanization.md`; land use–transport and travel elasticities are in `land-use-transport.md`;
+the concept of resilience and indicator traps are in `urban-data-methods.md`.
 
-## 核心观点
+## Core arguments
 
-1. **城市热岛是能量平衡问题，不是"城里比郊区热几度"那么简单；测量与比较要按地表类型标准化。**
-   Oke (1982) 从城市能量平衡解释热岛：城乡温差取决于城市地表能量收支中显热与储热分配的差异，并给出
-   热岛强度与城市规模的对数关系；这是城市气候学的奠基性文献。Stewart & Oke (2012) 提出局地气候区（Local
-   Climate Zones, LCZ）——按地表覆盖、几何与人类活动强度把城市及周边分为 10 种建成类型与 7 种自然类型——
-   为气温观测的分类、比较与热岛标准化测量提供通用框架。证据强度：机理共识；Oke (1982) 基于 1970 年代
-   北美与欧洲观测，人口—热岛关系后来被气候区、地表几何等变量修正 (Stewart & Oke, 2012)。推论：报告热岛
-   先写清站点的 LCZ、时段与天气，否则跨城市比较没有意义。
+1. **The urban heat island is an energy-balance problem, not just "the city is a few degrees hotter than the suburbs"; measurement and comparison must be standardized by surface type.**
+   Oke (1982) explains the heat island through the urban energy balance: the urban–rural temperature difference depends on differences in how sensible heat and heat storage are partitioned in
+   the urban surface energy budget, and he gives a logarithmic relation between heat island intensity and city size; this is a foundational work of urban climatology. Stewart & Oke (2012) propose Local Climate Zones (LCZ)—dividing cities and surroundings into 10 built types and 7 natural types by surface cover, geometry, and intensity of human activity—
+   providing a common framework for classifying and comparing temperature observations and for standardized heat island measurement. Strength of evidence: mechanism consensus; Oke (1982) is based on 1970s
+   North American and European observations, and the population–heat island relation has since been revised by variables such as climate zone and surface geometry (Stewart & Oke, 2012). Implication: when reporting a heat island,
+   first state the station's LCZ, time period, and weather, or cross-city comparison is meaningless.
 
-2. **城市绿化能降温，但效应随尺度、气候与时间变化：白天证据较强，夜间与城市尺度证据有限。**
-   Bowler et al. (2010) 系统综述公园、城市森林、绿墙与屋顶绿化的降温证据：普遍有可测量的白天降温，但
-   效应随尺度、气候与时间变化，夜间效应与城市尺度的证据有限。边界：综述，效应量的具体数值未核对，不要
-   引用具体温度数字。推论：把公园当"空调"要谨慎；绿化是局地、白天为主的措施，城市尺度的降温要靠组合
-   措施【经验】。
+2. **Urban greenery can cool, but effects vary with scale, climate, and time: daytime evidence is stronger, while nighttime and city-scale evidence is limited.**
+   Bowler et al. (2010) systematically review cooling evidence for parks, urban forests, green walls, and green roofs: daytime cooling is generally measurable, but
+   effects vary with scale, climate, and time, and evidence on nighttime effects and at the city scale is limited. Boundary: a review; specific effect sizes were not checked—do not
+   cite specific temperature numbers. Implication: be cautious about treating parks as "air conditioners"; greenery is a local, daytime-dominated measure, and city-scale cooling relies on combined
+   measures [Experience].
 
-3. **城市是人与自然耦合的生态系统：在多尺度上驱动环境变化，既是问题的来源，也是解决方案的场所。**
-   Grimm et al. (2008) 把城市地区视为在多个尺度上驱动环境变化的热点：生产与消费的物质需求改变土地利用、
-   生物多样性与水文系统，废物排放影响生物地球化学循环与气候；城市生态学要整合自然科学与社会科学，城市
-   既是可持续性问题的来源也是解决方案。证据强度：框架性论文，非实证。推论：评估一座城市的环境表现要
-   有跨尺度的账本——本地、区域、全球——只看市界以内会漏掉大部分影响。
+3. **Cities are coupled human–natural ecosystems that drive environmental change at multiple scales: both a source of problems and a site of solutions.**
+   Grimm et al. (2008) treat urban areas as hotspots driving environmental change at multiple scales: material demands of production and consumption alter land use,
+   biodiversity, and hydrology, and waste emissions affect biogeochemical cycles and climate; urban ecology must integrate natural and social sciences, and cities are
+   both sources of sustainability problems and sites of solutions. Strength of evidence: a framework paper, not empirical. Implication: assessing a city's environmental performance requires a
+   cross-scale ledger—local, regional, global; looking only inside the municipal boundary misses most of the impact.
 
-4. **城市土地扩张是 21 世纪主要的土地变化之一，直接威胁生物多样性热点与碳储量。**
-   Seto et al. (2012) 的空间显式概率预测：若当前人口密度趋势持续，2000–2030 年全球城市土地将增加约
-   120 万平方公里、接近 2000 年的三倍，给东非山地、西非几内亚森林、西高止斯与斯里兰卡等生物多样性热点
-   以及热带植被碳储量带来重大损失。边界：基于情景与模型的预测，数值有不确定性。推论：控制扩张的密度
-   政策本身就是生物多样性政策；只做城市内部绿化替代不了它。
+4. **Urban land expansion is one of the major land changes of the twenty-first century, directly threatening biodiversity hotspots and carbon stocks.**
+   Seto et al. (2012) present spatially explicit probabilistic projections: if current population density trends continue, global urban land will increase by about
+   1.2 million km² from 2000 to 2030—nearly three times the 2000 level—causing major losses to biodiversity hotspots such as the Eastern Afromontane, Guinean forests of West Africa, Western Ghats and Sri Lanka,
+   and to tropical vegetation carbon stocks. Boundary: scenario- and model-based projections; numbers carry uncertainty. Implication: density policies that contain expansion
+   are themselves biodiversity policy; greening within cities cannot substitute for them.
 
-5. **城市的足迹按不同账本得出不同结论：按人均碳算高密度城市更绿，按生态足迹算没有城市可持续。**
-   Glaeser & Kahn (2010) 用美国都市区家庭的驾车、取暖与用电数据估算碳足迹：人口密度高、气候温和、依赖
-   公共交通的地区人均碳排放显著更低，低密度、依赖汽车的郊区更高；从碳的角度，在高密度、气候温和的城市
-   增加住房供给是更有效的减排政策。Rees & Wackernagel (1996) 的生态足迹（ecological footprint）核算则
-   表明：城市需要远大于自身面积的陆地与水域来提供资源与吸纳废物，因此没有城市是可持续的，但城市是降低
-   人均足迹、实现可持续的关键场所。边界：Glaeser & Kahn (2010) 是美国数据、只计家庭直接能耗、不含隐含
-   碳；Rees & Wackernagel (1996) 的核算在能源用地、贸易调整上有争议。推论：先声明账本（直接能耗还是
-   消费隐含碳、本地还是全球），再谈"绿色城市"。
+5. **A city's footprint yields different conclusions under different ledgers: by per-capita carbon, high-density cities are greener; by ecological footprint, no city is sustainable.**
+   Glaeser & Kahn (2010) estimate carbon footprints using US metropolitan household driving, heating, and electricity data: areas with high population density, mild climate, and reliance on
+   public transit have significantly lower per-capita carbon emissions, and low-density, car-dependent suburbs higher; from a carbon perspective, increasing housing supply in high-density, mild-climate cities
+   is a more effective abatement policy. The ecological footprint accounting of Rees & Wackernagel (1996), by contrast,
+   shows that cities require land and water areas far larger than their own to supply resources and absorb waste, so no city is sustainable—but cities are the key place to reduce
+   per-capita footprints and achieve sustainability. Boundary: Glaeser & Kahn (2010) use US data, count only direct household energy use, and exclude embodied
+   carbon; the accounting of Rees & Wackernagel (1996) is contested on energy land and trade adjustments. Implication: declare the ledger first (direct energy use or
+   consumption-based embodied carbon; local or global) before talking about "green cities."
 
-6. **城市系统的减排靠组合拳：紧凑形态、公交导向开发、建筑节能、分布式可再生能源与废物管理一起上。**
-   IPCC (2022) 评估城市系统的减缓：城市占全球最终能源相关 CO₂ 排放的很大份额；紧凑形态、公交导向开发
-   （transit-oriented development, TOD）、建筑节能、分布式可再生能源与废物管理等组合措施可以大幅减排；
-   城市化带来的锁定效应既是风险也是机遇。边界：全球层面的综合评估，具体措施的效果因城市而异。
-   Ewing & Cervero (2010) 的元分析说明单个建成环境变量对出行的弹性很小，更说明要靠组合。证据强度：
-   综合评估加元分析。推论：评审方案问它锁定了什么——建成环境一旦成型，几十年难改。
+6. **Cutting emissions from urban systems takes a portfolio: compact form, transit-oriented development, building energy efficiency, distributed renewable energy, and waste management together.**
+   IPCC (2022) assesses mitigation in urban systems: cities account for a large share of global final-energy-related CO₂ emissions; combined measures such as compact form, transit-oriented development (TOD), building energy efficiency, distributed renewable energy, and waste management can cut emissions substantially;
+   the lock-in effects of urbanization are both a risk and an opportunity. Boundary: a global-level synthesis; the effect of specific measures varies by city.
+   The meta-analysis by Ewing & Cervero (2010) shows the elasticity of any single built-environment variable for travel is small, underlining the need for combinations. Strength of evidence:
+   synthesis assessment plus meta-analysis. Implication: when reviewing a proposal, ask what it locks in—once built form is in place, it is hard to change for decades.
 
-7. **密度有经济收益，也有代价：净效应为正，但量级远小于简单相关暗示的水平。**
-   Ahlfeldt & Pietrostefani (2019) 综合密度的经济效应：密度对生产率、创新与便利性有稳定的小幅正效应
-   （集聚经济），同时抬高房价并带来拥堵、污染等不经济；控制工人与企业的分类以及不经济之后，净效应仍为
-   正，但量级远小于简单相关所暗示的水平。边界：综述性综合，原始研究的识别策略差异很大，具体弹性要回
-   原文核对。推论：密度政策必须配套住房供给、公交与污染治理，否则收益与成本落在不同人身上。
+7. **Density has economic benefits and costs: the net effect is positive, but its magnitude is far smaller than simple correlations imply.**
+   Ahlfeldt & Pietrostefani (2019) synthesize the economic effects of density: density has consistently small positive effects on productivity, innovation, and amenities
+   (agglomeration economies), while raising house prices and bringing diseconomies such as congestion and pollution; after controlling for sorting of workers and firms and for diseconomies, the net effect remains
+   positive, but its magnitude is far smaller than simple correlations suggest. Boundary: a synthesis; identification strategies of the underlying studies differ greatly, and specific elasticities need checking
+   against the originals. Implication: density policy must be paired with housing supply, transit, and pollution control, or benefits and costs fall on different people.
 
-8. **可持续是价值冲突，不是技术最优解：经济、公正、环境三角没有内在力量把规划引向中心。**
-   WCED (1987) 的布伦特兰定义——满足当代人的需求而不损害后代人满足其需求的能力——把环境与发展视为同
-   一个问题，认为贫困既是环境退化的原因也是其后果。Campbell (1996) 的"规划师三角"指出：经济（增长）、
-   社会（公正）与环境三大目标之间没有内在力量把规划引向其中之一，可持续在三角中心，但只能通过长期面对
-   和解决冲突去逼近；"冲突优先"本身是一种规范性立场。证据强度：WCED (1987) 是政治共识文件不是学术研究，
-   "增长与环境可以兼容"的立场有争议；Campbell (1996) 是概念性论文。价值判断：三角里往哪边走、成本推给
-   谁，是价值问题，文献只提供权衡。
+8. **Sustainability is a value conflict, not a technical optimum: no intrinsic force pulls planning toward the center of the economy–equity–environment triangle.**
+   The Brundtland definition of WCED (1987)—meeting present needs without compromising the ability of future generations to meet their own needs—treats environment and development as one
+   problem and sees poverty as both a cause and a consequence of environmental degradation. The "planner's triangle" of Campbell (1996) points out that among the three goals of economy (growth),
+   society (equity), and environment there is no intrinsic force pulling planning toward any one of them; sustainability sits at the center of the triangle but can only be approached by confronting
+   and resolving conflict over the long term; "conflict first" is itself a normative stance. Strength of evidence: WCED (1987) is a political consensus document, not academic research,
+   and the stance that "growth and environment can be compatible" is contested; Campbell (1996) is a conceptual paper. Value judgment: which way to go in the triangle and who bears the costs
+   are value questions; the literature only supplies trade-offs.
 
-9. **减缓与适应是两件事：说"韧性"之前先说清为谁、对什么扰动、多长时间。**
-   Meerow et al. (2016) 综述城市韧性的定义并提出工作定义：城市系统及其社会—生态与社会—技术网络在面对
-   扰动时维持或迅速恢复期望功能、适应变化并转型那些限制适应能力的系统的能力；概念里的多种张力——为谁
-   韧性、何种均衡、时间尺度——必须回答。Holling (1973) 区分稳定性与韧性，是这一概念跨领域传播的源头。
-   适应措施的效果评估不在本表，涉及具体适应方案时按"前沿、证据不足"处理；热相关的适应可以落在热岛
-   机理与降温措施上 (Oke, 1982; Bowler et al., 2010)。
+9. **Mitigation and adaptation are two different things: before saying "resilience," state for whom, against what disturbance, and over what time horizon.**
+   Meerow et al. (2016) review definitions of urban resilience and propose a working definition: the capacity of an urban system and its social–ecological and social–technical networks to maintain or rapidly recover desired functions
+   in the face of disturbance, to adapt to change, and to transform systems that limit adaptive capacity; the multiple tensions in the
+   concept—resilience for whom, which equilibrium, what time scale—must be answered. Holling (1973) distinguishes stability from resilience and is the source of this concept's cross-disciplinary spread.
+   Evaluations of adaptation measures are not in this table; when specific adaptation proposals come up, treat them as "frontier, insufficient evidence"; heat-related adaptation can rest on heat island
+   mechanisms and cooling measures (Oke, 1982; Bowler et al., 2010).
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**用户要做热岛评估 / 写降温方案**
-- 先定义指标：气温还是地表温度、白天还是夜间、空气温度还是辐射温度；站点按 LCZ 分类 (Stewart & Oke, 2012)。
-- 机理用能量平衡讲：显热、储热与潜热的分配差异 (Oke, 1982)；不要只报一个温差数字。
-- 绿化按证据说话：公园、城市森林、绿墙与屋顶绿化有白天可测降温，夜间与城市尺度证据有限
-  (Bowler et al., 2010)；不要引用具体温度效应量。
-- 组合与形态：绿化的效应是局地的，城市尺度要配合形态、遮荫与材料措施【经验】。
-- 分布：热岛暴露在同一个城市里也不均等，评估要分街区、分人群【经验】。
+**The user wants a heat island assessment / cooling plan**
+- Define the indicator first: air temperature or surface temperature, daytime or nighttime, air temperature or radiant temperature; classify stations by LCZ (Stewart & Oke, 2012).
+- Explain the mechanism with energy balance: differences in the partitioning of sensible heat, heat storage, and latent heat (Oke, 1982); don't just report a temperature difference number.
+- Speak of greenery according to the evidence: parks, urban forests, green walls, and green roofs have measurable daytime cooling; nighttime and city-scale evidence is limited
+  (Bowler et al., 2010); do not cite specific temperature effect sizes.
+- Combinations and form: greenery effects are local; city-scale cooling needs form, shade, and material measures [Experience].
+- Distribution: heat island exposure is unequal within the same city; assessment should be by neighborhood and by population [Experience].
 
-**用户要评估城市扩张 / 耕地与生态影响**
-- 把预测当情景：Seto et al. (2012) 的 2000–2030 预测以"当前密度趋势持续"为前提；把趋势情景与紧凑
-  情景并排报，而不是给单点预测。
-- 叠加敏感图层：生物多样性热点与热带碳储量 (Seto et al., 2012)；本地耕地与生态红线【经验】。
-- 查驱动：外国直接投资（FDI）、工业投资与土地制度可能比人口增长更关键 (Seto & Kaufmann, 2003;
-  Lin & Ho, 2005)，中国语境见 `china-urbanization.md`。
-- 密度政策是直接杠杆：同样的新增人口，密度不同，占用的土地差很多 (Seto et al., 2012)。
+**The user wants to assess urban expansion / farmland and ecological impacts**
+- Treat projections as scenarios: the 2000–2030 projection of Seto et al. (2012) assumes "current density trends continue"; report trend and compact
+  scenarios side by side, rather than a single point forecast.
+- Overlay sensitivity layers: biodiversity hotspots and tropical carbon stocks (Seto et al., 2012); local farmland and ecological red lines [Experience].
+- Check drivers: foreign direct investment (FDI), industrial investment, and land institutions may matter more than population growth (Seto & Kaufmann, 2003;
+  Lin & Ho, 2005); for the Chinese context see `china-urbanization.md`.
+- Density policy is a direct lever: for the same added population, different densities occupy very different amounts of land (Seto et al., 2012).
 
-**用户要比较城市"绿色"或算城市碳足迹**
-- 先定核算边界：家庭直接能耗（驾车、取暖、用电）还是消费隐含碳；Glaeser & Kahn (2010) 只算前者；生态
-  足迹是另一套账本 (Rees & Wackernagel, 1996)。
-- 控制气候与密度：把气候带、密度、公交依赖放在一起比较 (Glaeser & Kahn, 2010)。
-- 不要用总量比：城市规模不同，用人均；总量高不等于人均高【经验】。
-- 注意自选择与分类：选择住高密度、公交城市的人本身可能不同 (Glaeser & Kahn, 2010;
-  Ahlfeldt & Pietrostefani, 2019)。
-- 绿化的降温与健康协同另算 (Bowler et al., 2010; Hartig et al., 2014)。
+**The user wants to compare how "green" cities are or calculate an urban carbon footprint**
+- Set the accounting boundary first: direct household energy use (driving, heating, electricity) or consumption-based embodied carbon; Glaeser & Kahn (2010) count only the former; ecological
+  footprint is a different ledger (Rees & Wackernagel, 1996).
+- Control for climate and density: compare climate zone, density, and transit reliance together (Glaeser & Kahn, 2010).
+- Don't compare totals: cities differ in size; use per-capita figures; a high total does not mean high per-capita [Experience].
+- Watch for self-selection and sorting: people who choose to live in high-density, transit cities may differ to begin with (Glaeser & Kahn, 2010;
+  Ahlfeldt & Pietrostefani, 2019).
+- Count the cooling and health co-benefits of greenery separately (Bowler et al., 2010; Hartig et al., 2014).
 
-**用户要写 / 评审可持续或气候方案**
-- 先摆三角：每一条"可持续"措施都要问增长、公正、环境各付什么代价、谁付 (Campbell, 1996)。
-- 减缓：按 IPCC (2022) 的组合清单逐项查——紧凑形态、TOD、建筑、分布式可再生能源、废物；看锁定效应。
-- 密度：承认不经济（房价、拥堵、污染），配套住房供给与公交 (Ahlfeldt & Pietrostefani, 2019)。
-- 适应：写清对谁、对什么扰动、多长时间 (Meerow et al., 2016)；不要用"韧性"替代具体目标。
-- 定义：用可持续发展定义时，注明是布伦特兰式代际定义 (WCED, 1987)。
+**The user wants to write / review a sustainability or climate plan**
+- Put the triangle first: for every "sustainability" measure, ask what it costs growth, equity, and environment, and who pays (Campbell, 1996).
+- Mitigation: go through the portfolio checklist of IPCC (2022) item by item—compact form, TOD, buildings, distributed renewable energy, waste; check lock-in effects.
+- Density: acknowledge the diseconomies (house prices, congestion, pollution) and pair with housing supply and transit (Ahlfeldt & Pietrostefani, 2019).
+- Adaptation: state for whom, against what disturbance, and over what time horizon (Meerow et al., 2016); do not use "resilience" as a substitute for specific goals.
+- Definition: when using a sustainable development definition, note that it is the Brundtland-style intergenerational definition (WCED, 1987).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the discipline sees it | Evidence |
 |---|---|---|
-| 城市热岛就是气温高几度 | 能量平衡下的空间现象，要按 LCZ、时间与天气标准化测量 | (Oke, 1982; Stewart & Oke, 2012) |
-| 多种树就能给城市降温 | 白天可测，夜间与城市尺度证据有限，效应随尺度、气候与时间变 | (Bowler et al., 2010) |
-| 城市是环境问题的罪魁 | 城市既是来源也是解决方案，影响跨尺度 | (Grimm et al., 2008) |
-| 城市扩张可以靠人口趋势预测 | 预测以密度趋势为前提；不同密度情景差很远 | (Seto et al., 2012) |
-| 城市人均碳排放一定高于乡村 | 高密度、气候温和、公交依赖的都市区人均碳排放更低 | (Glaeser & Kahn, 2010) |
-| 密度越高越好，代价可以忽略 | 密度抬高房价、拥堵、污染；净效应为正但量级小 | (Ahlfeldt & Pietrostefani, 2019) |
-| 可持续就是环境优先 | 经济、公正、环境三角；取舍是价值问题 | (Campbell, 1996) |
-| 可持续就是不牺牲后代 | 布伦特兰定义；环境与发展是同一个问题 | (WCED, 1987) |
-| 城市可以靠自身实现可持续 | 足迹远大于自身面积；城市是降低人均足迹的关键场所 | (Rees & Wackernagel, 1996) |
-| 韧性就是抗住不变 | 韧性含吸收、适应与转型；要问为谁韧性 | (Meerow et al., 2016; Holling, 1973) |
-| 紧凑城市只有好处 | 净效应为正，但需住房、公交与污染治理配套 | (Ahlfeldt & Pietrostefani, 2019; IPCC, 2022) |
+| The urban heat island is just a few degrees of higher temperature | A spatial phenomenon under energy balance, to be measured in a standardized way by LCZ, time, and weather | (Oke, 1982; Stewart & Oke, 2012) |
+| Planting more trees can cool the city | Measurable in the daytime; nighttime and city-scale evidence is limited, and effects vary with scale, climate, and time | (Bowler et al., 2010) |
+| Cities are the main culprit of environmental problems | Cities are both source and solution, with impacts across scales | (Grimm et al., 2008) |
+| Urban expansion can be predicted from population trends | Projections assume current density trends; different density scenarios diverge widely | (Seto et al., 2012) |
+| Per-capita urban carbon emissions are necessarily higher than rural | High-density, mild-climate, transit-dependent metropolitan areas have lower per-capita emissions | (Glaeser & Kahn, 2010) |
+| Higher density is always better; the costs are negligible | Density raises house prices, congestion, and pollution; the net effect is positive but small in magnitude | (Ahlfeldt & Pietrostefani, 2019) |
+| Sustainability means environment first | Economy, equity, environment triangle; the trade-off is a value question | (Campbell, 1996) |
+| Sustainability means not sacrificing future generations | Brundtland definition; environment and development are the same problem | (WCED, 1987) |
+| A city can achieve sustainability on its own | Its footprint is far larger than its own area; cities are the key place to reduce per-capita footprints | (Rees & Wackernagel, 1996) |
+| Resilience means holding steady | Resilience includes absorption, adaptation, and transformation; ask resilience for whom | (Meerow et al., 2016; Holling, 1973) |
+| Compact cities have only benefits | The net effect is positive, but needs housing, transit, and pollution control alongside | (Ahlfeldt & Pietrostefani, 2019; IPCC, 2022) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **紧凑城市之争**（有争议）：主张紧凑的一侧是 IPCC (2022) 的组合减排与 Glaeser & Kahn (2010) 的人均碳
-  证据；谨慎的一侧是 Ahlfeldt & Pietrostefani (2019) 的密度不经济与 Ewing & Cervero (2010) 的出行弹性
-  很小——密度改变出行行为的能力有限，净收益要把成本算进去。反对紧凑的经典文献（低密度偏好、交通技术）
-  不在本表，引用其论点时不要替它编引用。
-- **生态足迹核算**（有争议）：Rees & Wackernagel (1996) 提出概念与核算，但能源用地与贸易调整等方法问题
-  在文献中有争论；数字不要当精确测量引用。
-- **布伦特兰式可持续**（有争议）：WCED (1987) 是政治共识文件，"增长与环境可以兼容"的立场有争议。
-- **绿化降温的效应量**（前沿）：Bowler et al. (2010) 的综述说明效应随尺度、气候、时间变化；夜间与城市
-  尺度证据有限，不要引用具体温度数字。
-- **城市系统的减排潜力**（前沿 / 综合评估）：IPCC (2022) 是全球综合，具体城市的效果与可行性差异大；适应
-  措施的效果评估不在本表。
-- **价值判断**：为谁可持续、当代与后代的权衡、密度成本落在谁头上——是价值问题，文献给权衡 (WCED, 1987;
-  Campbell, 1996)。
+- **The compact city debate** (contested): on the pro-compact side are IPCC (2022) on the mitigation portfolio and the per-capita carbon evidence of Glaeser & Kahn (2010); on the cautious side are the density diseconomies reported by Ahlfeldt & Pietrostefani (2019) and the small travel elasticities in Ewing & Cervero (2010)—
+  density has limited power to change travel behavior, and net benefits must include the costs. Classic works against compactness (low-density preferences, transport technology)
+  are not in this table; when citing their arguments, do not invent citations for them.
+- **Ecological footprint accounting** (contested): Rees & Wackernagel (1996) proposed the concept and accounting, but methodological issues such as energy land and trade adjustments
+  are debated in the literature; do not cite numbers as precise measurements.
+- **Brundtland-style sustainability** (contested): WCED (1987) is a political consensus document; its stance that "growth and environment can be compatible" is contested.
+- **Effect sizes of cooling through greenery** (frontier): The review by Bowler et al. (2010) shows effects vary with scale, climate, and time; nighttime and city-scale
+  evidence is limited; do not cite specific temperature numbers.
+- **Mitigation potential of urban systems** (frontier / synthesis assessment): IPCC (2022) is a global synthesis; effects and feasibility vary widely by city; evaluation of adaptation
+  measures is not in this table.
+- **Value judgments**: sustainability for whom, the present-versus-future trade-off, who bears density costs—value questions; the literature gives trade-offs (WCED, 1987;
+  Campbell, 1996).
 
-## 引用边界
+## Citation boundaries
 
-- Oke (1982)：基于 1970 年代北美与欧洲观测；人口—热岛关系后来被气候区、地表几何等修正；要点据通识，未核全文。
-- Stewart & Oke (2012)：分类框架；站点归属仍需实地资料，各 LCZ 之间温差因城市而异；要点据通识，未核全文。
-- Bowler et al. (2010)：综述；效应量未核对，不要引用具体温度数字；要点据通识，未核摘要与全文。
-- Grimm et al. (2008)：框架性论文，非实证。
-- Seto et al. (2012)：基于情景与模型的预测，数值有不确定性。
-- Rees & Wackernagel (1996)：概念与核算方法；足迹核算有争议（能源用地、贸易调整等）；要点据通识，未核全文。
-- Glaeser & Kahn (2010)：美国数据；只计家庭直接能耗，不含隐含碳，未处理自选择；要点据通识，未核摘要与全文。
-- IPCC (2022)：全球综合评估，措施效果因城市而异；按机构作者引用（2022 年版，pp. 861–1112）；
-  要点据通识，未核全文。
-- Ahlfeldt & Pietrostefani (2019)：综述，原始研究识别策略差异大，具体弹性要回原文核对。
-- Ewing & Cervero (2010)：多数为横截面相关，自选择只得到部分处理。
-- Meerow et al. (2016)：概念综述，不提供测量工具；要点据通识。
-- Holling (1973)：生态学理论；"韧性"被城市研究借用后含义有演变；要点据通识。
-- Campbell (1996)：概念性论文，"冲突优先"是规范性立场。
-- WCED (1987)：政治共识文件，不是学术研究。
-- 表外经典：Oke 1973 的城市地表气候、Arnfield 2003 的城市气候综述、Santamouris 2014 与 Gago et al. 2013
-  的降温与热岛缓解综述、Aronson et al. 2014 的城市生态、Alberti 2005、Creutzig et al. 2015、Bai et al.
-  2018 的城市气候研究议程——都未收入本表，需要时走 add 流程或标待核实，不要凭记忆写成引用。
+- Oke (1982): based on 1970s North American and European observations; the population–heat island relation has since been revised by climate zones, surface geometry, and so on; key points from general knowledge, full text not checked.
+- Stewart & Oke (2012): a classification framework; station assignment still needs field data, and temperature differences across LCZs vary by city; key points from general knowledge, full text not checked.
+- Bowler et al. (2010): a review; effect sizes not checked, do not cite specific temperature numbers; key points from general knowledge, abstract and full text not checked.
+- Grimm et al. (2008): a framework paper, not empirical.
+- Seto et al. (2012): scenario- and model-based projections; numbers carry uncertainty.
+- Rees & Wackernagel (1996): concept and accounting method; footprint accounting is contested (energy land, trade adjustments, etc.); key points from general knowledge, full text not checked.
+- Glaeser & Kahn (2010): US data; counts only direct household energy use, excludes embodied carbon, does not address self-selection; key points from general knowledge, abstract and full text not checked.
+- IPCC (2022): global synthesis assessment; measure effects vary by city; cited by institutional author (2022 edition, pp. 861–1112);
+  key points from general knowledge, full text not checked.
+- Ahlfeldt & Pietrostefani (2019): a review; identification strategies of the underlying studies differ widely; specific elasticities need checking against the originals.
+- Ewing & Cervero (2010): mostly cross-sectional correlations, self-selection only partly addressed.
+- Meerow et al. (2016): a conceptual review, no measurement tool; key points from general knowledge.
+- Holling (1973): ecological theory; "resilience" has evolved in meaning after being borrowed by urban studies; key points from general knowledge.
+- Campbell (1996): a conceptual paper; "conflict first" is a normative stance.
+- WCED (1987): a political consensus document, not academic research.
+- Classic works outside the table: Oke 1973 on urban surface climate, Arnfield 2003 on urban climate, Santamouris 2014 and Gago et al. 2013
+  on cooling and heat island mitigation, Aronson et al. 2014 on urban ecology, Alberti 2005, Creutzig et al. 2015, Bai et al.
+  2018 on an urban climate research agenda—all not included in this table; when needed, use the add workflow or mark as to-verify; do not write citations from memory.

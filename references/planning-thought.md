@@ -1,168 +1,161 @@
-# 规划思想：规划这门学科怎么想问题
+# Planning Thought: How the Discipline of Planning Thinks About Problems
 
-回答"规划是什么、为什么规划总落空、规划师该站在哪一边、大项目为什么总超支"的问题。用户问规划史（田园城市、
-雅典宪章、雅各布斯）、理性综合规划的局限、协作规划、战略规划、大型项目或权力与知识时读。城市作为复杂系统的
-机制在 `city-as-complex-system.md`；增长机器与城市权利在 `urban-society-power.md`；中国规划体制在
-`china-urbanization.md`。
+Answers what planning is, why planning so often fails, whose side planners should be on, and why big projects overrun. Read when the user asks about planning history (garden cities,
+the Athens Charter, Jacobs), the limits of rational comprehensive planning, collaborative planning, strategic planning, megaprojects, or power and knowledge. The mechanisms of the city as a complex system are in
+`city-as-complex-system.md`; the growth machine and the right to the city are in `urban-society-power.md`; China's planning system is in
+`china-urbanization.md`.
 
-## 核心观点
+## Core arguments
 
-1. **规划是在不确定与多元价值下做集体决策，不是求解最优解——把规划当技术过程是这门学科首先要破除的常识。**
-   Jacobs (1961) 把城市问题定性为"有序复杂"，反对用巨型项目与功能分区的简化图去解决；Alexander (1965) 指出
-   自然生长的城市是重叠交错的半格（semi-lattice），树形思维会把交叠的多样性规划掉；Batty (2013b) 把城市看作
-   由网络、流与交互构成的系统，规划因此是在干预一个会回应的系统。知识一侧如此，政治一侧同样：Friedmann
-   (1987) 把 20 世纪的规划思想归为社会改革、政策分析、社会学习与社会动员四大传统，主张规划的核心是把知识
-   转化为公共领域中的行动；Healey (1997) 在碎片化、多元的社会条件下，把规划重新定义为通过利益相关者的对话
-   协商形成对地方的共同理解。证据强度：学科共识；但"规划应该是协作的"本身是规范性主张，不是经验定律。
+1. **Planning is collective decision-making under uncertainty and value pluralism, not the search for an optimal solution—treating planning as a technical process is the first common belief the discipline has to dispel.**
+   Jacobs (1961) characterizes the city as "organized complexity" and rejects solving it with the simplified diagrams of megaprojects and functional zoning; Alexander (1965) points out that naturally grown cities
+   are overlapping semi-lattices, and tree-like thinking plans away that overlapping diversity; Batty (2013b) sees the city as a system of networks, flows, and interactions, so planning is intervention in a system
+   that responds. This holds on the knowledge side and on the political side alike: Friedmann (1987) groups twentieth-century planning thought into four traditions—social reform, policy analysis, social learning,
+   and social mobilization—and argues that the core of planning is translating knowledge into action in the public realm; Healey (1997), under fragmented and plural social conditions, redefines planning as
+   building shared understanding of place through dialogue and negotiation among stakeholders. Strength of evidence: disciplinary consensus; but "planning should be collaborative" is itself a normative claim, not an empirical law.
 
-2. **现代规划有两条源头：田园城市把城市与乡村的优点结合起来，雅典宪章把城市切成四种功能。** Howard 在
-   1902 年的《Garden Cities of To-morrow》里用"三磁铁"图式提出田园城市：约 3 万人、四周环绕农业绿带的
-   小规模新建城镇，组成"社会城市"群，土地增值收益归社区所有 (Howard, 1902)。Le Corbusier 的《雅典宪章》
-   则以"功能城市"为核心：居住、工作、游憩与交通四大功能，高层高密度住宅、大片绿地、功能分区与以汽车为
-   中心的道路分级（Le Corbusier, 1973）。Hall (2014) 的规划思想史是查"某种规划思想从哪来"的标准读本
-   （以英美经验为主）；Mumford (1938) 从文化与区域的角度批判工业时代大城市的无序扩张，主张以区域为单位
-   有机地重新安置人口与产业。两者都是宏大的整体方案；后来的实践都把细节改写了。
+2. **Modern planning has two sources: the garden city combines the virtues of town and country, and the Athens Charter cuts the city into four functions.** In *Garden Cities of To-morrow* (1902), Howard used
+   the *three magnets* diagram to propose the garden city: a small new town of about 30,000 people ringed by an agricultural green belt, grouped into a *social city*, with land-value gains owned by the community (Howard, 1902).
+   The Athens Charter of Le Corbusier centers on the "functional city": four functions—dwelling, work, recreation, and circulation—with high-rise high-density housing, large green areas, functional zoning, and
+   car-centered road hierarchy (Le Corbusier, 1973). The history of planning thought by Hall (2014) is the standard reference for tracing where a planning idea comes from
+   (mainly British and American experience); Mumford (1938) criticizes the disorderly expansion of the industrial metropolis from a cultural and regional perspective and argues for
+   organically resettling population and industry at the regional scale. Both are grand comprehensive schemes; later practice rewrote the details.
 
-3. **战后对现代主义规划的批判，来自"城市是有序复杂系统"这一判断，而不是审美偏好。** Jacobs (1961) 批评
-   巨型项目、功能分区与超级街区，主张街道活力来自混合用途、小街区、不同年代的建筑与足够密度，以及"街道眼"；
-   她基于纽约等地的观察与论说，不是系统实证，密度门槛等数字缺乏严格依据。Alexander (1965) 的"树与半格"是
-   概念性论证，对城市案例的解读是定性的。Batty (2013b) 从复杂系统一侧给出同一判断：形态是无数个体相互作用
-   的涌现结果，不是自上而下设计的产物；他的模型多为说明性，不是经计量检验的结论。
+3. **The postwar critique of modernist planning comes from the judgment that "the city is an organized complex system," not from aesthetic preference.** Jacobs (1961) criticizes megaprojects, functional zoning,
+   and superblocks, arguing that street vitality comes from mixed uses, small blocks, buildings of different ages, sufficient density, and "eyes on the street"; her argument rests on observation and reasoning from
+   New York and elsewhere, not systematic empirics, and numbers such as density thresholds lack rigorous basis. The "tree and semi-lattice" of Alexander (1965) is a conceptual argument, and the reading of city
+   cases is qualitative. Batty (2013b) reaches the same judgment from the complex-systems side: form is an emergent outcome of countless interacting individuals, not the product of top-down design;
+   his models are mostly illustrative, not econometrically tested conclusions.
 
-4. **规划理论的重心从"画什么图"转向"谁来决定、怎么决定"：这就是沟通转向（communicative turn）。**
-   Friedmann (1987) 的四大传统里，政策分析与社会学习两支都把规划看成知识与行动之间的转换；Healey (1997)
-   更进一步，主张规划应通过利益相关者的对话与协商形成对地方的共同理解与"地方管理"策略，强调制度、话语与
-   权力对规划的影响。这是理论性著作，也是规范性主张：协作过程面对权力不对等、"共识"可能排除弱势群体的问题，
-   书中讨论有限。推论：评价一个规划过程，不只看成果图，还要看谁在场、议题怎么被框定、共识是谁的共识。
+4. **The center of gravity of planning theory shifts from "what to draw" to "who decides, and how": this is the communicative turn.** Among the four traditions of Friedmann (1987), policy analysis and social
+   learning both see planning as a conversion between knowledge and action; Healey (1997) goes further, arguing that planning should build a shared understanding of place and "place management" strategies through
+   stakeholder dialogue and negotiation, emphasizing the influence of institutions, discourse, and power on planning. This is a theoretical work and also a normative claim: the book's discussion of power asymmetries in
+   collaborative processes and of "consensus" possibly excluding the vulnerable is limited. Implication: to evaluate a planning process, look not only at the product drawings but also at who is present,
+   how issues are framed, and whose consensus it is.
 
-5. **知识就是权力：国家让社会"清晰可辨"的简化，遇到高度现代主义并压制地方知识时会失败。** Scott (1998)
-   论证标准度量、地籍与功能分区这类简化为什么会被采用、又为什么会在与高度现代主义意识形态结合时造成灾难，
-   Brasília 是其中的城市规划案例。边界：历史与比较案例的论说，批评者认为证据选择有偏；作者并非反对国家
-   本身。推论：规划文本里的标准化指标、地籍与分区不只是技术工具，也是重新组织社会可见性的权力技术——它让
-   某些东西可被看见，也让另一些东西消失。
+5. **Knowledge is power: the state's simplifications that make society "legible" fail when they meet high modernism and suppress local knowledge.** Scott (1998) explains why simplifications such as standard measures,
+   cadastres, and functional zoning are adopted, and why they cause disaster when combined with high-modernist ideology; Brasília is his urban-planning case. Boundary: a historical and comparative case argument;
+   critics consider the selection of evidence biased; the author is not opposed to the state as such. Implication: standardized indicators, cadastres, and zoning in planning documents are not only technical tools but also
+   power techniques that reorganize the visibility of society—they make some things visible and make others disappear.
 
-6. **大型项目的超预算、超工期不是管理失误，而是系统性"铁律"。** Flyvbjerg (2014) 综述大型项目研究：全球
-   每年大型项目投资以数万亿美元计（约占全球 GDP 的 8%）；政治、技术、经济与审美四种"崇高"驱动项目越做
-   越大；"超预算、超工期、反复如此"是反复出现的规律，根源在于"先出事再修"的项目管理方式；他并批评
-   Hirschman 的"隐藏的手"站不住。边界：概述性文章，证据以交通与大型基础设施项目为主；"参照类别预测"等
-   对策见作者其他论文。推论：看到本项目的乐观成本估算，先要参照类别的历史分布。
+6. **Cost overruns and delays in megaprojects are not management failure but a systematic "iron law."** Flyvbjerg (2014) reviews megaproject research: global megaproject investment runs to trillions of dollars a year
+   (about 8% of global GDP); four "sublimes"—political, technological, economic, and aesthetic—drive projects to get ever bigger; "over budget, over time, over and over again" is a recurring regularity rooted in
+   "break it, then fix it" project management; he also argues that Hirschman's "hiding hand" does not hold up. Boundary: an overview article; evidence is mainly transport and large infrastructure projects; remedies such as
+   "reference class forecasting" appear in the author's other papers. Implication: when you see an optimistic cost estimate for this project, first look at the historical distribution of its reference class.
 
-7. **规划师站在经济、公正与环境的三角里，没有内在力量把规划引向中心。** Campbell (1996) 的"规划师三角"
-   把经济（增长）、社会（公正）与环境三目标摆成冲突关系：可持续位于三角中心，但这个中心不能直接到达，
-   只能通过长期面对和解决三者的冲突去逼近。"冲突优先"是一种规范性立场，概念性论文也不提供具体政策工具。
-   价值判断：三者之间往哪边走、牺牲谁、补偿谁，是价值问题，文献只能提供权衡；用三角检查任何方案，看它没
-   说的是哪一边。
+7. **Planners stand inside the triangle of economy, equity, and environment, and there is no internal force that pulls planning toward the center.** The "planner's triangle" of Campbell (1996) sets the three
+   goals—economic (growth), social (equity), and environmental—in conflict: sustainability sits at the center of the triangle, but that center cannot be reached directly,
+   only approximated by confronting and resolving the three-way conflict over the long run. "Conflict first" is a normative position, and the conceptual paper does not provide concrete policy tools either.
+   Value judgment: which side to move toward, whom to sacrifice, whom to compensate is a question of values; the literature can only supply the trade-offs; use the triangle to check any proposal and ask which side it does not mention.
 
-8. **规划师的角色不是价值中立的工程师：在增长机器、国家清晰化与社区使用价值之间，规划师总要选择为谁服务。**
-   Campbell (1996) 的三角说明规划师工作在三者的张力中；Scott (1998) 说明国家视角会压掉地方知识；Molotch
-   (1976) 与 Logan & Molotch (1987) 说明地方精英围绕土地交换价值结盟、居民以使用价值抵抗。不选择立场也是
-   一种立场——这是价值判断，不是经验结论。中国语境是极端但清楚的例子：规划在分权体制与土地财政下
-   成为促进增长的工具 (Wu, 2015)，土地开发形成政府、村庄与资本的增长联盟 (Hsing, 2010)；详见
-   `china-urbanization.md`。
+8. **The planner's role is not that of a value-neutral engineer: between the growth machine, state simplification, and community use value, planners always have to choose whom they serve.**
+   The triangle of Campbell (1996) shows planners working in the tension among the three; Scott (1998) shows that the state's perspective overrides local knowledge; Molotch
+   (1976) and Logan & Molotch (1987) show local elites allying around land exchange value while residents resist with use value. Not taking a position is also
+   a position—this is a value judgment, not an empirical finding. The Chinese context is an extreme but clear example: under fiscal decentralization and land finance, planning
+   becomes a tool for promoting growth (Wu, 2015), and land development forms a growth coalition of government, villages, and capital (Hsing, 2010); see
+   `china-urbanization.md` for details.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**用户问"规划为什么总落空 / 理性综合规划还适用吗"**
-- 先分清失败在哪一层：认知（城市是有序复杂，细部预测不到）、政治（多元价值、权力不对等）、执行（制度与
-  资源）(Jacobs, 1961; Healey, 1997; Scott, 1998)。
-- 别把"算得不够准"当默认解释：规划不是求解最优解，而是干预复杂系统 (Batty, 2013b)。
-- 理性综合规划的技术传统（数据、预测、方案比较）仍是规划的一部分——Friedmann (1987) 的"政策分析"传统
-  就承认它；但它只能支持判断，不能替代取舍 (Campbell, 1996)。
-- 用"结果会涌现"检验方案：它改变了哪些相互作用、谁会回应 (Batty, 2013b; Alexander, 1965)。
+**The user asks "why does planning always fail / is rational comprehensive planning still relevant?"**
+- First separate which layer the failure is at: cognitive (the city is organized complexity, details cannot be predicted), political (value pluralism, power asymmetry), implementation (institutions and
+  resources) (Jacobs, 1961; Healey, 1997; Scott, 1998).
+- Don't take "not calculated accurately enough" as the default explanation: planning is not solving an optimization problem but intervening in a complex system (Batty, 2013b).
+- The technical tradition of rational comprehensive planning (data, forecasting, plan comparison) is still part of planning—the "policy analysis" tradition of
+  Friedmann (1987) acknowledges it—but it can only support judgment, not replace choice (Campbell, 1996).
+- Test a proposal by "outcomes will emerge": which interactions does it change, and who will respond (Batty, 2013b; Alexander, 1965).
 
-**用户要写 / 审一份战略规划或总体规划**
-- 先问三件事：跟谁说话（政府 / 市场 / 社区）、要解决什么问题、谁执行 (Healey, 1997; Friedmann, 1987)。
-- 战略规划的核心是方向、取舍与执行的共同承诺；它承自 Healey (1997) 的协作规划，也承自 Friedmann (1987)
-  的社会学习传统。只有愿景和项目清单的不是战略规划，写清"不做什么"比列一堆"要做什么"更能说明取舍【经验】。
-- 给不确定性留位置：情景、监测指标、触发调整的机制【经验】；不要把二十年后的数字当承诺。
-- 过程即内容：谁参与、议题怎么被框定、反对意见如何处理，决定共识的合法性 (Healey, 1997)；注意"共识"
-  可能排除弱势群体 (Healey, 1997)。
-- 过一遍规划师三角：经济、公正、环境三者必有一舍，没说的是哪一边 (Campbell, 1996)。
+**The user wants to write or review a strategic plan or master plan**
+- Ask three questions first: whom is it speaking to (government / market / community), what problem is it solving, and who implements it (Healey, 1997; Friedmann, 1987).
+- The core of strategic planning is a shared commitment to direction, trade-offs, and implementation; it descends from the collaborative planning of Healey (1997) and from
+  the social learning tradition of Friedmann (1987). A document with only a vision and a project list is not a strategic plan; stating clearly "what we will not do" shows the trade-offs better than listing a stack of "what we will do" [Experience].
+- Leave room for uncertainty: scenarios, monitoring indicators, and mechanisms that trigger adjustment [Experience]; don't treat numbers twenty years out as commitments.
+- Process is content: who participates, how issues are framed, and how objections are handled determine the legitimacy of consensus (Healey, 1997); note that
+  "consensus" may exclude the vulnerable (Healey, 1997).
+- Run the planner's triangle: among economy, equity, and environment one must give; what is not said is which side (Campbell, 1996).
 
-**用户评审大型项目 / 成本估算**
-- 把成本与工期当随机变量而不是点估计：要求给出参照类别（类似项目的历史成本超支分布）(Flyvbjerg, 2014)。
-- 问项目的"崇高"从哪来：政治、技术、经济、审美哪一种在推动项目越做越大 (Flyvbjerg, 2014)。
-- 警惕"先出事再修"：项目治理与问责安排要在事前，不是超支后再补 (Flyvbjerg, 2014)。
-- "铁律"的证据以交通与大型基础设施为主；不能把它当每个项目必定超支的万能句，个案要看参照类别【经验】。
+**The user is reviewing a megaproject or cost estimate**
+- Treat cost and schedule as random variables, not point estimates: ask for the reference class (the historical cost-overrun distribution of similar projects) (Flyvbjerg, 2014).
+- Ask where the project's "sublime" comes from: which of political, technological, economic, or aesthetic is driving the project to grow (Flyvbjerg, 2014).
+- Beware "break it, then fix it": project governance and accountability must be arranged ex ante, not patched after overruns (Flyvbjerg, 2014).
+- Evidence for the "iron law" is mainly transport and large infrastructure; don't use it as a catch-all claim that every project will overrun; for an individual case, look at the reference class [Experience].
 
-**用户问"规划师该听谁的 / 规划师能做什么"**
-- 规划不是价值中立的：在增长、公正、环境之间，规划师总在选边 (Campbell, 1996)；地方精英的增长利益与
-  居民的使用价值是真实冲突 (Molotch, 1976; Logan & Molotch, 1987)。
-- 国家视角与地方知识的冲突要明确说出来：谁的知识算数 (Scott, 1998)。
-- 协作规划不是"大家坐在一起"：是长期的制度、话语与信任建设，要主动处理权力不对等 (Healey, 1997)。
-- 【经验】把"为谁"写进方案：受益者、承担成本者、被排除者各是谁。
+**The user asks "whose voice should planners listen to / what can planners do?"**
+- Planning is not value-neutral: among growth, equity, and environment, planners are always taking sides (Campbell, 1996); the growth interests of local elites and
+  the use value of residents are a genuine conflict (Molotch, 1976; Logan & Molotch, 1987).
+- State the conflict between the state's perspective and local knowledge explicitly: whose knowledge counts (Scott, 1998).
+- Collaborative planning is not "everyone sitting together": it is long-term institution, discourse, and trust building that must actively address power asymmetries (Healey, 1997).
+- [Experience] Write "for whom" into the proposal: who benefits, who bears the cost, who is excluded.
 
-**用户引用规划经典（田园城市 / 雅典宪章 / 雅各布斯 / 树与半格）**
-- 田园城市不是低密度郊区的同义词：关键是区域城市群、绿带与土地增值归社区 (Howard, 1902)；它是 1902 年的
-  乌托邦方案，很多细节后来被改写。
-- 雅典宪章不是 CIAM 的集体共识：是 Le Corbusier 对 1933 年会议成果的个人阐释与改写，其功能分区后来被
-  广泛批评（Le Corbusier, 1973）。
-- 雅各布斯不是反对一切规划：她反对的是简化的规划方式，主张把城市当有序复杂问题 (Jacobs, 1961)。
-- "树与半格"是概念性论证，不是对城市的实证分类 (Alexander, 1965)。
+**The user cites planning classics (garden city / Athens Charter / Jacobs / tree and semi-lattice)**
+- Garden city is not a synonym for low-density suburbia: the key is a regional group of cities, green belts, and land-value gains going to the community (Howard, 1902); it is a 1902 utopian scheme
+  whose details were later rewritten.
+- The Athens Charter is not a collective consensus of CIAM: it is the personal interpretation and rewriting by Le Corbusier of the 1933 congress, and its functional zoning was later widely
+  criticized (Le Corbusier, 1973).
+- Jacobs is not against planning as such: what she opposes is the simplified mode of planning, and she argues for treating the city as a problem of organized complexity (Jacobs, 1961).
+- "Tree and semi-lattice" is a conceptual argument, not an empirical classification of cities (Alexander, 1965).
 
-**用户要评审规划文本 / 方案**
-- 看它把城市当机器还是复杂系统：终局蓝图、功能分区、超级街区是 Jacobs (1961) 与 Alexander (1965) 批评的
-  对象；"清晰化"简化的失败见 Scott (1998)。
-- 看它怎么处理三角：经济增长、公正、环境三者必有一舍 (Campbell, 1996)。
-- 看谁在桌上：协作规划强调利益相关者的对话，但要注意权力不对等 (Healey, 1997)。
-- 看数字：人口、成本、客流预测有没有给区间和参照类别 (Flyvbjerg, 2014)。
-- 看空间：可读性 (Lynch, 1960)、人的尺度 (Gehl, 2010; Whyte, 1980)、街道网络构形 (Hillier et al., 1993)；
-  详见 `urban-design-public-space.md`。
+**The user wants to review a planning document or proposal**
+- Check whether it treats the city as a machine or a complex system: end-state blueprints, functional zoning, and superblocks are what Jacobs (1961) and Alexander (1965) criticize;
+  for the failure of "legibility" simplifications, see Scott (1998).
+- Check how it handles the triangle: among economic growth, equity, and environment one must give (Campbell, 1996).
+- Check who is at the table: collaborative planning stresses stakeholder dialogue, but watch for power asymmetry (Healey, 1997).
+- Check the numbers: do population, cost, and ridership forecasts give ranges and reference classes (Flyvbjerg, 2014)?
+- Check the space: legibility (Lynch, 1960), human scale (Gehl, 2010; Whyte, 1980), street network configuration (Hillier et al., 1993);
+  see `urban-design-public-space.md` for details.
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the discipline sees it | Evidence |
 |---|---|---|
-| 规划就是画一张终局蓝图 | 规划是在干预复杂系统，效果取决于它改变了什么相互作用 | (Batty, 2013b; Jacobs, 1961) |
-| 雅典宪章是 CIAM 的集体共识 | 是 Le Corbusier 对 1933 年会议成果的个人阐释与改写 | (Le Corbusier, 1973) |
-| 田园城市 = 低密度花园郊区 | 关键是区域城市群、绿带与土地增值归社区 | (Howard, 1902) |
-| 雅各布斯反对一切规划 | 她反对的是简化的规划方式与巨型项目 | (Jacobs, 1961) |
-| 功能分区让城市更清晰 | 自然城市是重叠的半格，树形思维丢掉交叠的多样性 | (Alexander, 1965) |
-| 规划失败是因为算得不够准 | 是有序复杂、多元价值与权力共同造成的 | (Jacobs, 1961; Healey, 1997; Scott, 1998) |
-| 协作规划 = 开座谈会、听意见 | 是长期的制度、话语与共同理解建设，且要面对权力不对等 | (Healey, 1997) |
-| 大项目超支是管理失误 | 是系统性、反复出现的"铁律" | (Flyvbjerg, 2014) |
-| 可持续规划有唯一正确答案 | 经济、公正、环境三者必有一舍；往哪边走是价值判断 | (Campbell, 1996) |
-| 规划师是中立的技术员 | 规划在制度与利益中运作，总在分配收益与成本 | (Campbell, 1996; Scott, 1998; Wu, 2015) |
-| 战略规划 = 年限更长的总体规划 | 战略规划的核心是取舍、执行与学习，不是更厚的蓝图 | 【经验】；过程传统见 (Healey, 1997) |
-| 规划文本里的预测数字是客观事实 | 大型项目的预测系统性乐观；要看参照类别与区间 | (Flyvbjerg, 2014) |
+| Planning is drawing an end-state blueprint | Planning is intervention in a complex system; effects depend on which interactions it changes | (Batty, 2013b; Jacobs, 1961) |
+| The Athens Charter is CIAM's collective consensus | It is the personal interpretation and rewriting by Le Corbusier of the 1933 congress | (Le Corbusier, 1973) |
+| Garden city = low-density garden suburb | The key is a regional group of cities, green belts, and land-value gains to the community | (Howard, 1902) |
+| Jacobs opposes all planning | What she opposes is the simplified mode of planning and megaprojects | (Jacobs, 1961) |
+| Functional zoning makes the city clearer | Naturally grown cities are overlapping semi-lattices; tree thinking loses the overlapping diversity | (Alexander, 1965) |
+| Planning fails because it is not calculated accurately enough | It is caused by organized complexity, value pluralism, and power together | (Jacobs, 1961; Healey, 1997; Scott, 1998) |
+| Collaborative planning = holding forums and listening to opinions | It is long-term institution, discourse, and shared-understanding building, and must face power asymmetry | (Healey, 1997) |
+| Megaproject overruns are management failure | It is a systematic, recurring "iron law" | (Flyvbjerg, 2014) |
+| Sustainable planning has one right answer | Among economy, equity, and environment one must give; which way to go is a value judgment | (Campbell, 1996) |
+| Planners are neutral technicians | Planning operates within institutions and interests and always allocates benefits and costs | (Campbell, 1996; Scott, 1998; Wu, 2015) |
+| Strategic planning = a master plan with a longer horizon | The core of strategic planning is trade-offs, implementation, and learning, not a thicker blueprint | [Experience]; for the process tradition see (Healey, 1997) |
+| Forecast numbers in a planning document are objective facts | Megaproject forecasts are systematically optimistic; look at reference classes and ranges | (Flyvbjerg, 2014) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **沟通转向 vs 权力**（有争议）：Healey (1997) 等主张协作规划是处理多元价值的路径；批评者指出权力不对等
-  会让"共识"排除弱势群体、协作过程可能被强势方主导——Healey 书中对此讨论有限。两派都给；实践里要问
-  谁在场、谁被排除。
-- **理性综合规划是否已死**（有争议）：复杂系统与协作规划的批评指向它的知识论与政治论；Friedmann (1987)
-  的"政策分析"传统仍承认系统分析与政策评估的角色。更准确的说法是：它降为工具之一，不再是规划的全部。
-- **城市理论的一般性**：Scott & Storper (2015) 主张城市理论回到集聚动态、空间生产与治理互动三个一般问题；
-  这一框架是作者的个人概括，不提供新实证。
-- **大项目"铁律"的边界**（有争议）：Flyvbjerg (2014) 的证据以交通与大型基础设施为主；对"隐藏的手"的
-  批评也来自这一文献。不能把铁律外推到所有公共项目；"参照类别预测"等对策在作者其他论文，表内不展开。
-- **Scott (1998) 的证据选择**（有争议）：批评者认为历史与比较案例有偏；作者并非反对国家本身。
-- **"冲突优先"**（价值判断）：Campbell (1996) 的立场是规划师应长期面对冲突而不是寻求和谐；这是规范性
-  主张，不是经验结论。
-- **协作之后的前沿**（前沿未定）：协作规划之后的新一代理论文献未收入本表。它的两个经典源头：对理性综合
-  规划的批评是 Lindblom (1959) 的"渐进主义"——决策通过连续有限的比较逐步调整，而不是全面综合；
-  Davidoff (1965) 的"倡导规划"主张规划师应明确代表特定群体发声；Arnstein (1969) 的"参与阶梯"则区分了
-  象征性参与与真正的权力分享。
+- **The communicative turn vs. power** (contested): Healey (1997) and others argue that collaborative planning is the way to handle value pluralism; critics point out that power asymmetry lets
+  "consensus" exclude the vulnerable and that the collaborative process may be dominated by the powerful—the book of Healey discusses this only briefly. Give both sides; in practice ask
+  who is present and who is excluded.
+- **Is rational comprehensive planning dead?** (contested): the critiques from complex systems and collaborative planning target its epistemology and politics; the "policy analysis" tradition of
+  Friedmann (1987) still acknowledges a role for systems analysis and policy evaluation. More accurately: it has been demoted to one tool among several, no longer the whole of planning.
+- **The generality of urban theory**: Scott & Storper (2015) argue that urban theory should return to three general questions—agglomeration dynamics, the production of space, and governance interaction;
+  this framework is the authors' own synthesis and offers no new empirical evidence.
+- **Boundaries of the megaproject *iron law*** (contested): the evidence in Flyvbjerg (2014) is mainly transport and large infrastructure; the critique of the *hiding hand* also comes from this literature.
+  Do not extend the iron law to all public projects; remedies such as "reference class forecasting" are in the author's other papers and are not elaborated here.
+- **Evidence selection in Scott (1998)** (contested): critics consider the historical and comparative cases biased; the author is not opposed to the state as such.
+- **"Conflict first"** (value judgment): the position of Campbell (1996) is that planners should confront conflict over the long run rather than seek harmony; this is a normative
+  claim, not an empirical finding.
+- **Frontier after collaboration** (frontier unsettled): the generation of theoretical literature after collaborative planning is not included in this table. Its two classic sources: the critique of rational comprehensive
+  planning is the "incrementalism" of Lindblom (1959)—decisions adjusted step by step through successive limited comparisons rather than comprehensive synthesis;
+  the "advocacy planning" of Davidoff (1965) argues that planners should explicitly speak for particular groups; the "ladder of participation" of Arnstein (1969) distinguishes token participation from genuine power sharing.
 
-## 引用边界
+## Citation boundaries
 
-- Howard (1902)：1902 年版的乌托邦方案；规模、绿带、土地公有等细节在后来的实践中被改写；ISBN 为 1965 年
-  MIT Press 重印本。不要把"3 万人"当作经验最优规模。
-- 《雅典宪章》（Le Corbusier, 1973）：实为 Le Corbusier 对 1933 年 CIAM 会议成果的个人阐释与改写，不是
-  会议的集体共识；引的是 1973 年英译本；其功能分区思想后来被广泛批评。
-- Mumford (1938)：历史叙述带有作者的文化批判立场，不是系统实证研究；ISBN 为 1970 年平装重印本。
-- Hall (2014)：思想史综述，以英美经验为主；引用具体主张时应回到原始文献。
-- Jacobs (1961)：基于纽约等地的观察与论说，不是系统实证；密度门槛等具体数字缺乏严格依据。
-- Alexander (1965)：概念性论证，对城市案例的解读是定性的；"半格"借自数学，不是实证分类。
-- Batty (2013b)：范式性专著，多数模型是说明性的，不是经过计量检验的实证结论。
-- Scott (1998)：历史与比较案例的论说，批评者认为证据选择有偏；作者并非反对国家本身。
-- Healey (1997)：理论性著作；协作过程面对权力不对等、"共识"可能排除弱势群体的问题，书中讨论有限。
-- Friedmann (1987)：思想史式的归纳，四大传统的划分是作者的个人框架；以英美经验为主。
-- Flyvbjerg (2014)：概述性文章，证据以交通与大型基础设施项目为主；其主张的对策（参照类别预测等）见
-  作者其他论文。
-- Campbell (1996)：概念性论文，不提供具体政策工具；"冲突优先"是一种规范性立场。
-- Wu (2015)：以中国为对象的理论与案例研究，强调政治经济逻辑，对具体规划效果的评估有限；要点据通识。
-  Hsing (2010)：制度与民族志分析，案例集中在大都市边缘地区；不要当作全国层面的统计结论。
-- Scott & Storper (2015)：理论性文章，不提供新的实证；"三个根本问题"的划分是作者的框架。
-- Lynch (1960)、Whyte (1980)、Gehl (2010)、Hillier et al. (1993) 的边界见 `urban-design-public-space.md`。
+- Howard (1902): the 1902 utopian scheme; details such as scale, green belt, and public land ownership were rewritten in later practice; the ISBN is for the 1965
+  MIT Press reprint. Do not treat "30,000 people" as an empirically optimal size.
+- *The Athens Charter* (Le Corbusier, 1973): actually the personal interpretation and rewriting by Le Corbusier of the 1933 CIAM congress, not
+  the collective consensus of the congress; cited in the 1973 English translation; its functional zoning ideas were later widely criticized.
+- Mumford (1938): a historical narrative carrying the author's cultural critique, not systematic empirical research; the ISBN is for the 1970 paperback reprint.
+- Hall (2014): a history-of-ideas survey, mainly British and American experience; go back to the original sources when citing specific claims.
+- Jacobs (1961): observation and argument based on New York and elsewhere, not systematic empirics; specific numbers such as density thresholds lack rigorous basis.
+- Alexander (1965): a conceptual argument; the reading of city cases is qualitative; "semi-lattice" is borrowed from mathematics, not an empirical classification.
+- Batty (2013b): a paradigmatic monograph; most models are illustrative, not econometrically tested empirical findings.
+- Scott (1998): a historical and comparative case argument; critics consider the evidence selection biased; the author is not opposed to the state as such.
+- Healey (1997): a theoretical work; the book's discussion of power asymmetry in collaborative processes and of "consensus" possibly excluding the vulnerable is limited.
+- Friedmann (1987): a history-of-ideas synthesis; the four-tradition division is the author's personal framework; mainly British and American experience.
+- Flyvbjerg (2014): an overview article; evidence is mainly transport and large infrastructure projects; the remedies it advocates (reference class forecasting, etc.) are in the author's other papers.
+- Campbell (1996): a conceptual paper that provides no concrete policy tools; "conflict first" is a normative position.
+- Wu (2015): a theoretical and case study of China emphasizing political-economic logic; assessment of concrete planning outcomes is limited; key points from general knowledge.
+  Hsing (2010): institutional and ethnographic analysis with cases concentrated in metropolitan fringe areas; do not treat it as a national-level statistical conclusion.
+- Scott & Storper (2015): a theoretical article offering no new empirical evidence; the "three fundamental questions" division is the authors' framework.
+- For the boundaries of Lynch (1960), Whyte (1980), Gehl (2010), and Hillier et al. (1993), see `urban-design-public-space.md`.

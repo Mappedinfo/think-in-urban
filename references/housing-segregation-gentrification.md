@@ -1,147 +1,146 @@
-# 住房、隔离与绅士化：房价为什么高、隔离怎么量、绅士化是不是驱赶
+# Housing, Segregation, and Gentrification: Why Housing Is Expensive, How Segregation Is Measured, and Whether Gentrification Is Displacement
 
-回答"房价为什么高、隔离怎么量、绅士化是不是驱赶、哪些政策工具管用"的问题。用户问住房供给弹性、空间错配、
-隔离维度、地租差、MTO 与搬迁政策时读。相关：`urban-economics.md`（空间均衡）、`city-as-complex-system.md`
-（Schelling 模型）、`urban-society-power.md`（增长机器与城市权利）、`neighborhood-health-society.md`（邻里效应）。
+Answers why housing is expensive, how segregation is measured, whether gentrification is displacement, and which policy tools work. Read when the user asks about housing supply elasticity, spatial mismatch,
+dimensions of segregation, the rent gap, MTO, or relocation policy. Related files: `urban-economics.md` (spatial equilibrium), `city-as-complex-system.md`
+(the Schelling model), `urban-society-power.md` (growth machine and the right to the city), `neighborhood-health-society.md` (neighborhood effects).
 
-## 核心观点
+## Core arguments
 
-1. **住房贵首先是供给问题：供给弹性低的地方，需求冲击变成房价而不是人口。** Glaeser & Gyourko (2018)
-   综述：供给弹性高的城市房价接近建筑成本，高房价主要源于土地使用管制等供给约束；高房价还抑制劳动力
-   流向高生产率城市。Saiz (2010) 用不可开发土地（陡坡、水体、湿地）占比解释美国都市区供给弹性差异：
-   地理约束越强弹性越低，需求冲击时房价涨得更多、人口增长更少；控制地理后土地管制的解释力明显减弱。
-   Hsieh & Moretti (2019) 估计高生产率城市的供给限制造成劳动力空间错配，使 1964–2009 年美国总产出
-   增长降低 36%（量级后来有讨论与下调）。证据强度：主流解释，但"供给约束解释多少"有争议，以美国为主。
+1. **High housing costs are first a supply problem: where supply elasticity is low, a demand shock becomes house prices rather than population.** Glaeser & Gyourko (2018)
+   review: in high-elasticity cities house prices are close to construction costs, and high prices stem mainly from supply constraints such as land-use regulation; high prices also deter labor
+   from moving to high-productivity cities. Saiz (2010) uses the share of undevelopable land (steep slopes, water bodies, wetlands) to explain differences in US metropolitan supply elasticity:
+   stronger geographic constraints mean lower elasticity, so demand shocks raise prices more and population less; after controlling for geography, the explanatory power of land-use regulation is markedly reduced.
+   Hsieh & Moretti (2019) estimate that supply restrictions in high-productivity cities cause spatial misallocation of labor and reduce US aggregate output
+   growth by 36% over 1964–2009 (the magnitude has since been discussed and revised down). Strength of evidence: the mainstream explanation, but how much supply constraints explain is contested, and the evidence is mainly US.
 
-2. **住房贵也是分配问题：隔离、市场与制度把价格与机会捆绑在一起。** Kain (1968) 提出"空间错配"：
-   住宅隔离把黑人限制在市中心，而就业岗位（尤其制造业）向郊区扩散，导致黑人失业率更高、通勤更长
-   （芝加哥与底特律数据；后来的解释力有大量争论）。Cutler et al. (1999) 用 1890–1990 年美国数据表明：
-   黑人—白人住宅隔离先随黑人迁入城市而形成隔离区，1940–1970 年继续扩张，1970 年后有所下降；20 世纪
-   中叶的隔离主要源于白人排除黑人的集体行动，到 1990 年表现为白人愿为住在白人社区支付更高房价。
-   推论："房价高是市场结果"与"住房分配是市场结果"是两回事。证据强度：历史描述强于因果；公平是价值判断。
+2. **High housing costs are also a distributional problem: segregation, markets, and institutions bundle price and opportunity together.** Kain (1968) proposed "spatial mismatch":
+   residential segregation confines Black residents to central cities while jobs (especially manufacturing) spread to the suburbs, producing higher Black unemployment and longer commutes
+   (Chicago and Detroit data; the explanatory power has been much debated since). Cutler et al. (1999) use US data for 1890–1990 to show that
+   Black–white residential segregation first formed ghettos as Black residents moved into cities, expanded further in 1940–1970, and declined somewhat after 1970; mid-twentieth-century
+   segregation stemmed mainly from collective white action to exclude Black residents, and by 1990 it showed up as whites' willingness to pay more to live in white neighborhoods.
+   Implication: "high prices are a market outcome" and "housing allocation is a market outcome" are two different claims. Strength of evidence: historical description stronger than causal inference; fairness is a value judgment.
 
-3. **隔离有五个不能互相替代的维度：问"隔离严不严重"之前，先问"哪一种隔离"。** Massey & Denton
-   (1988) 把住宅隔离分解为均衡（evenness）、接触（exposure）、集中（concentration）、中心化
-   （centralization）与聚集（clustering），用美国都市区数据做因子分析，证明它们测量不同维度、不能
-   互相替代，并为每个维度推荐标准指标。推论：用单一指标评估隔离政策会漏掉维度。边界：方法学文章。
+3. **Segregation has five dimensions that cannot substitute for one another: before asking "how severe is segregation," ask "which kind of segregation."** Massey & Denton
+   (1988) decompose residential segregation into evenness, exposure, concentration, centralization, and clustering, use factor analysis on US metropolitan data to show that they measure
+   different dimensions and cannot substitute for one another, and recommend a standard index for each dimension. Implication: evaluating segregation policy with a single index misses dimensions.
+   Boundary: a methodological article.
 
-4. **隔离不需要恶意：温和的同类偏好就能涌现出极端格局，不能从总体格局反推个体动机。** Schelling
-   (1971) 的简单模型表明：即使个体只有温和的同类偏好，自发的搬迁与选择也会产生高度隔离的宏观格局；
-   推论：干预"偏好"与干预"规则、市场与制度"是两回事。对照：Cutler et al. (1999) 把 20 世纪中叶的
-   隔离主要归于白人排除黑人的集体行动——机制不互斥，解释力因时期而异。边界：抽象模型，说明机制。
+4. **Segregation needs no malice: mild same-group preferences can generate extreme patterns by emergence, so individual motives cannot be inferred from aggregate patterns.** The simple model of Schelling
+   (1971) shows that even with only mild same-group preferences, spontaneous moving and choice produce highly segregated macro patterns;
+   implication: intervening in "preferences" and intervening in "rules, markets, and institutions" are two different things. Contrast: Cutler et al. (1999) attribute mid-twentieth-century
+   segregation mainly to collective white action to exclude Black residents—the mechanisms are not mutually exclusive, and their explanatory power varies by period. Boundary: an abstract model illustrating a mechanism.
 
-5. **绅士化的地租差理论：是资本回流，不是消费者偏好回流。** Smith (1979) 提出"地租差"（rent gap）：
-   老城区资本贬值而潜在地租上升，差距足够大时资本回流再开发就有利可图；绅士化是土地与住房市场运行
-   的产物、是资本的回流，而不是郊区居民回城的消费者偏好结果。推论：解释绅士化的空间差异，要看长期
-   的地价、资本折旧与再投资历史。边界：基于地租理论，"地租差"的操作化测量在后续有争议。
+5. **The rent-gap theory of gentrification: it is capital flowing back, not consumer preferences flowing back.** Smith (1979) proposed the "rent gap":
+   capital depreciates in the inner city while potential ground rent rises, and when the gap is large enough capital flows back and redevelopment becomes profitable; gentrification is a product of
+   how land and housing markets work, a return of capital, not the result of suburban residents' consumer preference for moving back to the city. Implication: explaining spatial variation in gentrification requires the long-run
+   history of land prices, capital depreciation, and reinvestment. Boundary: grounded in rent theory; the operational measurement of the "rent gap" has been contested since.
 
-6. **绅士化是中产阶级对工人阶级街区的改造；它是否等于"驱赶"，取决于定义、尺度与时间窗。** Lees et
-   al. (2008) 综述理论与争议（超级绅士化、新建绅士化、乡村与全球扩散）。Freeman (2005) 比较绅士化与
-   相似的非绅士化街区：绅士化并未显著提高搬迁率或直接驱逐，人口结构变化更多来自街区内部搬迁率下降
-   与迁入者更富裕。边界：直接驱逐测量有限，间接排斥（原居民无法再迁入）不在分析内；"没有显著"不等于
-   "不存在"。
+6. **Gentrification is the remaking of working-class neighborhoods by the middle class; whether it equals "displacement" depends on definition, scale, and time window.** Lees et
+   al. (2008) review the theory and controversies (super-gentrification, new-build gentrification, rural and global diffusion). Freeman (2005) compares gentrifying neighborhoods with
+   similar non-gentrifying ones: gentrification did not significantly raise mobility rates or direct displacement, and demographic change comes more from falling mobility rates
+   within the neighborhood and wealthier in-movers. Boundary: measurement of direct displacement is limited, and indirect exclusion (original residents cannot move back in) is outside the analysis; "not significant" does not mean "does not exist."
 
-7. **邻里效应真实且持久：对儿童来说，搬到更好的社区有因果证据，暴露时长是关键。** Chetty et al.
-   (2016) 用"搬向机会"（MTO）实验的税务数据表明：13 岁前搬到低贫困社区显著提高子女成年后的上大学率
-   与收入、降低单亲率，青少年期搬迁略负；收益随搬迁年龄下降。Ludwig et al. (2011)：成年女性肥胖与
-   糖尿病显著减少，青少年按性别有正有负。Chetty et al. (2014)：代际流动的地理差异巨大，与低隔离、
-   低不平等、好学校、高社会资本相关，但作者明确说不能识别因果。Sampson (2012) 的"集体效能"是社区
-   暴力与贫困差异的关键机制；Wilson (1987) 把内城集中贫困的根源归于就业流失与经济结构而非文化。
-   边界：MTO 随机的是住房券不是邻里，实验组实际搬到的邻里差异大；不能直接外推到成年人。
+7. **Neighborhood effects are real and lasting: for children, moving to a better neighborhood has causal evidence, and exposure duration is key.** Chetty et al.
+   (2016) use tax data from the "Moving to Opportunity" (MTO) experiment to show that moving to a low-poverty neighborhood before age 13 significantly raises children's college attendance
+   and adult earnings and lowers single parenthood, while moving in adolescence is slightly negative; gains decline with the age at move. Ludwig et al. (2011): obesity and
+   diabetes fall significantly among adult women; among adolescents effects are positive or negative depending on sex. Chetty et al. (2014): intergenerational mobility varies greatly
+   across places and is associated with low segregation, low inequality, good schools, and high social capital, but the authors explicitly say this cannot identify causation.
+   The "collective efficacy" of Sampson (2012) is a key mechanism behind differences in neighborhood violence and poverty; Wilson (1987) traces concentrated inner-city poverty to job loss
+   and economic structure rather than culture. Boundary: MTO randomizes housing vouchers, not neighborhoods, and the neighborhoods experimental movers actually reached vary widely; do not extrapolate directly to adults.
 
-8. **政策工具作用在不同杠杆上，没有免费午餐。** 放开供给约束作用于长期房价与空间错配 (Glaeser &
-   Gyourko, 2018; Saiz, 2010; Hsieh & Moretti, 2019)；住房券 / 搬迁对儿童与成年女性有实验证据
-   (Chetty et al., 2016; Ludwig et al., 2011)，但样本有限；邻里投资面对集体效能与就业结构 (Sampson,
-   2012; Wilson, 1987)；增值归谁是分配问题 (Smith, 1979; Lees et al., 2008; Harvey, 2008)。哪种组合
-   最优表内没有评估。具体权衡见下文的政策工具表。
+8. **Policy tools work on different levers, and there is no free lunch.** Relaxing supply constraints works on long-run prices and spatial mismatch (Glaeser &
+   Gyourko, 2018; Saiz, 2010; Hsieh & Moretti, 2019); housing vouchers / relocation have experimental evidence for children and adult women
+   (Chetty et al., 2016; Ludwig et al., 2011), but the samples are limited; neighborhood investment runs into collective efficacy and employment structure (Sampson,
+   2012; Wilson, 1987); who captures the value gains is a distributional question (Smith, 1979; Lees et al., 2008; Harvey, 2008). Which combination is optimal is not evaluated
+   in this table. See the policy tool table below for the specific trade-offs.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**用户问"这个城市房价为什么这么高 / 要不要放松土地管制"**
-- 先拆成因：建筑成本、地理约束、土地管制、需求 (Glaeser & Gyourko, 2018; Saiz, 2010)。
-- 地理 vs 管制：不可开发土地占比高的城市（沿海、山地）弹性天然低，管制不严也贵 (Saiz, 2010)；控制
-  地理后管制的解释力减弱——别把"地理贵"说成"管制贵"，也别反过来。
-- 宏观代价：高生产率城市限制供给，工人流不进去，是空间错配 (Hsieh & Moretti, 2019)（量级有争议）。
-- 分配一面：谁被挡在门外、谁享受增值 (Kain, 1968; Cutler et al., 1999)；"该不该放开、为了谁"是
-  价值判断。【经验】别引用"放松管制会降房价 X%"——表内没有这个数字。
+**The user asks "why are house prices so high in this city / should land-use regulation be relaxed?"**
+- First decompose the causes: construction cost, geographic constraints, land-use regulation, demand (Glaeser & Gyourko, 2018; Saiz, 2010).
+- Geography vs. regulation: cities with a high share of undevelopable land (coastal, mountainous) have naturally low elasticity and are expensive even with light regulation (Saiz, 2010); after
+  controlling for geography the explanatory power of regulation weakens—don't call "geographically expensive" "regulation-expensive," or the reverse.
+- Macro cost: restricting supply in high-productivity cities keeps workers out—spatial mismatch (Hsieh & Moretti, 2019; magnitude contested).
+- The distributional side: who is kept out, who enjoys the appreciation (Kain, 1968; Cutler et al., 1999); "whether to relax it, and for whom" is
+  a value judgment. [Experience] Do not cite "relaxing regulation will cut house prices by X%"—that number is not in this table.
 
-**用户问"隔离严不严重 / 该怎么量"**
-- 先选维度：均衡、接触、集中、中心化、聚集，一个指标不能代替全部 (Massey & Denton, 1988)。
-- 报告多个维度与尺度（都市区 / 城市 / 街区），先写清"在哪个尺度上问"【经验】。
-- 别把隔离直接归因于偏见：偏好—涌现机制 (Schelling, 1971) 与历史集体行动 (Cutler et al., 1999)
-  都要摆出来，并区分偏好、市场与政策；后果证据分清相关与因果 (Chetty et al., 2014; Chetty et al., 2016)。
-- 就业一侧用空间错配框架 (Kain, 1968)；中国语境下的隔离与户籍、城中村不是一回事，见 `china-urbanization.md`。
+**The user asks "how severe is segregation / how should it be measured?"**
+- Choose the dimension first: evenness, exposure, concentration, centralization, clustering; one index cannot replace all of them (Massey & Denton, 1988).
+- Report several dimensions and scales (metropolitan area / city / neighborhood), and first state "at what scale the question is being asked" [Experience].
+- Do not attribute segregation directly to prejudice: present both the preference–emergence mechanism (Schelling, 1971) and historical collective action (Cutler et al., 1999),
+  and distinguish preferences, markets, and policy; for consequence evidence, separate correlation from causation (Chetty et al., 2014; Chetty et al., 2016).
+- On the employment side use the spatial mismatch frame (Kain, 1968); segregation in the Chinese context is a different matter from hukou and urban villages—see `china-urbanization.md`.
 
-**用户问"这个街区在绅士化吗 / 怎么看"**
-- 先定义：中产阶级对工人阶级街区的改造 (Lees et al., 2008)；文献里定义与测量不统一，先写清用哪套。
-- 找资本与地租：地价、房价与再投资的历史，老建筑的存量与折旧 (Smith, 1979)；不只盯咖啡馆与画廊【经验】。
-- 搬走的是谁：看搬迁率与迁入者构成 (Freeman, 2005)；间接排斥（原居民回不来）不在其分析内，另找数据。
-- "绅士化是坏事"是价值判断：Lees et al. (2008) 与 Harvey (2008) 的城市权利视角是规范立场，不是因果结论。
-- 谁从再开发里获益：增长机器视角 (Molotch, 1976; Logan & Molotch, 1987)，详见 `urban-society-power.md`。
+**The user asks "is this neighborhood gentrifying / how can we tell?"**
+- Define first: the remaking of working-class neighborhoods by the middle class (Lees et al., 2008); definitions and measures in the literature are not unified, so state which one you use.
+- Look for capital and rent: the history of land prices, house prices, and reinvestment; the stock and depreciation of old buildings (Smith, 1979); don't watch only cafés and galleries [Experience].
+- Who is leaving: look at mobility rates and in-mover composition (Freeman, 2005); indirect exclusion (original residents cannot return) is not in that analysis—find other data.
+- "Gentrification is bad" is a value judgment: the right-to-the-city perspective of Lees et al. (2008) and Harvey (2008) is a normative position, not a causal conclusion.
+- Who gains from redevelopment: the growth machine perspective (Molotch, 1976; Logan & Molotch, 1987); see `urban-society-power.md` for details.
 
-**用户要做住房 / 搬迁政策评估（政策工具速查）**
+**The user wants a housing / relocation policy assessment (policy tool quick reference)**
 
-| 工具 / 思路 | 作用机制与证据 | 边界与代价 |
+| Tool / approach | Mechanism and evidence | Boundaries and costs |
 |---|---|---|
-| 放松土地与建设管制 | 供给弹性高的城市房价接近建筑成本，高价主要源于管制 (Glaeser & Gyourko, 2018) | 美国证据；陡坡、水体等地理约束无法靠管制放松消除 (Saiz, 2010) |
-| 在高生产率城市增加住房供给 | 供给限制造成劳动力空间错配，放开可提高总产出 (Hsieh & Moretti, 2019) | 36% 量级有争议、被下调；模型不回答新增住房归谁 |
-| 住房券 / 搬迁到低贫困社区 | MTO：13 岁前搬迁的子女成年后收入、上大学率提高 (Chetty et al., 2016)；成年女性健康改善 (Ludwig et al., 2011) | 随机的是券不是邻里；样本是极端贫困公房住户；不能直接推及成年人 |
-| 邻里投资 / 社区发展 | 邻里效应真实且持久；集体效能是关键机制 (Sampson, 2012; Chetty et al., 2016) | 只改物质环境不够；就业结构是 Wilson (1987) 的根源；规模化成本效益证据不在本表 |
-| 应对绅士化：增值捕获、可负担住房 | 地租差与资本回流是动力 (Smith, 1979)；绅士化定义与正义含义 (Lees et al., 2008) | 具体工具的因果评估不在本表；保护谁、保护多久是价值判断 (Harvey, 2008) |
-| 减少隔离：改规则与市场，而非只劝偏好 | 温和偏好涌现极端格局 (Schelling, 1971)；历史上有集体排除 (Cutler et al., 1999) | 先用五维指标对齐口径 (Massey & Denton, 1988)；政策工具效果表内无评估 |
+| Relax land-use and construction regulation | In high-elasticity cities prices are close to construction costs; high prices stem mainly from regulation (Glaeser & Gyourko, 2018) | US evidence; geographic constraints such as steep slopes and water cannot be removed by deregulation (Saiz, 2010) |
+| Increase housing supply in high-productivity cities | Supply restrictions cause spatial misallocation of labor; relaxing them can raise aggregate output (Hsieh & Moretti, 2019) | The 36% magnitude is contested and has been revised down; the model does not answer who gets the new housing |
+| Housing vouchers / moving to low-poverty neighborhoods | MTO: children who moved before age 13 have higher adult earnings and college attendance (Chetty et al., 2016); adult women's health improves (Ludwig et al., 2011) | What is randomized is the voucher, not the neighborhood; the sample is extremely poor public-housing residents; cannot be extrapolated directly to adults |
+| Neighborhood investment / community development | Neighborhood effects are real and lasting; collective efficacy is a key mechanism (Sampson, 2012; Chetty et al., 2016) | Changing only the physical environment is not enough; employment structure is the root cause for Wilson (1987); evidence on cost-effectiveness at scale is not in this table |
+| Responding to gentrification: value capture, affordable housing | The rent gap and capital flow-back are the driving force (Smith, 1979); the definition of gentrification and its justice implications (Lees et al., 2008) | Causal evaluation of specific tools is not in this table; whom to protect and for how long is a value judgment (Harvey, 2008) |
+| Reducing segregation: change rules and markets, not just persuade preferences | Mild preferences generate extreme patterns (Schelling, 1971); there was collective exclusion in history (Cutler et al., 1999) | Align definitions with the five-dimensional indices first (Massey & Denton, 1988); effects of policy tools are not evaluated in this table |
 
-- 【经验】取舍标准是明确的分配目标与时间尺度；表内没有租金管制、包容性规划、增值捕获等工具的因果评估，另核。
+- [Experience] The criterion for trade-offs is an explicit distributional goal and time scale; this table has no causal evaluation of rent control, inclusionary zoning, value capture, or similar tools—verify separately.
 
-**用户问"保护谁 / 为谁留 / 城市权利"**
-- 先把"为谁"写在最前面：增值归谁、原居民能否留下、谁有权改变街区 (Harvey, 2008; Lefebvre, 1991)；
-  增长机器视角 (Molotch, 1976; Logan & Molotch, 1987)。明说这是价值判断，文献只给权衡与利益分布。
+**The user asks "whom to protect / whom to keep / the right to the city"**
+- Put "for whom" first: who captures the value gains, whether original residents can stay, who has the right to change the neighborhood (Harvey, 2008; Lefebvre, 1991);
+  the growth machine perspective (Molotch, 1976; Logan & Molotch, 1987). Say plainly that this is a value judgment; the literature only gives trade-offs and the distribution of interests.
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the discipline sees it | Evidence |
 |---|---|---|
-| 房价高说明需求太旺，供给不是问题 | 供给弹性低时需求冲击变房价；管制与地理约束是长期原因 | (Glaeser & Gyourko, 2018; Saiz, 2010) |
-| 地价贵全是管制造成的 | 控制地理约束后管制解释力减弱；沿海、山地城市本来弹性就低 | (Saiz, 2010) |
-| 隔离严重说明居民偏见强 | 温和偏好涌现极端格局；历史上是集体排除；不能从格局反推动机 | (Schelling, 1971; Cutler et al., 1999) |
-| 隔离就是一个指数 | 五个维度测量不同的东西，不能互相替代 | (Massey & Denton, 1988) |
-| 绅士化就是郊区居民回城 | 地租差：资本回流，不是消费者偏好回流 | (Smith, 1979) |
-| 绅士化必然造成大范围驱逐 | 全国数据上直接搬迁率没有显著上升；间接排斥未被测到 | (Freeman, 2005) |
-| 绅士化是好是坏，取决于你问谁 | 这是价值判断；文献只给机制与利益分布 | (Lees et al., 2008; Harvey, 2008) |
-| 搬离贫困社区对孩子总是好事 | MTO：13 岁前有利、青少年期略负；暴露时长是关键 | (Chetty et al., 2016) |
-| 邻里效应只是居民特征的投影 | 实验与观察都表明邻里有因果作用；集体效能是机制 | (Chetty et al., 2016; Sampson, 2012) |
-| 空间错配已被证实是黑人失业的主因 | 1968 年的假说，后来对雇主歧视、技能、交通等解释有大量争论 | (Kain, 1968) |
-| 放松管制就能立刻降房价 | 供给反应需要时间；地理约束无法消除；表内没有降幅数字 | (Saiz, 2010; Glaeser & Gyourko, 2018) |
-| 增加供给与防止驱逐只能二选一 | 两者是不同杠杆；表内证据不足以给出最优组合 | (Glaeser & Gyourko, 2018; Freeman, 2005) |
+| High house prices mean demand is too strong and supply is not the problem | When supply elasticity is low, demand shocks become prices; regulation and geographic constraints are the long-run causes | (Glaeser & Gyourko, 2018; Saiz, 2010) |
+| Expensive land is entirely caused by regulation | After controlling for geographic constraints the explanatory power of regulation weakens; coastal and mountainous cities have inherently low elasticity | (Saiz, 2010) |
+| Severe segregation means residents are strongly prejudiced | Mild preferences generate extreme patterns; historically there was collective exclusion; motives cannot be inferred from the pattern | (Schelling, 1971; Cutler et al., 1999) |
+| Segregation is one index | Five dimensions measure different things and cannot substitute for one another | (Massey & Denton, 1988) |
+| Gentrification is suburban residents moving back to the city | Rent gap: capital flows back, not a flow of consumer preferences | (Smith, 1979) |
+| Gentrification necessarily causes widespread displacement | In national data direct mobility rates did not rise significantly; indirect exclusion was not measured | (Freeman, 2005) |
+| Whether gentrification is good or bad depends on whom you ask | This is a value judgment; the literature only gives mechanisms and the distribution of interests | (Lees et al., 2008; Harvey, 2008) |
+| Moving out of a poor neighborhood is always good for children | MTO: beneficial before age 13, slightly negative in adolescence; exposure duration is key | (Chetty et al., 2016) |
+| Neighborhood effects are just a projection of resident characteristics | Experiment and observation both show neighborhoods have causal effects; collective efficacy is the mechanism | (Chetty et al., 2016; Sampson, 2012) |
+| Spatial mismatch has been proven to be the main cause of Black unemployment | A 1968 hypothesis; there has since been much debate over explanations such as employer discrimination, skills, and transport | (Kain, 1968) |
+| Deregulation will lower house prices immediately | Supply response takes time; geographic constraints cannot be removed; the table has no number for the size of the decline | (Saiz, 2010; Glaeser & Gyourko, 2018) |
+| Increasing supply and preventing displacement are either/or | They are different levers; the evidence in the table is insufficient to give an optimal combination | (Glaeser & Gyourko, 2018; Freeman, 2005) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **住房供给弹性：供给侧 vs 分配 / 需求侧**（有争议）：Glaeser & Gyourko (2018) 与 Saiz (2010) 强调
-  供给约束是高房价主因；Saiz (2010) 同时表明控制地理后管制的解释力减弱；批评者强调需求侧（便利性、
-  金融、收入）与分配（隔离、制度）。Hsieh & Moretti (2019) 的 36% 量级在后续有讨论与下调。
-- **绅士化与驱赶**（两派）：Smith (1979) 看资本与地租差；Freeman (2005) 全国数据上未发现显著直接驱逐
-  或搬迁率上升；Lees et al. (2008) 指出定义与测量不统一，间接排斥不在 Freeman 分析内。好坏是价值判断。
-- **隔离成因：偏好 vs 集体行动 vs 市场**（有争议）：Schelling (1971) 的偏好—涌现机制 vs Cutler et al.
-  (1999) 的集体排除（20 世纪中叶）——两者不互斥，解释力因时期而异。
-- **空间错配的解释力**（有争议）：Kain (1968) 是 1968 年的数据与度量；后来对雇主歧视、技能、交通等
-  替代解释有大量争论。
-- **邻里效应的识别**（方法前沿）：Chetty et al. (2014) 是描述性；Chetty et al. (2016) 与 Ludwig et al.
-  (2011) 的 MTO 随机的是券不是邻里；Sampson et al. (2002) 把选择偏误列为最棘手的问题。
-- **表外议题**：金融化、危机后的住房与租金管制、中国住房与隔离（见 `china-urbanization.md`）不在
-  本表，涉及时另核。
+- **Housing supply elasticity: supply side vs. distribution / demand side** (contested): Glaeser & Gyourko (2018) and Saiz (2010) emphasize
+  supply constraints as the main cause of high prices; Saiz (2010) also shows that the explanatory power of regulation weakens once geography is controlled; critics emphasize the demand side (amenities,
+  finance, income) and distribution (segregation, institutions). The 36% magnitude of Hsieh & Moretti (2019) has since been discussed and revised down.
+- **Gentrification and displacement** (two camps): Smith (1979) looks at capital and the rent gap; Freeman (2005) finds no significant direct displacement
+  or rise in mobility rates in national data; Lees et al. (2008) point out that definitions and measures are not unified and that indirect exclusion is outside the analysis of Freeman. Good or bad is a value judgment.
+- **Causes of segregation: preferences vs. collective action vs. markets** (contested): the preference–emergence mechanism of Schelling (1971) versus the collective exclusion (mid-twentieth century) of Cutler et al.
+  (1999)—they are not mutually exclusive, and explanatory power varies by period.
+- **Explanatory power of spatial mismatch** (contested): Kain (1968) uses 1968 data and measures; there has since been much debate over
+  alternative explanations such as employer discrimination, skills, and transport.
+- **Identification of neighborhood effects** (methodological frontier): Chetty et al. (2014) is descriptive; MTO in Chetty et al. (2016) and Ludwig et al.
+  (2011) randomizes the voucher, not the neighborhood; Sampson et al. (2002) list selection bias as the most intractable problem.
+- **Topics outside the table**: financialization, post-crisis housing and rent control, and Chinese housing and segregation (see `china-urbanization.md`) are not in
+  this table; verify separately when relevant.
 
-## 引用边界
+## Citation boundaries
 
-- Glaeser & Gyourko (2018)：美国为主，强调供给侧，对需求侧讨论较少；要点据通识，未核全文。Saiz (2010)：
-  美国都市区估计；地理约束长期不变，不能解释管制的短期变化。
-- Hsieh & Moretti (2019)：依赖空间均衡模型与供给弹性估计；36% 量级有讨论与下调。Kain (1968)：1968 年
-  的数据与度量；后来对空间错配的解释力有大量争论。
-- Massey & Denton (1988)：方法学文章，不涉及成因或后果。Cutler et al. (1999)：美国普查数据，描述性
-  强于因果。Schelling (1971)：抽象模型，不是现实城市的经验描述。
-- Smith (1979)：地租理论文章，"地租差"的操作化测量有争议。Lees et al. (2008)：以英美为主的综述；
-  定义与测量不统一；要点据通识。Freeman (2005)：直接驱逐测量有限，间接排斥不在分析内。
-- Chetty et al. (2016)：随机的是住房券不是邻里，实验组实际搬到的邻里差异大；不能直接推及成年人。
-  Chetty et al. (2014)：描述性，不能识别因果；美国数据。
-- Ludwig et al. (2011)：随机的是住房券，样本为极端贫困公房住户，外推有限；效应量回原文核对。
-  Sampson (2012)：芝加哥单城市研究，外推需谨慎。Wilson (1987)：1987 年的分析，"底层阶级"有争议。
-- Molotch (1976)：1976 年美国案例，增长联盟的普遍性有争议；Logan & Molotch (1987)：以美国为基础，
-  国家角色分析较弱。Harvey (2008)：评论性文章。Lefebvre (1991)：哲学性论述，经验应用需谨慎。
+- Glaeser & Gyourko (2018): mainly US, emphasizes the supply side, discusses the demand side less; key points from general knowledge, full text not checked. Saiz (2010):
+  US metropolitan estimates; geographic constraints are fixed in the long run and cannot explain short-run changes in regulation.
+- Hsieh & Moretti (2019): relies on a spatial equilibrium model and estimates of supply elasticity; the 36% magnitude has been discussed and revised down. Kain (1968): 1968
+  data and measures; there has since been much debate over the explanatory power of spatial mismatch.
+- Massey & Denton (1988): a methodological article; does not address causes or consequences. Cutler et al. (1999): US census data; more descriptive
+  than causal. Schelling (1971): an abstract model, not an empirical description of real cities.
+- Smith (1979): an article in rent theory; the operational measurement of the "rent gap" is contested. Lees et al. (2008): a review mainly of the UK and US;
+  definitions and measures are not unified; key points from general knowledge. Freeman (2005): measurement of direct displacement is limited; indirect exclusion is outside the analysis.
+- Chetty et al. (2016): what is randomized is the housing voucher, not the neighborhood; the neighborhoods experimental movers actually reached vary widely; cannot be extrapolated directly to adults.
+  Chetty et al. (2014): descriptive, cannot identify causation; US data.
+- Ludwig et al. (2011): what is randomized is the housing voucher; the sample is extremely poor public-housing residents; limited generalizability; check effect sizes against the original.
+  Sampson (2012): a single-city Chicago study; generalize with caution. Wilson (1987): a 1987 analysis; the "underclass" concept is contested.
+- Molotch (1976): 1976 US cases; the generality of growth coalitions is contested; Logan & Molotch (1987): US-based, with a weak analysis of the state's role.
+  Harvey (2008): a review essay. Lefebvre (1991): a philosophical treatise; apply to empirical work with caution.

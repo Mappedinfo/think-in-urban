@@ -1,161 +1,146 @@
-# 邻里、健康与社会：住的地方会不会改变人的机会、健康与行为
+# Neighborhoods, Health, and Society: Does Where You Live Change Your Opportunities, Health, and Behavior?
 
-回答"邻里效应有多大、机制是什么、证据有多硬、政策该搬人还是改地方"的问题。用户问 MTO、集体效能、
-集中贫困、建成环境与体力活动、绿地与健康、社区投资值不值、邻里研究的因果识别时读。隔离的测量与成因在
-`housing-segregation-gentrification.md`；建成环境—出行的系统综述在 `land-use-transport.md`；热岛与
-绿地背后的物理环境机制在 `environment-climate-sustainability.md`。
+Answers how large neighborhood effects are, what the mechanisms are, how strong the evidence is, and whether policy should move people or change places. Read when the user asks about MTO, collective efficacy,
+concentrated poverty, the built environment and physical activity, green space and health, whether community investment pays off, or causal identification in neighborhood research. Measurement and causes of segregation are in
+`housing-segregation-gentrification.md`; the systematic review of the built environment and travel is in `land-use-transport.md`; the physical-environment mechanisms behind heat islands and
+green space are in `environment-climate-sustainability.md`.
 
-## 核心观点
+## Core arguments
 
-1. **邻里环境对人的机会与健康有因果影响，但证据集中在儿童、收益靠暴露时长累积——不是"换个地址就变好"。**
-   "搬向机会"（Moving to Opportunity, MTO）用随机分配的住房券把极端贫困家庭迁往低贫困社区。Chetty et al.
-   (2016) 用税务数据发现，13 岁前搬家显著提高子女成年后的上大学率与收入、降低单亲率；青少年期搬家则略有
-   负面影响，收益随搬家年龄下降，说明暴露于更好环境的时长是关键。Ludwig et al. (2011) 发现成年女性的
-   肥胖与糖尿病显著减少，青少年的健康结果按性别有正有负。证据强度：随机实验的因果证据，但随机的是住房券
-   而不是邻里本身，实验组实际迁入的社区差异很大，也不能据此推出对成年人的效果 (Chetty et al., 2016)。
+1. **Neighborhood environments have causal effects on people's opportunities and health, but the evidence centers on children and gains accumulate with duration of exposure—it is not "move to a new address and you will be better off."**
+   "Moving to Opportunity" (MTO) used randomly assigned housing vouchers to move extremely poor families to low-poverty neighborhoods. Chetty et al. (2016) use tax data and find that moving before age 13 significantly raises children's college attendance and earnings in adulthood and lowers single-parenthood; moving during adolescence has slightly negative effects, and gains fall with age at move, showing that duration of exposure to a better environment is key. Ludwig et al. (2011) find that obesity and diabetes are significantly reduced among adult women, while health outcomes for adolescents are positive for some and negative for others by sex. Strength of evidence: causal evidence from a randomized experiment, but what was randomized was the housing voucher, not the neighborhood itself; the neighborhoods experimental households actually moved into varied widely, and no effects on adults can be inferred from it (Chetty et al., 2016).
 
-2. **机制不是"集中贫困"本身，而是邻里的社会互动、制度资源与集体效能。**
-   Sampson et al. (2002) 把邻里影响青少年问题行为与健康的路径归为社会互动（邻里纽带、社会控制、互信）
-   与制度资源，而不只是贫困率；但机制证据多为相关性。Sampson (2012) 基于芝加哥的长期研究提出
-   "集体效能"（collective efficacy）——邻里之间的信任与在公共空间进行干预的意愿——是解释社区暴力与
-   贫困差异的关键机制；邻里不利条件具有持久性，邻里效应不是个体特征的简单投影。Jacobs (1961) 的
-   "街道眼"是这一机制的经典观察式表述。Wilson (1987) 则把集中贫困的根源放在经济结构：内城就业流失与
-   中产黑人家庭外迁相互作用，而不是文化缺陷，政策应着眼于就业。
+2. **The mechanism is not "concentrated poverty" itself but social interaction, institutional resources, and collective efficacy in the neighborhood.**
+   Sampson et al. (2002) attribute neighborhood pathways to adolescent problem behavior and health to social interaction (neighborhood ties, social control, mutual trust) and institutional resources, not just poverty rates; but evidence on mechanisms is mostly correlational. Sampson (2012), based on long-term Chicago research, proposes
+   "collective efficacy"—trust among neighbors and willingness to intervene in public space—as the key mechanism explaining community violence and poverty differences; neighborhood disadvantage is persistent, and neighborhood effects are not a simple projection of individual characteristics. The
+   "eyes on the street" of Jacobs (1961) is a classic observational statement of this mechanism. Wilson (1987), in turn, locates the root of concentrated poverty in economic structure: inner-city job loss and
+   out-migration of middle-class Black families interact, rather than cultural deficiency; policy should focus on employment.
 
-3. **选择偏误是这一领域最棘手的方法问题：谁住在哪里不是随机的。**
-   Sampson et al. (2002) 把选择偏误列为邻里效应研究最难的问题，主张用实验设计与系统观察补足。居住分选
-   本身有社会机制：Schelling (1971) 说明温和的同类偏好就能涌现出高度隔离；Cutler et al. (1999) 用美国
-   普查数据表明，20 世纪中叶的隔离主要源于白人排除黑人的集体行动；Kain (1968) 的"空间错配"
-   （spatial mismatch）把住宅隔离与就业岗位向郊区扩散连在一起。推论：任何用观测数据做的邻里比较，先写
-   "谁会选择住在这里"；不处理分选，相关就不能当因果。
+3. **Selection bias is the trickiest methodological problem in this field: who lives where is not random.**
+   Sampson et al. (2002) list selection bias as the hardest problem in neighborhood-effects research and argue for supplementing with experimental designs and systematic observation. Residential sorting
+   itself has social mechanisms: Schelling (1971) shows that mild same-group preferences can generate highly segregated outcomes; Cutler et al. (1999) use US census data to show that mid-twentieth-century segregation mainly arose from collective white action to exclude Black people; the "spatial mismatch" of Kain (1968)
+   links residential segregation to the suburbanization of jobs. Implication: for any comparison of neighborhoods using observational data, first state "who chooses to live here"; without handling sorting, correlation cannot be treated as causation.
 
-4. **代际流动的地理差异巨大，但它是描述性的，不能直接读成邻里因果。**
-   Chetty et al. (2014) 用 4000 多万儿童及其父母的税务记录发现，父母收入每高 10 个百分位，子女收入平均高
-   3.4 个百分位；底层家庭子女进入最高五分位的概率在 Charlotte 为 4.4%、在 San Jose 为 12.9%。流动性与
-   低隔离、低不平等、好学校、高社会资本和家庭稳定相关。作者明确说这是描述性分析，不能识别因果机制。
-   推论：这类地图用来找假说、定位问题，不是政策效果清单；因果问题要另找实验或准实验 (Chetty et al., 2016)。
+4. **Geographic variation in intergenerational mobility is huge, but it is descriptive and cannot be read directly as neighborhood causation.**
+   Chetty et al. (2014) use tax records for more than 40 million children and their parents and find that each 10-percentile increase in parents' income is associated with an average 3.4-percentile increase in children's income; the probability that a child from a bottom family reaches the highest quintile is 4.4% in Charlotte and 12.9% in San Jose. Mobility is associated with low segregation, low inequality, good schools, high social capital, and family stability. The authors explicitly say this is descriptive analysis and cannot identify causal mechanisms.
+   Implication: such maps are for generating hypotheses and locating problems, not a list of policy effects; causal questions require a separate experiment or quasi-experiment (Chetty et al., 2016).
 
-5. **城市健康由物理环境、社会环境与服务可及性三条路径共同决定，不能化约为医疗问题。**
-   Galea & Vlahov (2005) 把城市健康确立为独立的研究领域：城市环境通过物理环境、社会环境以及卫生与社会
-   服务的可及性三大类因素影响人口健康，现有研究面临复杂系统与因果推断的方法难题。Hartig et al. (2014)
-   综述自然与健康的证据，把机制归为空气质量、体力活动、社会凝聚与减压四条路径：一些证据较强，但也有
-   结果提示需谨慎应用，知识空白仍多；证据多为横截面与短期实验。推论：健康影响评估要把住房、交通、绿地、
-   服务放在一张图上，而不是只算医院床位。
+5. **Urban health is jointly determined by three pathways—physical environment, social environment, and access to services—and cannot be reduced to a medical-care problem.**
+   Galea & Vlahov (2005) establish urban health as a distinct field of research: the urban environment affects population health through three broad categories of factors—physical environment, social environment, and access to health and social services—and existing research faces the methodological challenges of complex systems and causal inference. Hartig et al. (2014)
+   review evidence on nature and health, grouping mechanisms into four pathways—air quality, physical activity, social cohesion, and stress reduction: some evidence is strong, but some results call for cautious application, and many knowledge gaps remain; evidence is mostly cross-sectional and from short-term experiments. Implication: health impact assessment should put housing, transport, green space, and
+   services on one map, rather than counting hospital beds alone.
 
-6. **建成环境与体力活动有关系，但单个变量的效应很小，自选择是主要威胁。**
-   Sallis et al. (2016) 在 10 个国家的 14 个城市用加速度计测量成人体力活动：居住密度、交叉口密度、公交
-   站点密度与公园数量等建成环境特征与中高强度体力活动正相关，活动友好度最高与最低的城市之间居民活动量
-   差距可观；但研究是横截面相关，不能排除自选择。Ewing & Cervero (2010) 的元分析更保守：没有任何一个
-   建成环境变量的加权平均弹性绝对值超过 0.39，但多个变量叠加的效应可能很大；多数研究是横截面，自选择只
-   得到部分处理。Cervero & Kockelman (1997) 的旧金山湾区 3D 研究是同一方向的早期证据：显著但弹性很小。
-   证据强度：相关为主，因果证据有限。推论：改造街区能帮一点，别指望单靠它解决缺乏活动。
+6. **The built environment is related to physical activity, but single-variable effects are tiny and self-selection is the main threat.**
+   Sallis et al. (2016) measured adult physical activity with accelerometers in 14 cities across 10 countries: built-environment features such as residential density, intersection density, bus-stop
+   density, and number of parks are positively associated with moderate-to-vigorous physical activity, and the gap in activity between the most and least activity-friendly cities is substantial; but the study is cross-sectionally correlational and cannot rule out self-selection. The meta-analysis of Ewing & Cervero (2010) is more conservative: no built-environment variable has a weighted average elasticity with an absolute value above 0.39, although the combined effect of several variables may be large; most studies are cross-sectional, and self-selection is
+   only partly addressed. The 3D study of Cervero & Kockelman (1997) in the San Francisco Bay Area is early evidence in the same direction: significant but with very small elasticities.
+   Strength of evidence: mostly correlational; causal evidence limited. Implication: redesigning a neighborhood can help a little, but do not expect it alone to solve physical inactivity.
 
-7. **绿地与健康：机制清楚，但证据强度不均，不能把"接触自然有益健康"说成定论。**
-   Hartig et al. (2014) 的四条路径——空气质量、体力活动、社会凝聚、减压——是目前最清晰的梳理，但每条
-   路径的证据强度不一，长期效果仍在研究中。Sallis et al. (2016) 的公园数量与体力活动正相关，是"绿地—
-   活动"路径的横截面证据；绿地还有降温的协同效应 (Bowler et al., 2010)。证据强度：前沿未定，以横截面与
-   短期实验为主。推论：绿地项目可以同时讲健康与降温，但不要把健康收益写成确定的效应量。
+7. **Green space and health: the mechanisms are clear, but the evidence is uneven in strength, and "contact with nature is good for health" cannot be stated as settled.**
+   The four pathways of Hartig et al. (2014)—air quality, physical activity, social cohesion, stress reduction—are currently the clearest synthesis, but the evidence is of uneven strength
+   across pathways, and long-term effects are still being studied. The positive association between the number of parks and physical activity in Sallis et al. (2016) is cross-sectional evidence for the "green space–
+   activity" pathway; green space also has a synergistic cooling effect (Bowler et al., 2010). Strength of evidence: an unsettled frontier, dominated by cross-sectional and
+   short-term experimental evidence. Implication: green-space projects can claim both health and cooling benefits, but do not write health gains as a definite effect size.
 
-8. **只搬人不改地方，解决不了集中贫困；"搬出去"与"留下来投资"是两种互补的政策，不是替代。**
-   Wilson (1987) 判断内城"底层阶级"的根源是就业流失与中产外迁，政策应着眼于就业；Chetty et al. (2016)
-   证明的是住房券让儿童搬出贫困社区有益，随机的是住房券不是邻里，收益集中在童年期；Sampson (2012) 与
-   Sampson et al. (2002) 则表明邻里本身的社会过程与制度资源在起作用。推论：MTO 不证明"留在原地的人不
-   需要投资"，也不证明"改地方就够"；两者要一起看。这是政策与价值判断，文献只提供权衡。
+8. **Moving people without changing places cannot solve concentrated poverty; "moving out" and "staying to invest" are two complementary policies, not substitutes.**
+   Wilson (1987) judges that the root of the inner-city "underclass" is job loss and middle-class out-migration, and that policy should focus on employment; Chetty et al. (2016)
+   establish that housing vouchers help when children move out of poor neighborhoods, but what is randomized is the voucher, not the neighborhood, and gains concentrate in childhood; Sampson (2012) and
+   Sampson et al. (2002) show that the neighborhood's own social processes and institutional resources are at work. Implication: MTO does not prove that "those who stay in place do not
+   need investment," nor that "changing the place is enough"; the two have to be considered together. This is a policy and value judgment; the literature provides only trade-offs.
 
-9. **邻里与隔离先测量、再谈因果：定义和边界换一个，结论就会变。**
-   Massey & Denton (1988) 把住宅隔离拆成均衡、接触、集中、中心化与聚集五个不能互相替代的维度，并用
-   20 个指标证明它们测的不是同一件事。推论：报告邻里效应时先写清操作化——行政单元、步行圈还是社会网络
-   【经验】——以及样本覆盖谁；边界与尺度的一般教训见 `urban-data-methods.md` (Arcaute et al., 2015)。
+9. **Measure neighborhoods and segregation first, then talk about causation: change the definition or boundary and the conclusion changes.**
+   Massey & Denton (1988) decompose residential segregation into five non-substitutable dimensions—evenness, exposure, concentration, centralization, and clustering—and use
+   20 indices to show that they do not measure the same thing. Implication: when reporting neighborhood effects, first state the operationalization—administrative unit, walking catchment, or social network
+   [Experience]—and who the sample covers; for general lessons on boundaries and scale see `urban-data-methods.md` (Arcaute et al., 2015).
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**用户问"一个社区改造 / 社区投资值不值"**
-- 先写清目标结果与人群：儿童长期结果 (Chetty et al., 2016)、成人健康 (Ludwig et al., 2011)、代际流动
-  (Chetty et al., 2014) 还是社会凝聚 (Sampson, 2012)；不同结果对应不同证据。
-- 查机制：项目增强的是集体效能与制度资源，还是只添了设施 (Sampson, 2012; Sampson et al., 2002)。
-- 就业是独立的一条：岗位在流失时，只做社区服务补不上 (Wilson, 1987)。
-- 儿童与时长：要改善儿童结果，优先早期、持续的暴露 (Chetty et al., 2016)。
-- 评估设计：随机化或可信的准实验；先回答选择偏误 (Sampson et al., 2002)。【经验】记录迁入迁出与流失，
-  否则会把"人换了"当成"社区变好"。
+**The user asks "is a community redevelopment / community investment worth it?"**
+- First state the target outcome and population: long-term child outcomes (Chetty et al., 2016), adult health (Ludwig et al., 2011), intergenerational mobility
+  (Chetty et al., 2014), or social cohesion (Sampson, 2012); different outcomes correspond to different evidence.
+- Check the mechanism: does the project strengthen collective efficacy and institutional resources, or merely add facilities (Sampson, 2012; Sampson et al., 2002).
+- Employment is a separate track: when jobs are leaving, community services alone cannot make up for it (Wilson, 1987).
+- Children and duration: to improve child outcomes, prioritize early and sustained exposure (Chetty et al., 2016).
+- Evaluation design: randomization or a credible quasi-experiment; answer selection bias first (Sampson et al., 2002). [Experience] Record in-migration, out-migration, and attrition,
+  otherwise "people changed" will be mistaken for "the neighborhood improved."
 
-**用户要做邻里与健康 / 体力活动研究**
-- 结果测量要具体：加速度计或自报的体力活动 (Sallis et al., 2016)、临床的肥胖与糖尿病 (Ludwig et al., 2011)、
-  税务记录里的长期收入 (Chetty et al., 2016)——测量方式不同，结论强度不同。
-- 建成环境变量用可比的：居住密度、交叉口密度、公交站点密度、公园数量 (Sallis et al., 2016)；或 3D
-  (Cervero & Kockelman, 1997)。预期弹性要小 (Ewing & Cervero, 2010)。
-- 控制与设计：个体与家庭特征、居住分选 (Sampson et al., 2002; Schelling, 1971)；优先纵向设计、自然实验、
-  系统观察 (Sampson et al., 2002)。
-- 绿地按路径测：空气、活动、社会凝聚、减压 (Hartig et al., 2014)，别只放一个"绿度"指标。
-- 报告异质性：年龄、性别、暴露时长 (Chetty et al., 2016; Ludwig et al., 2011)。
+**The user wants to do neighborhood and health / physical activity research**
+- Measure outcomes concretely: accelerometer or self-reported physical activity (Sallis et al., 2016), clinical obesity and diabetes (Ludwig et al., 2011),
+  long-run income in tax records (Chetty et al., 2016)—different measures carry different strength of conclusion.
+- Use comparable built-environment variables: residential density, intersection density, bus-stop density, number of parks (Sallis et al., 2016); or 3D
+  (Cervero & Kockelman, 1997). Expect small elasticities (Ewing & Cervero, 2010).
+- Controls and design: individual and family characteristics, residential sorting (Sampson et al., 2002; Schelling, 1971); prefer longitudinal designs, natural experiments,
+  and systematic observation (Sampson et al., 2002).
+- Measure green space by pathway: air, activity, social cohesion, stress reduction (Hartig et al., 2014); do not use a single "greenness" indicator.
+- Report heterogeneity: age, sex, duration of exposure (Chetty et al., 2016; Ludwig et al., 2011).
 
-**用户要写健康影响评估或健康导向的规划方案**
-- 按三条路径筛查：物理环境（住房、污染、热）、社会环境（凝聚、安全）、服务可及性 (Galea & Vlahov, 2005)。
-- 儿童与暴露时长单列：学校、托育、搬迁时间 (Chetty et al., 2016)。
-- 绿地与降温一起评估：健康路径 (Hartig et al., 2014) 与降温 (Bowler et al., 2010) 同时算，别重复计收益【经验】。
-- 证据分级：横截面相关写成"相关"，随机实验写成"因果" (Ewing & Cervero, 2010; Sampson et al., 2002)。
-- 分布效应：最强证据（MTO）来自极端贫困家庭，中产社区项目的外推要谨慎 (Ludwig et al., 2011)。
+**The user wants to write a health impact assessment or a health-oriented plan**
+- Screen along three pathways: physical environment (housing, pollution, heat), social environment (cohesion, safety), service access (Galea & Vlahov, 2005).
+- List children and duration of exposure separately: schools, childcare, timing of moves (Chetty et al., 2016).
+- Assess green space and cooling together: count health pathways (Hartig et al., 2014) and cooling (Bowler et al., 2010) at the same time, without double-counting benefits [Experience].
+- Grade the evidence: write cross-sectional associations as "correlation" and randomized experiments as "causal" (Ewing & Cervero, 2010; Sampson et al., 2002).
+- Distributional effects: the strongest evidence (MTO) comes from extremely poor families; extension to middle-income neighborhood programs requires caution (Ludwig et al., 2011).
 
-**用户问"该让穷人搬走还是把街区改好"**
-- 两件事的证据不同：搬人（MTO）对儿童有因果证据 (Chetty et al., 2016)；就地投资的因果证据薄弱得多，
-  以机制证据为主 (Sampson et al., 2002; Sampson, 2012)。
-- 住房供给与接收地：大规模搬迁是需求冲击，接收地供给弹性低时表现为房价 (Glaeser & Gyourko, 2018; Saiz, 2010)。
-- 就业：只搬人不改变岗位地理，空间错配仍在 (Kain, 1968; Wilson, 1987)。
-- 价值判断：优先"搬"还是"改"是价值问题，文献给权衡，不给答案 (Campbell, 1996)。
-- 【经验】别把"搬出贫困社区"说成"解决贫困"；它改善的是儿童的机会，不是地区的不平等。
+**The user asks "should we move poor people out or improve the neighborhood?"**
+- The evidence differs for the two: moving people (MTO) has causal evidence for children (Chetty et al., 2016); causal evidence for in-place investment is much weaker,
+  mostly mechanism evidence (Sampson et al., 2002; Sampson, 2012).
+- Housing supply and receiving areas: large-scale relocation is a demand shock; where receiving areas have low supply elasticity, it shows up in house prices (Glaeser & Gyourko, 2018; Saiz, 2010).
+- Employment: moving people does not change the geography of jobs, and spatial mismatch remains (Kain, 1968; Wilson, 1987).
+- Value judgment: whether to prioritize "moving" or "improving" is a question of values; the literature gives trade-offs, not answers (Campbell, 1996).
+- [Experience] Do not describe "moving out of poor neighborhoods" as "solving poverty"; it improves children's opportunities, not regional inequality.
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the discipline sees it | Evidence |
 |---|---|---|
-| 邻里好坏只是居民自己特征的投影 | 邻里社会过程与制度资源有独立作用；MTO 提供随机证据 | (Sampson, 2012; Chetty et al., 2016) |
-| 搬出贫困社区，全家都会变好 | 收益集中在 13 岁前搬家的儿童；成年人的证据有限 | (Chetty et al., 2016) |
-| 社区效应很大，一次性搬迁就能改命 | 效应随年龄递减，靠暴露时长累积 | (Chetty et al., 2016; Ludwig et al., 2011) |
-| 代际流动差是当地文化或个人的问题 | 归因于经济结构（就业流失、中产外迁）而不是文化缺陷 | (Wilson, 1987) |
-| 健康问题主要是医疗服务问题 | 物理环境、社会环境与服务可及性共同作用 | (Galea & Vlahov, 2005) |
-| 改建成环境就能让人多走路 | 单个变量弹性很小，多为横截面，自选择未排除 | (Ewing & Cervero, 2010; Sallis et al., 2016) |
-| 绿地多就一定更健康 | 四条路径机制清楚，但证据强度不一、长期效果未知 | (Hartig et al., 2014) |
-| 观察数据可以证明邻里效应 | 选择偏误是最棘手问题；先问谁选择了住在这里 | (Sampson et al., 2002; Schelling, 1971) |
-| 隔离只剩个人偏见问题 | 温和偏好可涌现极端格局；历史上也有集体排除 | (Schelling, 1971; Cutler et al., 1999) |
-| 代际流动地图就是政策清单 | 描述性相关，作者明确不能识别因果机制 | (Chetty et al., 2014) |
+| A neighborhood's quality is just a projection of residents' own characteristics | Neighborhood social processes and institutional resources have independent effects; MTO provides randomized evidence | (Sampson, 2012; Chetty et al., 2016) |
+| Move out of a poor neighborhood and the whole family improves | Gains concentrate in children who move before age 13; evidence on adults is limited | (Chetty et al., 2016) |
+| Neighborhood effects are large; a one-time move can change your life | Effects decline with age and accumulate through duration of exposure | (Chetty et al., 2016; Ludwig et al., 2011) |
+| Poor intergenerational mobility is a problem of local culture or individuals | It is attributed to economic structure (job loss, middle-class out-migration), not cultural deficiency | (Wilson, 1987) |
+| Health problems are mainly medical-service problems | Physical environment, social environment, and service access act together | (Galea & Vlahov, 2005) |
+| Fix the built environment and people will walk more | Single-variable elasticities are very small, mostly cross-sectional, and self-selection is not ruled out | (Ewing & Cervero, 2010; Sallis et al., 2016) |
+| More green space means better health | The four pathways are clear mechanistically, but evidence strength is uneven and long-term effects are unknown | (Hartig et al., 2014) |
+| Observational data can prove neighborhood effects | Selection bias is the hardest problem; first ask who chose to live here | (Sampson et al., 2002; Schelling, 1971) |
+| Segregation is only a matter of individual prejudice | Mild preferences can generate extreme patterns; history also shows collective exclusion | (Schelling, 1971; Cutler et al., 1999) |
+| An intergenerational mobility map is a policy checklist | It is descriptive correlation; the authors explicitly say it cannot identify causal mechanisms | (Chetty et al., 2014) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **邻里效应的效应量**（有争议）：观察性研究常给出较大的关联，MTO 的随机证据表明因果效应存在但集中在儿童
-  与童年期暴露 (Chetty et al., 2016; Ludwig et al., 2011)；分选污染观测估计的程度与方向仍是难问题
-  (Sampson et al., 2002)。两边都讲：有因果效应是共识，"有多大"没有定论。
-- **集体效能 vs 经济结构**（有争议）：Sampson (2012) 把邻里机制落在集体效能与社会过程；Wilson (1987) 把
-  集中贫困的根源落在就业流失与经济重组。两者都同意集中不利有害，但对"社会过程还是经济结构"的权重有分歧。
-- **绿地与健康**（前沿）：Hartig et al. (2014) 认为部分路径证据较强、部分仍需谨慎；因果方向、剂量—反应
-  与长期效果未定。
-- **建成环境与活动**（前沿）：Sallis et al. (2016) 与 Ewing & Cervero (2010) 以横截面与准实验证据为主；
-  改造能否带来持续的活动增加，缺长期因果证据。
-- **MTO 的推广**（边界）：随机的是住房券不是邻里；实验组迁入地差异很大；外推到中等贫困家庭要谨慎
-  (Chetty et al., 2016; Ludwig et al., 2011)。
-- **价值判断**：优先"搬人"还是"改地方"、社区投资先给谁，是分配问题；文献只提供权衡 (Campbell, 1996)。
+- **The effect size of neighborhood effects** (contested): observational studies often report large associations, while the randomized evidence from MTO shows that causal effects exist but concentrate among children
+  and childhood exposure (Chetty et al., 2016; Ludwig et al., 2011); how much, and in which direction, sorting contaminates observational estimates remains a difficult question
+  (Sampson et al., 2002). Present both sides: that causal effects exist is consensus; "how large" is unsettled.
+- **Collective efficacy vs. economic structure** (contested): Sampson (2012) locates neighborhood mechanisms in collective efficacy and social processes; Wilson (1987) locates
+  the root of concentrated poverty in job loss and economic restructuring. Both agree that concentrated disadvantage is harmful, but they differ on the weight of "social processes versus economic structure."
+- **Green space and health** (frontier): Hartig et al. (2014) consider the evidence strong for some pathways and still requiring caution for others; causal direction, dose–response,
+  and long-term effects are unsettled.
+- **Built environment and activity** (frontier): Sallis et al. (2016) and Ewing & Cervero (2010) rely mainly on cross-sectional and quasi-experimental evidence;
+  whether retrofits bring sustained increases in activity lacks long-term causal evidence.
+- **Generalizing MTO** (boundary): what is randomized is the voucher, not the neighborhood; the destinations of experimental households varied widely; extrapolation to moderately poor families requires caution
+  (Chetty et al., 2016; Ludwig et al., 2011).
+- **Value judgment**: whether to prioritize "moving people" or "improving places," and who gets community investment first, are distributional questions; the literature provides only trade-offs (Campbell, 1996).
 
-## 引用边界
+## Citation boundaries
 
-- Chetty et al. (2014)：描述性分析，美国税务记录；明确不能识别因果机制。
-- Chetty et al. (2016)：随机的是住房券不是邻里；实验组迁入地差异大；不能推出对成年人的效果。
-- Ludwig et al. (2011)：样本为极端贫困的公房住户，外推有限；具体效应量回原文核对。
-- Sampson (2012)：芝加哥单城市研究，向其他国家推广需谨慎；要点据通识。
-- Sampson et al. (2002)：综述以美国为主；机制证据多为相关性。
-- Wilson (1987)：1987 年的分析，"底层阶级"概念有争议；美国背景；要点据通识。
-- Galea & Vlahov (2005)：综述，证据以美国为主。
-- Hartig et al. (2014)：综述，多为横截面与短期实验，长期效果仍在研究。
-- Sallis et al. (2016)：横截面相关，不能排除自选择；不要引用具体分钟数；要点据通识。
-- Ewing & Cervero (2010)：多数为横截面，自选择只得到部分处理，不能直接推断因果。
-- Cervero & Kockelman (1997)：单一区域（旧金山湾区）截面分析；弹性小，不能单靠建成环境改变出行。
-- Schelling (1971)：抽象模型，不是对现实城市的经验描述。
-- Cutler et al. (1999)：美国普查数据，描述性强于因果。
-- Kain (1968)：1968 年的数据与度量；空间错配的解释力后来有大量争论。
-- Massey & Denton (1988)：方法学文章，不涉及隔离的成因或后果。
-- Bowler et al. (2010)：综述，效应量未核对，不要引用具体温度数字；要点据通识。
-- Jacobs (1961)：基于纽约等地的观察与论说，不是系统实证。
-- Glaeser & Gyourko (2018)：以美国为主，强调供给侧。Saiz (2010)：美国都市区估计。
-- Campbell (1996)：概念性论文，不提供具体政策工具。
-- Arcaute et al. (2015)：英格兰与威尔士案例，方法学教训可借用。
-- 表外：邻里效应与贫困的经典综述（Galster 2001、Durlauf 2004、Oakes 2004）、建成环境—健康的综述
-  （Frank et al. 2004、Saelens et al. 2003、Sallis & Glanz 2006、Lee & Maheswaran 2010）与绿地健康的
-  实验和队列研究（Ulrich 1984、Berman et al. 2008、White et al. 2019、Bratman et al. 2019、Vlahov et al.
-  2007）都未收入本表；需要时走 add 流程或标待核实，不要凭记忆写成引用。
+- Chetty et al. (2014): descriptive analysis of US tax records; explicitly cannot identify causal mechanisms.
+- Chetty et al. (2016): what is randomized is the voucher, not the neighborhood; experimental households' destinations varied widely; cannot infer effects on adults.
+- Ludwig et al. (2011): the sample is extremely poor public-housing residents, so external validity is limited; check specific effect sizes in the original.
+- Sampson (2012): a single-city Chicago study; generalization to other countries requires caution; key points from general knowledge.
+- Sampson et al. (2002): the review is mainly US; mechanism evidence is mostly correlational.
+- Wilson (1987): a 1987 analysis; the "underclass" concept is contested; US context; key points from general knowledge.
+- Galea & Vlahov (2005): a review, with evidence mainly from the US.
+- Hartig et al. (2014): a review, mostly cross-sectional and short-term experimental evidence; long-term effects are still being studied.
+- Sallis et al. (2016): cross-sectional correlation, cannot rule out self-selection; do not cite specific minute counts; key points from general knowledge.
+- Ewing & Cervero (2010): mostly cross-sectional, self-selection only partly addressed; cannot directly infer causation.
+- Cervero & Kockelman (1997): a single-region (San Francisco Bay Area) cross-sectional analysis; elasticities are small; the built environment alone cannot change travel.
+- Schelling (1971): an abstract model, not an empirical description of real cities.
+- Cutler et al. (1999): US census data, more descriptive than causal.
+- Kain (1968): 1968 data and measures; the explanatory power of spatial mismatch has been much debated since.
+- Massey & Denton (1988): a methodological article, not concerned with the causes or consequences of segregation.
+- Bowler et al. (2010): a review; effect sizes not checked, do not cite specific temperature numbers; key points from general knowledge.
+- Jacobs (1961): observation and argument based on New York and elsewhere, not systematic empirics.
+- Glaeser & Gyourko (2018): mainly US, emphasizes the supply side. Saiz (2010): US metropolitan-area estimates.
+- Campbell (1996): a conceptual paper that provides no concrete policy tools.
+- Arcaute et al. (2015): cases from England and Wales; the methodological lessons can be borrowed.
+- Outside the table: classic reviews of neighborhood effects and poverty (Galster 2001, Durlauf 2004, Oakes 2004), reviews of the built environment–health link
+  (Frank et al. 2004, Saelens et al. 2003, Sallis & Glanz 2006, Lee & Maheswaran 2010), and experimental and cohort studies of green space and health (Ulrich 1984, Berman et al. 2008, White et al. 2019, Bratman et al. 2019, Vlahov et al.
+  2007) are not included in this table; when needed, use the add process or mark as citation to verify, and do not write them as citations from memory.

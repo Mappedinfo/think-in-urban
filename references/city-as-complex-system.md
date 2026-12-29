@@ -1,146 +1,143 @@
-# 城市作为复杂系统：城市到底是什么、怎么生长
+# The City as a Complex System: What Cities Are and How They Grow
 
-回答"城市的规模、形态、网络与流动有什么规律，能不能被建模"的问题。用户问标度律、城市越大越好吗、街道网络与
-人流、分形与形态，或要做元胞自动机 / 多主体 / Schelling 类模拟时读。集聚经济的微观机制在 `urban-economics.md`；
-大数据、城市模型与指标的评估在 `urban-data-methods.md`；隔离的测量与社会机制在
-`housing-segregation-gentrification.md`。
+Answers the question "what regularities govern the size, form, networks, and flows of cities, and can they be modeled." Read when the user asks about scaling laws, whether bigger cities are better, street networks and
+pedestrian flows, fractals and form, or wants to build cellular automata / agent-based / Schelling-type simulations. The micro mechanisms of agglomeration economies are in `urban-economics.md`;
+evaluation of big data, urban models, and indicators is in `urban-data-methods.md`; the measurement and social mechanisms of segregation are in
+`housing-segregation-gentrification.md`.
 
-## 核心观点
+## Core arguments
 
-1. **城市形态是无数个体自下而上争夺空间的结果，不是设计出来的机器；规划因此是在干预一个会回应的系统，而不是
-   画一张终局图。** Batty (2008, 2013b) 把城市看作由网络、流与交互构成的系统，人口、面积与密度之间的幂律
-   关系和一切宏观形态，都是从个体相互作用中涌现的。Jacobs (1961) 把城市问题定性为"有序复杂"，反对用巨型项目
-   和功能分区的简化图去解决；Alexander (1965) 指出自然生长的城市是重叠交错的半格（semi-lattice），树形思维会
-   把交叠的多样性规划掉。证据强度：看待城市的范式共识；但 Batty 的模型多是说明性的，不是经计量检验的结论。
-   推论：评价一项干预，问的是"它改变了什么相互作用、会涌现什么"，而不是"图纸好不好"。
+1. **Urban form is the result of countless individuals contesting space from the bottom up, not a machine that was designed; planning is therefore intervention in a system that responds, not
+   the drawing of an end-state map.** Batty (2008, 2013b) sees the city as a system of networks, flows, and interactions; the power-law relations among population, area, and density,
+   and all macro form, emerge from individual interaction. Jacobs (1961) characterizes the city as "organized complexity" and rejects solving it with the simplified diagrams of megaprojects
+   and functional zoning; Alexander (1965) points out that naturally grown cities are overlapping semi-lattices, and tree-like thinking plans away that overlapping diversity.
+   Strength of evidence: a paradigm consensus on how to view the city; but Batty's models are mostly illustrative, not econometrically tested conclusions.
+   Implication: to evaluate an intervention, ask "what interactions does it change, and what will emerge," not "are the drawings good."
 
-2. **城市越大越密：面积增长慢于人口，这是标度研究里最稳的事实。** Batty (2008) 表明人口、面积与内部密度之间
-   遵循可预测的幂律关系，城市越大密度越高；Bettencourt et al. (2007) 发现道路、管线等基础设施随人口亚线性
-   增长，是同一现象的另一面。它推翻的常识是"大城市摊得越大越稀"——整体上恰恰相反。边界：具体指数对城市边界
-   的定义敏感 (Arcaute et al., 2015)，引用时说方向，不背指数。
+2. **Bigger cities are denser: area grows more slowly than population, the most robust fact in scaling research.** Batty (2008) shows that population, area, and internal density
+   follow predictable power-law relations, and that larger cities are denser; Bettencourt et al. (2007) find that infrastructure such as roads and pipes grows sublinearly
+   with population, the other side of the same phenomenon. The common belief it overturns is "big cities spread out and become sparser"—on the whole the opposite is true. Boundary: specific exponents are sensitive to the definition of city boundaries (Arcaute et al., 2015); cite the direction, not the exponents.
 
-3. **"大城市人均产出更高"有相关性证据，但"标度指数普适、可用于预测"这一强主张有争议。** Bettencourt et al.
-   (2007) 用全球城市数据表明，专利、工资、GDP 等创新与财富指标随人口超线性增长，犯罪、疾病等负面指标同样
-   超线性。Bettencourt (2013) 给出理论解释：城市是在空间中相互作用的社交网络，人口增长带来的交互收益与跨越
-   距离的成本相互平衡，由此推出超线性的社会经济标度与亚线性的基础设施标度；Bettencourt (2021) 把证据、理论与
-   方法综合成一门城市科学。Arcaute et al. (2015) 以英格兰和威尔士数千种城市边界划分方案为"实验室"检验：大多数
-   城市指标随人口近似线性，且与边界定义无关；只有存在非线性相关时指数才大幅波动——普适标度律未得到证实。
-   两派意见：标度学派认为指数稳健且有理论根基；批评者认为指数是边界与相关结构的产物。能引用的共识只有定性
-   方向：大城市人均产出更高、基础设施更省，负面产出也更高。
+3. **"Bigger cities have higher per-capita output" has correlational evidence, but the strong claim that "scaling exponents are universal and usable for prediction" is contested.** Bettencourt et al.
+   (2007) use global city data to show that innovation and wealth indicators such as patents, wages, and GDP grow superlinearly with population, and negative indicators such as crime and disease do too.
+   Bettencourt (2013) gives a theoretical explanation: cities are social networks interacting in space, and the interaction benefits of population growth balance the cost of spanning distance;
+   from this follow superlinear socioeconomic scaling and sublinear infrastructure scaling; Bettencourt (2021) integrates evidence, theory, and methods into a single urban science.
+   Arcaute et al. (2015) use thousands of city boundary partitions in England and Wales as a "laboratory": most city indicators scale roughly linearly with population and are independent of
+   boundary definition; exponents fluctuate widely only when nonlinear correlation exists—universal scaling laws are not confirmed. Two camps: the scaling school holds that exponents are robust
+   and theoretically grounded; critics hold that exponents are artifacts of boundaries and correlation structure. The only consensus that can be cited is the qualitative direction: big cities have higher per-capita output, cheaper infrastructure, and also higher negative output.
 
-4. **城市边界怎么划不是技术细节，而是结论的一部分。** Arcaute et al. (2015) 的方法学教训是：指数是否稳定取决
-   于指标与人口之间有没有非线性相关——大多数指标近似线性、换边界也不变；一旦存在非线性相关，指数就随划分
-   方案大幅波动。Batty (2008) 同样提醒指数对边界定义敏感。推论：任何跨城市比较——人均 GDP、专利密度、犯罪
-   率——先问是行政区、都市区还是连片建成区。【经验】至少报告两种边界下的结果，差异大就说明结论不稳健。
+4. **How city boundaries are drawn is not a technical detail but part of the conclusion.** The methodological lesson of Arcaute et al. (2015): whether an exponent is stable depends on
+   whether the indicator is nonlinearly related to population—most indicators are near-linear and do not change with the boundary; once nonlinear correlation exists, the exponent fluctuates widely with
+   the partition scheme. Batty (2008) also warns that exponents are sensitive to boundary definition. Implication: for any cross-city comparison—per-capita GDP, patent density, crime rate—first ask
+   whether it is an administrative area, a metropolitan area, or a contiguous built-up area. [Experience] Report results under at least two boundaries; large differences mean the conclusion is not robust.
 
-5. **城市不是一棵树，而是一张重叠的网络：少数街道承担不成比例的中心性，网络构形本身生成流量。** Porta et al.
-   (2006) 以街道段为节点、交叉口为边，用介数中心性识别街道层级，发现少数街道承担不成比例的中心性。
-   Hillier et al. (1993) 对伦敦四个城区的观察表明，街道段的行人流量在很大程度上可以由它在网络中的构形
-   （整合度、选择度）预测——"自然运动"，用地混合度只在局部起调节作用。边界：都是观察性研究，中心性与实际
-   流量的关系因城市而异 (Porta et al., 2006)，空间句法指标与社会结果的关系在不同文化中强度不同
-   (Hillier & Hanson, 1984)。推论：改一条路的层级效应会沿网络传播，只看走廊本身会漏掉别处的变化。
+5. **The city is not a tree but an overlapping network: a few streets carry disproportionate centrality, and network configuration itself generates flow.** Porta et al.
+   (2006) take street segments as nodes and intersections as edges, identify street hierarchy with betweenness centrality, and find that a few streets carry disproportionate centrality.
+   Hillier et al. (1993) observe four London districts and show that pedestrian flow on a street segment can largely be predicted from its configuration in the network
+   (integration, choice)—"natural movement"—with land-use mix only modulating locally. Boundary: both are observational studies; the relation between centrality and actual flow varies by city (Porta et al., 2006),
+   and the strength of the relation between space syntax measures and social outcomes differs across cultures (Hillier & Hanson, 1984). Implication: changing one road's hierarchy propagates along the network; looking only at the corridor misses changes elsewhere.
 
-6. **人的移动高度规律：每个人围绕少数地点活动，所以城市流量有很大惯性——但这是群体统计，不是对个体的预测。**
-   González et al. (2008) 基于匿名手机数据发现，个体在时空上围绕少数常用地点活动，移动距离服从截尾的幂律
-   分布，因此个体移动可以用随机的但可预测的过程来描述。推论一："平均出行距离"是误导性统计量，分布是重尾的；
-   推论二：对"一项工程会彻底改变人的流动"的说法要打折扣，通勤与回归性活动占大头。边界：单一国家、有限时间
-   跨度的手机样本；结论是群体规律，不等于能预测某个人的位置。
+6. **Human mobility is highly regular: each person moves around a few places, so urban flows have strong inertia—but this is a group statistic, not a prediction for individuals.** González et al.
+   (2008) use anonymous mobile phone data to find that individuals move in space and time around a few frequently visited places, that travel distances follow a truncated power-law distribution,
+   and therefore that individual mobility can be described as a stochastic but predictable process. Implication 1: "average trip distance" is a misleading statistic; the distribution is heavy-tailed;
+   Implication 2: discount claims that "a project will completely change how people move," since commuting and return trips dominate. Boundary: a mobile phone sample from a single country over a limited time span;
+   the conclusions are group regularities, not predictions of any individual's location.
 
-7. **微观上温和的偏好可以涌现出极端的宏观格局，所以不能从总体格局反推个体动机。** Schelling (1971) 用最简单的
-   搬迁模型表明，即使个体只有温和的同类偏好，自发的搬迁与选择也会产生高度隔离的宏观格局。这是复杂系统思维
-   进入城市政策最经典的一课：结果的严重程度与个体的恶意程度无关，所以干预"偏好"和干预"规则"是两回事。
-   边界：抽象模型，用来说明机制，不是对现实城市的经验描述；隔离的历史成因与测量见
-   `housing-segregation-gentrification.md`。
+7. **Mild preferences at the micro level can emerge as extreme macro patterns, so individual motives cannot be inferred from aggregate patterns.** Schelling (1971) uses the simplest
+   relocation model to show that even with only mild same-group preferences, spontaneous moving and choice produce highly segregated macro patterns. This is the classic lesson of complex systems thinking
+   entering urban policy: the severity of the outcome is unrelated to the malice of individuals, so intervening in "preferences" and intervening in "rules" are two different things.
+   Boundary: an abstract model illustrating a mechanism, not an empirical description of real cities; for the historical causes and measurement of segregation see
+   `housing-segregation-gentrification.md`.
 
-8. **集聚是自我强化的：微小的初始优势会被放大成"中心—外围"。** Krugman (1991) 在报酬递增、运输成本与要素
-   流动的框架下说明，前向与后向关联使微小的初始优势被放大，制造业在一个地区集聚；运输成本下降到一定程度后
-   又会催生新的集聚中心。这为"城市为什么在这里"提供了不同于自然优势的解释：路径依赖。边界：两区域的理论
-   模型，不能直接当作对具体城市的实证结论；集聚经济的微观机制见 `urban-economics.md`。
+8. **Agglomeration is self-reinforcing: a small initial advantage is amplified into a "core–periphery" pattern.** Krugman (1991) shows, in a framework of increasing returns, transport costs, and factor
+   mobility, that forward and backward linkages amplify small initial advantages and concentrate manufacturing in one region; when transport costs fall past a threshold, new agglomeration centers emerge.
+   This offers an explanation of "why the city is here" different from natural advantage: path dependence. Boundary: a two-region theoretical model, not directly an empirical conclusion about specific cities;
+   for the micro mechanisms of agglomeration economies see `urban-economics.md`.
 
-9. **模拟是研究复杂系统的标准工具，但模型是实验室，不是预言机。** Batty (2013b) 的工具箱是网络分析、标度与
-   模拟（元胞自动机、多主体模型），目的是从个体相互作用解释涌现出的宏观形态与增长；Lowry (1964) 则开创了把
-   城市当作系统来模拟、并用于政策分析的传统。Schelling (1971) 示范了一个好模型长什么样：极简的规则、出人意料
-   的宏观结果。【经验】模拟的价值在"如果……会怎样"的情景比较与机制检验；报告时给多情景和敏感性分析，不给
-   单点预测；校验与评估框架见 `urban-data-methods.md`。
+9. **Simulation is the standard tool for studying complex systems, but the model is a laboratory, not an oracle.** The toolbox of Batty (2013b) is network analysis, scaling, and
+   simulation (cellular automata, agent-based models), aimed at explaining emergent macro form and growth from individual interaction; Lowry (1964) founded the tradition of
+   treating the city as a system to simulate and using it for policy analysis. Schelling (1971) demonstrates what a good model looks like: minimal rules, surprising
+   macro outcomes. [Experience] The value of simulation lies in "what if" scenario comparison and mechanism testing; when reporting, give multiple scenarios and sensitivity analysis, not
+   single-point predictions; for validation and evaluation frameworks see `urban-data-methods.md`.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**用户问"城市越大越好吗 / 该不该限制大城市规模"**
-- 先拆成三问：经济产出（超线性，有争议）、基础设施成本（亚线性，较稳）、负面外部性（犯罪、疾病同样超线性）
-  (Bettencourt et al., 2007; Batty, 2008)。
-- 不要引用具体指数做推算；两派意见都给 (Bettencourt, 2021; Arcaute et al., 2015)。
-- "该不该限制"是价值判断：文献只能说明集聚收益与不经济之间的权衡 (Ahlfeldt & Pietrostefani, 2019)，以及限制
-  的代价会表现为房价还是人口 (Glaeser & Gottlieb, 2009)。
-- 密度的经济价值与隐性成本见 `urban-economics.md`；环境一侧见 `environment-climate-sustainability.md`。
+**The user asks "are bigger cities better / should big city size be limited?"**
+- Split into three questions: economic output (superlinear, contested), infrastructure cost (sublinear, more robust), negative externalities (crime and disease are also superlinear)
+  (Bettencourt et al., 2007; Batty, 2008).
+- Do not use specific exponents for calculation; give both sides (Bettencourt, 2021; Arcaute et al., 2015).
+- "Whether to limit" is a value judgment: the literature can only show the trade-off between agglomeration benefits and diseconomies (Ahlfeldt & Pietrostefani, 2019), and whether the cost
+  of restriction shows up as house prices or population (Glaeser & Gottlieb, 2009).
+- For the economic value and hidden costs of density see `urban-economics.md`; for the environmental side see `environment-climate-sustainability.md`.
 
-**用户要做街道网络 / 形态分析**
-- 用"本体法"（街道段为节点、交叉口为边）算中心性，再与流量对照；中心性高的街道是少数 (Porta et al., 2006)。
-- 把行人流量回归到网络构形（整合度、选择度）上，作为"自然运动"的基线，再看用地的局部调节 (Hillier et al., 1993)。
-- 跨城市比较密度或规模时，先声明边界定义并做敏感性 (Arcaute et al., 2015; Batty, 2008)。
-- 【经验】中心性不等于流量：报告时要说明你的城市里两者关系如何，不要把介数当车流。
-- 好空间的具体要素见 `urban-design-public-space.md`。
+**The user wants to do street network / morphological analysis**
+- Use the "dual approach" (street segments as nodes, intersections as edges) to compute centrality, then compare with flow; the high-centrality streets are few (Porta et al., 2006).
+- Regress pedestrian flow on network configuration (integration, choice) as the "natural movement" baseline, then look at local modulation by land use (Hillier et al., 1993).
+- When comparing density or size across cities, declare the boundary definition and run sensitivity checks (Arcaute et al., 2015; Batty, 2008).
+- [Experience] Centrality is not flow: when reporting, explain how the two relate in your city; do not treat betweenness as traffic.
+- For the concrete ingredients of good space see `urban-design-public-space.md`.
 
-**用户有手机 / 人流数据想找规律**
-- 先描述样本：国家、时间跨度、定位方式；结论只写到样本覆盖的人群 (González et al., 2008)。
-- 个体层面先提取少数常用地点与往返模式，再谈群体规律 (González et al., 2008)。
-- 报分布不报均值：移动距离重尾 (González et al., 2008)。
-- 预期定在"群体规律可预测"，不承诺个体位置预测 (González et al., 2008)。
-- 地点间流量模型（重力 / 辐射）的文献不在本表；数据偏差与伦理见 `urban-data-methods.md`。
+**The user has mobile phone / mobility data and wants to find regularities**
+- Describe the sample first: country, time span, positioning method; limit conclusions to the population the sample covers (González et al., 2008).
+- At the individual level, first extract a few frequent places and recurring trips, then talk about group regularities (González et al., 2008).
+- Report distributions, not means: travel distance is heavy-tailed (González et al., 2008).
+- Set expectations at "group regularities are predictable"; do not promise individual location prediction (González et al., 2008).
+- Literature on inter-place flow models (gravity / radiation) is not in this table; for data bias and ethics see `urban-data-methods.md`.
 
-**用户要做模拟（元胞自动机 / 多主体 / Schelling 类）**
-- 先写清要检验的机制，再选工具：空间扩散用元胞自动机，异质个体与交互用多主体模型 (Batty, 2013b)。
-- 规则尽量少：Schelling (1971) 用极简规则说明了一个大问题——规则越多，结果越难解释。
-- 报告多情景与敏感性，把模型当实验室而非预言机 (Batty, 2013b)【经验】。
-- 结果要和规模—密度等宏观规律对照 (Batty, 2008)，对不上就说明规则漏了东西【经验】。
-- 校验、数据与可操作性的评估框架见 `urban-data-methods.md` (Wegener, 1994)。
+**The user wants to build a simulation (cellular automata / agent-based / Schelling-type)**
+- Write down the mechanism to be tested first, then choose the tool: cellular automata for spatial diffusion, agent-based models for heterogeneous individuals and interaction (Batty, 2013b).
+- Keep the rules few: Schelling (1971) used minimal rules to illuminate a big question—the more rules, the harder the result is to interpret.
+- Report multiple scenarios and sensitivity, and treat the model as a laboratory rather than an oracle (Batty, 2013b) [Experience].
+- Compare results against macro regularities such as size–density (Batty, 2008); if they do not match, the rules are missing something [Experience].
+- For validation, data, and operability evaluation frameworks see `urban-data-methods.md` (Wegener, 1994).
 
-**用户做跨城市比较**
-- 边界、指标定义、年份口径三件事先统一，再比任何数 (Arcaute et al., 2015)。
-- 【经验】用都市区或连片建成区而不是行政区来做经济或标度比较；行政区里含大量乡村土地。
-- 结果对边界敏感就如实报告——这本身是发现 (Arcaute et al., 2015)。
+**The user is doing a cross-city comparison**
+- Harmonize three things first—boundary, indicator definition, and reference year—before comparing any number (Arcaute et al., 2015).
+- [Experience] Use metropolitan areas or contiguous built-up areas rather than administrative units for economic or scaling comparisons; administrative units contain a lot of rural land.
+- If results are sensitive to boundaries, report that honestly—it is a finding in itself (Arcaute et al., 2015).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common claim | How the discipline sees it | Evidence |
 |---|---|---|
-| 城市可以按蓝图规划出来 | 城市是有序复杂系统，形态自下而上涌现；规划是干预 | (Jacobs, 1961; Batty, 2013b; Alexander, 1965) |
-| 大城市摊得越大越稀 | 面积增长慢于人口，城市越大越密 | (Batty, 2008; Bettencourt et al., 2007) |
-| 标度律证明城市越大越好 | 犯罪、疾病等负面指标同样超线性；证据是相关性 | (Bettencourt et al., 2007) |
-| 标度指数是普适常数，可以拿来预测 | 指数随边界定义与相关结构大幅波动，普适性未证实 | (Arcaute et al., 2015; Batty, 2008) |
-| 行政区就是城市的自然统计单元 | 边界定义决定结论；要报告多种边界下的结果 | (Arcaute et al., 2015) |
-| 街道网络只是地图上的线 | 网络构形本身生成行人流的分布 | (Hillier et al., 1993; Porta et al., 2006) |
-| 人的流动是随机的 | 个体移动高度规律，围绕少数地点往返 | (González et al., 2008) |
-| 手机数据能预测每个人明天在哪 | 结论是群体统计规律，不是个体位置预测 | (González et al., 2008) |
-| 隔离严重说明居民偏见强烈 | 温和的同类偏好就能涌现出极端格局，不能从格局反推动机 | (Schelling, 1971) |
-| 模型越复杂越可信 | 说明性模型的价值在机制与情景，不在预测精度 | (Batty, 2013b; Schelling, 1971) |
-| 功能分区让城市更清晰 | 自然城市是重叠的半格，树形思维丢掉交叠的多样性 | (Alexander, 1965; Jacobs, 1961) |
+| The city can be planned from a blueprint | The city is an organized complex system; form emerges from the bottom up; planning is intervention | (Jacobs, 1961; Batty, 2013b; Alexander, 1965) |
+| Big cities spread out and become sparser | Area grows more slowly than population; bigger cities are denser | (Batty, 2008; Bettencourt et al., 2007) |
+| Scaling laws prove bigger cities are better | Negative indicators such as crime and disease are also superlinear; the evidence is correlational | (Bettencourt et al., 2007) |
+| Scaling exponents are universal constants that can be used for prediction | Exponents fluctuate widely with boundary definition and correlation structure; universality is unconfirmed | (Arcaute et al., 2015; Batty, 2008) |
+| The administrative unit is the natural statistical unit of a city | Boundary definition determines the conclusion; report results under multiple boundaries | (Arcaute et al., 2015) |
+| A street network is just lines on a map | Network configuration itself generates the distribution of pedestrian flow | (Hillier et al., 1993; Porta et al., 2006) |
+| Human mobility is random | Individual mobility is highly regular, shuttling among a few places | (González et al., 2008) |
+| Mobile phone data can predict where each person will be tomorrow | The conclusions are group statistical regularities, not individual location predictions | (González et al., 2008) |
+| Severe segregation means residents are strongly prejudiced | Mild same-group preferences can emerge as extreme patterns; motives cannot be inferred from the pattern | (Schelling, 1971) |
+| The more complex the model, the more credible | The value of illustrative models lies in mechanism and scenario, not prediction accuracy | (Batty, 2013b; Schelling, 1971) |
+| Functional zoning makes the city clearer | Naturally grown cities are overlapping semi-lattices; tree thinking loses the overlapping diversity | (Alexander, 1965; Jacobs, 1961) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **标度律之争**（两派）：Bettencourt et al. (2007) 与 Bettencourt (2013, 2021) 代表的标度学派认为超线性与
-  亚线性指数稳健、有理论解释；Arcaute et al. (2015) 认为指数是边界定义与相关结构的产物，普适性未证实。
-  引用时给定性方向、不给具体指数。
-- **构形与用地谁主导行人流**（有争议）：Hillier et al. (1993) 认为网络构形主导、用地只在局部调节；Porta et al.
-  (2006) 提醒中心性与实际流量的关系因城市而异。【经验】别把一个城市的构形—流量系数搬到另一个城市。
-- **"可预测"的含义**（开放问题）：González et al. (2008) 的可预测是个体规律性的统计描述，不是具体位置的预测
-  精度；对其他国家、其他传感器是否成立未定。
-- **分形与形态**：幂律的规模—密度关系是分形思维在城市里的表现 (Batty, 2008, 2013b)；专门的分形城市文献不在
-  本表，需要时另核，不要凭记忆引用。
-- **因果**（方法前沿）：标度关系都是截面相关 (Batty, 2008)；把标度当因果定律、拿指数做规划预测是误用。
-- **"城市该多大"**（价值判断）：文献只能给出集聚收益与不经济之间的权衡 (Ahlfeldt & Pietrostefani, 2019;
-  Bettencourt et al., 2007)，以及限制的代价会落在房价还是人口上 (Glaeser & Gottlieb, 2009)；往哪边走是价值问题。
+- **The scaling debate** (two camps): the scaling school represented by Bettencourt et al. (2007) and Bettencourt (2013, 2021) holds that superlinear and
+  sublinear exponents are robust and have a theoretical explanation; Arcaute et al. (2015) hold that exponents are artifacts of boundary definition and correlation structure, and that
+  universality is unconfirmed. When citing, give the qualitative direction, not specific exponents.
+- **Configuration vs. land use in driving pedestrian flow** (contested): Hillier et al. (1993) hold that network configuration dominates and land use only modulates locally; Porta et al.
+  (2006) warn that the relation between centrality and actual flow varies by city. [Experience] Don't transfer a configuration–flow coefficient from one city to another.
+- **What "predictable" means** (open question): the predictability in González et al. (2008) is a statistical description of individual regularity, not the accuracy
+  of predicting a specific location; whether it holds in other countries and with other sensors is undetermined.
+- **Fractals and form**: the power-law size–density relation is fractal thinking expressed in cities (Batty, 2008, 2013b); the specialized fractal city literature is not in
+  this table—verify separately when needed, and do not cite from memory.
+- **Causality** (methodological frontier): scaling relations are all cross-sectional correlations (Batty, 2008); treating scaling as a causal law and using exponents for planning forecasts is a misuse.
+- **"How big should a city be"** (value judgment): the literature can only give the trade-off between agglomeration benefits and diseconomies (Ahlfeldt & Pietrostefani, 2019;
+  Bettencourt et al., 2007), and whether the cost of restriction falls on house prices or population (Glaeser & Gottlieb, 2009); which way to go is a question of values.
 
-## 引用边界
+## Citation boundaries
 
-- Bettencourt et al. (2007)：相关性证据，个别指数的稳健性有争议；不能拿它证明城市越大越好。
-- Bettencourt (2013)：理论模型，预测以理想化条件为前提，不是新的实证证据；要点据通识，未核全文。
-- Bettencourt (2021)：教科书式综合，以标度范式为主线，对制度、历史的解释着墨少；要点据通识，未核全文。
-- Arcaute et al. (2015)：单一国别（英格兰和威尔士）；不能据此否定所有标度发现，但说明具体指数不宜直接引用。
-- Batty (2008)：截面数据的空间标度关系，不是因果识别。Batty (2013b)：范式性专著，多数模型是说明性的。
-- González et al. (2008)：单一国家、有限时间跨度的手机样本；群体统计规律，不等于个体位置预测；要点据通识。
-- Porta et al. (2006)：方法性文章；中心性指标与实际流量的关系因城市而异。
-- Hillier et al. (1993)：伦敦四个城区的观察性研究，不是因果识别；要点据通识。Hillier & Hanson (1984)：理论与
-  方法著作，空间句法指标与社会结果的关系在不同文化中强度不同。
-- Schelling (1971)：抽象模型，说明机制而非预测具体城市。Krugman (1991)：两区域理论模型。
-- Alexander (1965)：概念性论证，对城市案例的解读是定性的。Jacobs (1961)：观察与论说，密度门槛等数字缺乏严格依据。
-- Lowry (1964)：1960 年代的概念模型，作为建模传统的源头引用，不作为现实的描述；要点据通识。
+- Bettencourt et al. (2007): correlational evidence; the robustness of individual exponents is contested; cannot be used to show that bigger cities are better.
+- Bettencourt (2013): a theoretical model whose predictions rest on idealized conditions, not new empirical evidence; key points from general knowledge, full text not checked.
+- Bettencourt (2021): a textbook-style synthesis organized around the scaling paradigm, with little on institutional and historical explanation; key points from general knowledge, full text not checked.
+- Arcaute et al. (2015): a single country (England and Wales); this cannot refute all scaling findings, but it shows specific exponents should not be cited directly.
+- Batty (2008): spatial scaling relations in cross-sectional data, not causal identification. Batty (2013b): a paradigmatic monograph; most models are illustrative.
+- González et al. (2008): a mobile phone sample from a single country over a limited time span; group statistical regularities, not individual location prediction; key points from general knowledge.
+- Porta et al. (2006): a methodological article; the relation between centrality measures and actual flow varies by city.
+- Hillier et al. (1993): an observational study of four London districts, not causal identification; key points from general knowledge. Hillier & Hanson (1984): a theoretical and
+  methodological work; the relation between space syntax measures and social outcomes differs in strength across cultures.
+- Schelling (1971): an abstract model illustrating a mechanism rather than predicting specific cities. Krugman (1991): a two-region theoretical model.
+- Alexander (1965): a conceptual argument; the reading of city cases is qualitative. Jacobs (1961): observation and argument; numbers such as density thresholds lack rigorous basis.
+- Lowry (1964): a 1960s conceptual model, cited as the source of a modeling tradition, not as a description of reality; key points from general knowledge.

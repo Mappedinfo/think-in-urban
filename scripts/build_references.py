@@ -54,9 +54,13 @@ MAILTO = "think-skills@example.com"
 UA = f"think-skills-reference-builder/1.0 (mailto:{MAILTO})"
 SKILL_DIR = Path(__file__).resolve().parents[1]
 REF_DIR = SKILL_DIR / "references"
+ZH_DIR = SKILL_DIR / "zh"
+ZH_REF_DIR = ZH_DIR / "references"
 SOURCES = REF_DIR / "sources.json"
 REFERENCES = REF_DIR / "references.md"
 NOTES = REF_DIR / "source-notes.md"
+ZH_REFERENCES = ZH_REF_DIR / "references.md"
+ZH_NOTES = ZH_REF_DIR / "source-notes.md"
 GENERATED = {"references.md", "source-notes.md"}
 
 
@@ -349,13 +353,18 @@ def pages(page):
     return re.sub(r"(?<=\d)-(?=\d)", "–", page or "")
 
 
-def short_cite(e):
-    """正文短引用的第一作者姓（或机构缩写）。"""
-    a = (e.get("override", {}).get("authors") or (e.get("meta") or e.get("manual") or {}).get("authors") or [{}])[0]
-    return e.get("cite_as") or smart_case(a.get("family") or "") or a.get("name") or "?"
+def short_cite(e, lang="zh"):
+    """正文短引用的第一作者姓（或机构缩写）。英文版优先用 cite_as_en。"""
+    ca = (e.get("cite_as_en") if lang == "en" else None) or e.get("cite_as")
+    if ca:
+        return ca
+    a = (entry_authors(e, lang) or [{}])[0]
+    return smart_case(a.get("family") or "") or a.get("name") or "?"
 
 
-def entry_authors(e):
+def entry_authors(e, lang="zh"):
+    if lang == "en" and e.get("authors_en"):
+        return e["authors_en"]
     return e.get("override", {}).get("authors") or (e.get("meta") or e.get("manual") or {}).get("authors") or []
 
 
@@ -363,21 +372,32 @@ def entry_year(e):
     return e.get("override", {}).get("year") or (e.get("meta") or e.get("manual") or {}).get("year")
 
 
-def entry_title(e):
+def entry_title(e, lang="zh"):
+    if lang == "en" and e.get("title_en"):
+        return e["title_en"]
     return e.get("override", {}).get("title") or (e.get("meta") or e.get("manual") or {}).get("title") or ""
+
+
+def entry_container(e, lang="zh", o=None, m=None):
+    if lang == "en" and e.get("container_en"):
+        return e["container_en"]
+    o = o if o is not None else (e.get("override") or {})
+    m = m if m is not None else (e.get("meta") or e.get("manual") or {})
+    return o.get("container") or m.get("container") or ""
 
 
 def fold(s):
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn").lower()
 
 
-def sort_key(e):
+def sort_key(e, lang="zh"):
     """APA 排序：按第一作者的完整姓名（不是机构缩写——WCED 要排在 World Commission 的位置）。"""
-    a0 = entry_authors(e)[0] if entry_authors(e) else {}
+    au = entry_authors(e, lang)
+    a0 = au[0] if au else {}
     fam = fold(a0.get("family") or a0.get("name") or "")
-    n = len(entry_authors(e))
-    others = [fold(a.get("family") or a.get("name") or "") for a in entry_authors(e)[1:]]
-    return (fam, 0 if n <= 1 else 1, others, entry_year(e) or 0, fold(entry_title(e)))
+    n = len(au)
+    others = [fold(a.get("family") or a.get("name") or "") for a in au[1:]]
+    return (fam, 0 if n <= 1 else 1, others, entry_year(e) or 0, fold(entry_title(e, lang)))
 
 
 MONTHS = "January February March April May June July August September October November December".split()
@@ -440,15 +460,19 @@ def ital(title):
     return f"*{t}*."
 
 
-def ref_line(e):
-    """一条 APA 第 7 版参考文献。"""
+def ref_line(e, lang="zh"):
+    """一条 APA 第 7 版参考文献。lang='en' 时优先用 *_en 字段。"""
     o, m = e.get("override") or {}, e.get("meta") or e.get("manual") or {}
     t, Y = o.get("type", m.get("type")), e["year_label"]
-    A = author_list(entry_authors(e))
-    T = o.get("title") or sentence_case(m.get("title") or "")
-    if e.get("cite_as") and A and entry_authors(e) and entry_authors(e)[0].get("name"):
-        A = f"{entry_authors(e)[0]['name']} [{e['cite_as']}]"
-    J, V, I, P = (o.get("container") or m.get("container") or ""), (o.get("volume") or m.get("volume") or ""), (o.get("issue") or m.get("issue") or ""), pages(o.get("page") or m.get("page"))
+    A = author_list(entry_authors(e, lang))
+    if lang == "en" and e.get("title_en"):
+        T = e["title_en"]
+    else:
+        T = o.get("title") or sentence_case(m.get("title") or "")
+    ca_show = (e.get("cite_as_en") if lang == "en" else None) or e.get("cite_as")
+    if ca_show and A and entry_authors(e, lang) and entry_authors(e, lang)[0].get("name") and ca_show != entry_authors(e, lang)[0].get("name"):
+        A = f"{entry_authors(e, lang)[0]['name']} [{ca_show}]"
+    J, V, I, P = entry_container(e, lang, o, m), (o.get("volume") or m.get("volume") or ""), (o.get("issue") or m.get("issue") or ""), pages(o.get("page") or m.get("page"))
     pub, doi = o.get("publisher") or m.get("publisher") or "", m.get("doi") or ""
     url = o.get("url") or m.get("url") or (f"https://doi.org/{doi}" if doi else "")
     ed = str(o.get("edition", m.get("edition")) or "").split(".")[0]
@@ -491,7 +515,7 @@ def ref_line(e):
         ax = f" (arXiv:{m['arxiv']})" if m.get("arxiv") else ""
         return tidy(f"{head_a} {ital(T).rstrip('.')}{ax}. {pub}. {url}")
     if t == "web":
-        site = o.get("container") or m.get("container") or ""
+        site = entry_container(e, lang, o, m)
         return tidy(f"{head_a} {ital(T)}" + (f" {site}." if site else "") + f" {url}")
     return tidy(f"{head_a} {ital(T)} {pub}. {url}")
 
@@ -517,7 +541,8 @@ def upsert(data, entry):
     """按 id 去重：已存在则替换，保留旧的 note/caveat（除非新传入）。"""
     old = next((x for x in data["sources"] if x["id"] == entry["id"]), None)
     if old:
-        for k in ("note", "caveat", "cite_as", "override"):
+        for k in ("note", "caveat", "cite_as", "override",
+                  "note_en", "caveat_en", "cite_as_en", "title_en", "authors_en", "container_en"):
             if k not in entry and k in old:
                 entry[k] = old[k]
         data["sources"][data["sources"].index(old)] = entry
@@ -526,15 +551,15 @@ def upsert(data, entry):
     return old is not None
 
 
-def cite_form(e):
+def cite_form(e, lang="zh"):
     """正文里该怎么写这篇的作者：'Batty' / 'Batty & Xie' / 'Batty et al.'（APA：三位及以上一律 et al.）。"""
-    n = len(entry_authors(e))
+    n = len(entry_authors(e, lang))
     if n >= 3:
-        return f"{short_cite(e)} et al."
+        return f"{short_cite(e, lang)} et al."
     if n == 2:
-        second = entry_authors(e)[1]
-        return f"{short_cite(e)} & {smart_case(second.get('family') or '') or second.get('name') or '?'}"
-    return short_cite(e)
+        second = entry_authors(e, lang)[1]
+        return f"{short_cite(e, lang)} & {smart_case(second.get('family') or '') or second.get('name') or '?'}"
+    return short_cite(e, lang)
 
 
 def cmd_list(args):
@@ -552,43 +577,78 @@ def cmd_list(args):
 
 
 def build_outputs(data):
-    es = sorted(entries(data), key=sort_key)
-    assign_suffixes(es)
-    refs = ["# 参考文献（APA 第 7 版）", "",
-            "> 本文件由 `scripts/build_references.py build` 从 `sources.json` 生成，请勿手改——增删文献改 `sources.json` 后重新 build。",
-            "> 每条的作者、年份、卷期页与 DOI 取自 Crossref / DataCite 的注册记录；HTML 注释里是 DOI 或手工条目编号。",
-            f"> 共 {len(es)} 条。", ""]
-    for e in es:
-        refs.append(ref_line(e))
-        refs.append(f"<!-- {e['id']} -->")
-        refs.append("")
-    notes = ["# 文献要点卡", "",
-             "> 由 `scripts/build_references.py build` 从 `sources.json` 生成，请勿手改（要点写在 `sources.json` 的 note / caveat 字段）。",
-             "> 每条 = 正文该写的短引用 → 这篇文献说了什么（转述）→ 引用边界。引用前先读这里：不确定一篇文献说了什么，就不要替它说更多。",
-             "> 要点是转述，不是摘录；不要把原文段落复制进 skill（版权）。", ""]
-    by_theme = {}
-    for e in es:
-        by_theme.setdefault(e.get("theme") or "未分组", []).append(e)
-    for theme, group in by_theme.items():
-        notes.append(f"## {theme}")
-        notes.append("")
-        for e in group:
-            line = f"- **{cite_form(e)} ({e['cite_year']})** {entry_title(e)}."
-            if e.get("note"):
-                line += f" {e['note']}"
-            if e.get("caveat"):
-                line += f" *边界*：{e['caveat']}"
-            notes.append(line)
-        notes.append("")
-    return "\n".join(refs) + "\n", "\n".join(notes) + "\n"
+    base = sorted(entries(data), key=lambda e: sort_key(e, "zh"))
+    assign_suffixes(base)
+
+    def refs_for(lang):
+        es = sorted(base, key=lambda e: sort_key(e, lang))
+        if lang == "en":
+            out = ["# References (APA 7th edition)", "",
+                   "> Generated by `scripts/build_references.py build` from `sources.json`; do not edit by hand.",
+                   "> Authors, years, volumes, pages and DOIs come from Crossref / DataCite registry records; HTML comments hold the DOI or manual-entry id.",
+                   f"> {len(es)} entries.", ""]
+        else:
+            out = ["# 参考文献（APA 第 7 版）", "",
+                   "> 本文件由 `scripts/build_references.py build` 从 `sources.json` 生成，请勿手改——增删文献改 `sources.json` 后重新 build。",
+                   "> 每条的作者、年份、卷期页与 DOI 取自 Crossref / DataCite 的注册记录；HTML 注释里是 DOI 或手工条目编号。",
+                   f"> 共 {len(es)} 条。", ""]
+        for e in es:
+            out.append(ref_line(e, lang))
+            out.append(f"<!-- {e['id']} -->")
+            out.append("")
+        return "\n".join(out) + "\n"
+
+    def notes_for(lang):
+        es = base
+        if lang == "en":
+            out = ["# Source notes", "",
+                   "> Generated by `scripts/build_references.py build` from `sources.json`; do not edit by hand (notes live in note_en / caveat_en).",
+                   "> Each line = in-text short citation → what the work argues (paraphrase) → citation boundary. Read this before citing; do not claim more than the work says.",
+                   "> Notes are paraphrases, not excerpts; do not copy original passages into the skill (copyright).", ""]
+            themes_en = data.get("themes_en") or {}
+        else:
+            out = ["# 文献要点卡", "",
+                   "> 由 `scripts/build_references.py build` 从 `sources.json` 生成，请勿手改（要点写在 `sources.json` 的 note / caveat 字段）。",
+                   "> 每条 = 正文该写的短引用 → 这篇文献说了什么（转述）→ 引用边界。引用前先读这里：不确定一篇文献说了什么，就不要替它说更多。",
+                   "> 要点是转述，不是摘录；不要把原文段落复制进 skill（版权）。", ""]
+            themes_en = {}
+        by_theme = {}
+        for e in es:
+            by_theme.setdefault(e.get("theme") or ("Ungrouped" if lang == "en" else "未分组"), []).append(e)
+        for theme, group in by_theme.items():
+            heading = themes_en.get(theme, theme) if lang == "en" else theme
+            out.append(f"## {heading}")
+            out.append("")
+            for e in group:
+                title = entry_title(e, lang)
+                if lang == "en":
+                    line = f"- **{cite_form(e, 'en')} ({e['cite_year']})** {title}."
+                    if e.get("note_en"):
+                        line += f" {e['note_en']}"
+                    if e.get("caveat_en"):
+                        line += f" *Caveat*: {e['caveat_en']}"
+                else:
+                    line = f"- **{cite_form(e)} ({e['cite_year']})** {title}."
+                    if e.get("note"):
+                        line += f" {e['note']}"
+                    if e.get("caveat"):
+                        line += f" *边界*：{e['caveat']}"
+                out.append(line)
+            out.append("")
+        return "\n".join(out) + "\n"
+
+    return refs_for("en"), notes_for("en"), refs_for("zh"), notes_for("zh")
 
 
 def cmd_build(args):
     data = load()
-    refs, notes = build_outputs(data)
+    refs_en, notes_en, refs_zh, notes_zh = build_outputs(data)
     REF_DIR.mkdir(parents=True, exist_ok=True)
-    REFERENCES.write_text(refs, encoding="utf-8", newline="\n")
-    NOTES.write_text(notes, encoding="utf-8", newline="\n")
+    ZH_REF_DIR.mkdir(parents=True, exist_ok=True)
+    REFERENCES.write_text(refs_en, encoding="utf-8", newline="\n")
+    NOTES.write_text(notes_en, encoding="utf-8", newline="\n")
+    ZH_REFERENCES.write_text(refs_zh, encoding="utf-8", newline="\n")
+    ZH_NOTES.write_text(notes_zh, encoding="utf-8", newline="\n")
     es = sorted(entries(data), key=sort_key)
     assign_suffixes(es)
     for e in es:
@@ -597,7 +657,10 @@ def cmd_build(args):
     suffixed = [e for e in es if e["cite_year"] != str(entry_year(e))]
     if suffixed:
         print("同年份后缀（正文引用要带上）：" + "；".join(f"{cite_form(e)} {e['cite_year']}" for e in suffixed))
-    print(f"已生成 references.md（{len(es)} 条）与 source-notes.md。")
+    miss_en = [e for e in es if not e.get("note_en") or (e.get("caveat") and not e.get("caveat_en"))]
+    if miss_en:
+        print(f"! 英文要点/边界缺失 {len(miss_en)} 条（sources.json 的 note_en / caveat_en）。")
+    print(f"已生成 references.md / source-notes.md（英文）与 zh/references/（中文）（{len(es)} 条）。")
 
 
 # ---------------------------------------------------------------- 查找与加入
@@ -916,30 +979,35 @@ def classify(s):
     return "single", s.strip()
 
 
-def check_form(mode, e, second):
-    if e.get("cite_as"):
+def check_form(mode, e, second, lang="zh"):
+    ca = (e.get("cite_as_en") if lang == "en" else None) or e.get("cite_as")
+    if ca:
         return None
-    n = len(entry_authors(e))
+    authors = entry_authors(e, lang)
+    n = len(authors)
     y = e["cite_year"]
     if mode == "etal":
-        return None if n >= 3 else (f"两位作者要写全：{short_cite(e)} & {entry_authors(e)[1].get('family')}, {y}" if n == 2 else "单一作者不要用 et al.")
+        return None if n >= 3 else (f"两位作者要写全：{short_cite(e, lang)} & {authors[1].get('family')}, {y}" if n == 2 else "单一作者不要用 et al.")
     if mode == "duo":
         if n != 2:
             return f"作者数为 {n}：两位用 &，三位及以上用 et al."
-        return None if fold(second) == fold(entry_authors(e)[1].get("family") or "") else f"第二作者应为 {entry_authors(e)[1].get('family')}"
+        return None if fold(second) == fold(authors[1].get("family") or "") else f"第二作者应为 {authors[1].get('family')}"
     if n == 2:
-        return f"两位作者要写全：{short_cite(e)} & {entry_authors(e)[1].get('family')}, {y}"
+        return f"两位作者要写全：{short_cite(e, lang)} & {authors[1].get('family')}, {y}"
     if n >= 3:
-        return f"三位及以上要用 et al.：{short_cite(e)} et al., {y}"
+        return f"三位及以上要用 et al.：{short_cite(e, lang)} et al., {y}"
     return None
 
 
-def scan_file(path, index):
+def scan_file(path, index, lang="zh"):
     """返回 (错误, 警告, 引用到的 id 集合)。全角括号先换成半角，中文的"等 / 和 / 与"按 et al. / & 处理。"""
     errors, warnings, used = [], [], set()
     raw = path.read_text(encoding="utf-8")
     text = raw.replace("（", "(").replace("）", ")").replace("；", ";")
     line_of = lambda pos: text.count("\n", 0, pos) + 1
+
+    def cite_as_of(c):
+        return (c.get("cite_as_en") if lang == "en" else None) or c.get("cite_as")
 
     def resolve(authors, years, pos, shown):
         mode, second = classify(authors)
@@ -954,14 +1022,14 @@ def scan_file(path, index):
             # 先按引用形态选匹配的那一篇（et al. 要 3+ 作者；duo 要 2 位且第二作者同姓；single 要 1 位）。
             e = None
             for c in cands:
-                n = len(entry_authors(c))
-                if c.get("cite_as"):
+                n = len(entry_authors(c, lang))
+                if cite_as_of(c):
                     e = c
                     break
                 if mode == "etal" and n >= 3:
                     e = c
                     break
-                if mode == "duo" and n == 2 and fold(second or "") == fold(entry_authors(c)[1].get("family") or entry_authors(c)[1].get("name") or ""):
+                if mode == "duo" and n == 2 and fold(second or "") == fold(entry_authors(c, lang)[1].get("family") or entry_authors(c, lang)[1].get("name") or ""):
                     e = c
                     break
                 if mode == "single" and n <= 1:
@@ -969,9 +1037,9 @@ def scan_file(path, index):
                     break
             if e is None:
                 shape = {"etal": lambda n: n >= 3, "duo": lambda n: n == 2, "single": lambda n: n <= 1}[mode]
-                e = next((c for c in cands if shape(len(entry_authors(c)))), cands[0])
+                e = next((c for c in cands if shape(len(entry_authors(c, lang)))), cands[0])
             used.add(e["id"])
-            msg = check_form(mode, e, second)
+            msg = check_form(mode, e, second, lang)
             if msg:
                 warnings.append((line_of(pos), shown, msg))
 
@@ -990,7 +1058,7 @@ def scan_file(path, index):
         for e in cands:
             if e["id"] in used:
                 continue
-            ca = e.get("cite_as") or short_cite(e)
+            ca = cite_as_of(e) or short_cite(e, lang)
             if not ca or ca == "?":
                 continue
             y = re.escape(str(e["cite_year"]))
@@ -1024,21 +1092,30 @@ def cmd_check(args):
     data = load()
     es = sorted(entries(data), key=sort_key)
     assign_suffixes(es)
-    index = {}
-    for e in es:
-        index.setdefault((fold(short_cite(e)), e["cite_year"]), []).append(e)
     ids = {e["id"] for e in es}
-    files = [SKILL_DIR / "SKILL.md"] + sorted(p for p in REF_DIR.glob("*.md") if p.name not in GENERATED)
-    all_errors, all_warnings, used = [], [], set()
-    for f in files:
-        if not f.exists():
-            continue
-        errs, warns, used_here = scan_file(f, index)
-        rel = f.relative_to(SKILL_DIR).as_posix()
-        all_errors += [(rel,) + x for x in errs]
-        all_warnings += [(rel,) + x for x in warns]
-        used |= used_here
-    print(f"检查了 {len(files)} 个文件，文献表 {len(es)} 条，正文引用到 {len(used & ids)} 条。")
+
+    def index_for(lang):
+        idx = {}
+        for e in es:
+            idx.setdefault((fold(short_cite(e, lang)), e["cite_year"]), []).append(e)
+        return idx
+
+    en_files = [SKILL_DIR / "SKILL.md"] + sorted(p for p in REF_DIR.glob("*.md") if p.name not in GENERATED)
+    zh_files = ([ZH_DIR / "SKILL.md"] + sorted(p for p in ZH_REF_DIR.glob("*.md") if p.name not in GENERATED)) if (ZH_DIR / "SKILL.md").exists() else []
+    all_errors, all_warnings = [], []
+    used_by = {"en": set(), "zh": set()}
+    for lang, files in (("en", en_files), ("zh", zh_files)):
+        index = index_for(lang)
+        for f in files:
+            if not f.exists():
+                continue
+            errs, warns, used_here = scan_file(f, index, lang)
+            rel = f.relative_to(SKILL_DIR).as_posix()
+            all_errors += [(rel,) + x for x in errs]
+            all_warnings += [(rel,) + x for x in warns]
+            used_by[lang] |= used_here
+    print(f"检查了 {len(en_files)} 个英文文件 + {len(zh_files)} 个中文文件，文献表 {len(es)} 条，"
+          f"英文正文引用到 {len(used_by['en'] & ids)} 条，中文正文引用到 {len(used_by['zh'] & ids)} 条。")
     if all_errors:
         print(f"\n未落实的引用 {len(all_errors)} 处（文献表里没有——要么改用表里的文献，要么用 search/add 核实后加入）：")
         for rel, line, shown, msg in sorted(all_errors):
@@ -1047,16 +1124,28 @@ def cmd_check(args):
         print(f"\n写法提醒 {len(all_warnings)} 处：")
         for rel, line, shown, msg in sorted(all_warnings):
             print(f"  {rel}:{line}  {shown}\n      {msg}")
-    unused = [e for e in es if e["id"] not in used]
+    unused = [e for e in es if e["id"] not in (used_by["en"] | used_by["zh"])]
     if unused:
-        print(f"\n未被正文引用的文献 {len(unused)} 条（留作延伸阅读也可以；不想留就 remove）：")
+        print(f"\n未被任何语言正文引用的文献 {len(unused)} 条（留作延伸阅读也可以；不想留就 remove）：")
         for e in unused:
             print(f"  {cite_form(e)} ({e['cite_year']})  {entry_title(e)[:70]}")
+    if zh_files and (used_by["en"] & ids) != ids:
+        miss_en = [e for e in es if e["id"] not in used_by["en"]]
+        print(f"\n英文正文未引用的文献 {len(miss_en)} 条（英文版要完整需在英文正文中引用）：")
+        for e in miss_en[:30]:
+            print(f"  {cite_form(e, 'en')} ({e['cite_year']})  {entry_title(e, 'en')[:70]}")
+    miss_txt = [e for e in es if not e.get("note_en") or (e.get("caveat") and not e.get("caveat_en"))]
+    if miss_txt:
+        print(f"\n英文要点/边界缺失 {len(miss_txt)} 条（sources.json 的 note_en / caveat_en）。")
     if REFERENCES.exists() and NOTES.exists():
-        refs, notes = build_outputs(data)
-        if refs != REFERENCES.read_text(encoding="utf-8") or notes != NOTES.read_text(encoding="utf-8"):
-            all_warnings.append(("", 0, "references.md / source-notes.md", "与 sources.json 不一致，重新运行 build"))
-            print("\n! references.md / source-notes.md 与 sources.json 不一致——重新运行 build。")
+        refs_en, notes_en, refs_zh, notes_zh = build_outputs(data)
+        stale = []
+        for path, want in ((REFERENCES, refs_en), (NOTES, notes_en), (ZH_REFERENCES, refs_zh), (ZH_NOTES, notes_zh)):
+            if not path.exists() or path.read_text(encoding="utf-8") != want:
+                stale.append(path.relative_to(SKILL_DIR).as_posix())
+        if stale:
+            all_warnings.append(("", 0, ", ".join(stale), "与 sources.json 不一致，重新运行 build"))
+            print(f"\n! 生成文件与 sources.json 不一致（{', '.join(stale)}）——重新运行 build。")
     if args.online:
         bad = []
         for e in es:
@@ -1081,6 +1170,31 @@ def cmd_check(args):
             for i, code, msg in bad:
                 print(f"  {i}  {code}  {msg}")
     sys.exit(1 if all_errors else 0)
+
+
+def cmd_i18n_import(args):
+    """导入英文要点/边界/英文元数据：JSON {themes_en:{…}, entries:{id:{note_en,caveat_en,…}}}。"""
+    data = load()
+    payload = json.loads(Path(args.file).read_text(encoding="utf-8"))
+    themes = payload.get("themes_en") or payload.get("themes") or {}
+    if themes:
+        data.setdefault("themes_en", {}).update(themes)
+    trs = payload.get("entries") or {}
+    by_id = {e["id"]: e for e in entries(data)}
+    unknown, updated = [], 0
+    for eid, tr in trs.items():
+        e = by_id.get(eid)
+        if not e:
+            unknown.append(eid)
+            continue
+        for k in ("note_en", "caveat_en", "cite_as_en", "title_en", "authors_en", "container_en"):
+            if k in tr and tr[k] is not None:
+                e[k] = tr[k]
+        updated += 1
+    save(data)
+    print(f"i18n-import：更新 {updated} 条，themes {len(themes)}，未知 id {len(unknown)}")
+    if unknown:
+        print("未知 id：", ", ".join(unknown[:30]))
 
 
 # ---------------------------------------------------------------- 入口
@@ -1176,6 +1290,10 @@ def main():
     p = sub.add_parser("check", help="核对正文引文：每条都在文献表里、写法合 APA、文献表未过期")
     p.add_argument("--online", action="store_true", help="再核对每个 DOI / URL 能否解析")
     p.set_defaults(fn=cmd_check)
+
+    p = sub.add_parser("i18n-import", help="导入英文要点/边界/英文元数据 JSON（themes_en + entries{id:{note_en,caveat_en,…}}）")
+    p.add_argument("file")
+    p.set_defaults(fn=cmd_i18n_import)
 
     args = ap.parse_args()
     try:
