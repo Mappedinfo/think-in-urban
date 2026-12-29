@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/build_references.py build` 从 `sources.json` 生成，请勿手改——增删文献改 `sources.json` 后重新 build。
 > 每条的作者、年份、卷期页与 DOI 取自 Crossref / DataCite 的注册记录；HTML 注释里是 DOI 或手工条目编号。
-> 共 107 条。
+> 共 108 条。
 
 Ahlfeldt, G. M., & Pietrostefani, E. (2019). The economic effects of density: A synthesis. *Journal of Urban Economics*, *111*, 93–107. https://doi.org/10.1016/j.jue.2019.04.006
 <!-- 10.1016/j.jue.2019.04.006 -->
@@ -72,6 +72,9 @@ Chetty, R., Hendren, N., & Katz, L. F. (2016). The effects of exposure to better
 
 Chetty, R., Hendren, N., Kline, P., & Saez, E. (2014). Where is the land of opportunity? The geography of intergenerational mobility in the United States. *The Quarterly Journal of Economics*, *129*(4), 1553–1623. https://doi.org/10.1093/qje/qju022
 <!-- 10.1093/qje/qju022 -->
+
+Combes, P.-P., Duranton, G., & Gobillon, L. (2011). The identification of agglomeration economies. *Journal of Economic Geography*, *11*(2), 253–266. https://doi.org/10.1093/jeg/lbq038
+<!-- 10.1093/jeg/lbq038 -->
 
 Combes, P.-P., Duranton, G., Gobillon, L., & Roux, S. (2010). Estimating agglomeration economies with history, geology, and worker effects. In *Agglomeration Economics* (pp. 15–66). University of Chicago Press. https://doi.org/10.7208/chicago/9780226297927.003.0002
 <!-- 10.7208/chicago/9780226297927.003.0002 -->

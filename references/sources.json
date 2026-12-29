@@ -5655,6 +5655,66 @@
       "override": {
         "title": "The urban villagers: Group and class in the life of Italian-Americans"
       }
+    },
+    {
+      "id": "10.1093/jeg/lbq038",
+      "kind": "doi",
+      "theme": "研究范式综述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "The identification of agglomeration economies",
+        "container": "Journal of Economic Geography",
+        "authors": [
+          {
+            "given": "P.-P.",
+            "family": "Combes",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "G.",
+            "family": "Duranton",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "L.",
+            "family": "Gobillon",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2011,
+        "volume": "11",
+        "issue": "2",
+        "page": "253-266",
+        "publisher": "Oxford University Press (OUP)",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1093/jeg/lbq038"
+      },
+      "note": "综述城市集聚效应的因果识别问题：城市生产率与人口规模通常正相关，但这是不是因果？文章讨论识别集聚效应时的主要偏误来源，并评估文献中为处理这些偏误提出的多种解决办法。",
+      "caveat": "方法综述，面向集聚经济的实证识别；不提供具体城市结论，各类识别策略的适用条件需回原文与相应实证核对。"
     }
   ]
 }

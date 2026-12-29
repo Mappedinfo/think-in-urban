@@ -104,6 +104,10 @@
 - **Sampson et al. (2002)** Assessing “Neighborhood Effects”: Social Processes and New Directions in Research. 综述 1990 年代中期至 2001 年的邻里效应研究：除了集中贫困，邻里通过社会互动（邻里纽带、社会控制、互信）与制度资源影响青少年的问题行为与健康；选择偏误是该领域最棘手的方法问题，需要实验设计与系统观察。 *边界*：综述以美国为主；机制证据多为相关性。
 - **Wilson (1987)** The truly disadvantaged: The inner city, the underclass, and public policy. 论证 1970 年代以来美国内城的就业流失、中产黑人家庭外迁与集中贫困相互作用，形成与社会主流隔离的“底层阶级”；其根源是经济结构变迁而不是文化缺陷，政策应着眼于就业。 *边界*：1987 年的分析，“底层阶级”概念本身有争议；以美国为背景。链接为 2012 年第二版页面。要点据通识，未核全文。
 
+## 研究范式综述
+
+- **Combes et al. (2011)** The identification of agglomeration economies. 综述城市集聚效应的因果识别问题：城市生产率与人口规模通常正相关，但这是不是因果？文章讨论识别集聚效应时的主要偏误来源，并评估文献中为处理这些偏误提出的多种解决办法。 *边界*：方法综述，面向集聚经济的实证识别；不提供具体城市结论，各类识别策略的适用条件需回原文与相应实证核对。
+
 ## 集聚经济与城市经济学
 
 - **Combes et al. (2010)** Estimating Agglomeration Economies with History, Geology, and Worker Effects. 用法国工资数据、工人固定效应以及历史与地质工具变量处理集聚经济的内生性：就业密度与工资之间的双向因果问题相对较小，但高技能工人向高生产率地区分类（sorting）是更大的偏误来源——估计集聚效应必须处理工人的空间分类。 *边界*：法国数据；方法论导向的章节，具体弹性数值随设定而异。
